@@ -37,7 +37,8 @@ def cmd_build(settings: Settings, argv: list[str]) -> None:
     catalogue without touching the network again.
     """
     offline = "--offline" in argv
-    slots = catalog.slots(settings)
+    layers = catalog.source_layers(settings)
+    slots = catalog.slots(settings, layers)
     active = [slot for slot in slots.values() if not slot.get("exclude")]
 
     if offline:
@@ -53,6 +54,10 @@ def cmd_build(settings: Settings, argv: list[str]) -> None:
     document, counters = catalog.build(settings, slots, facts)
     catalog.atomic_write_json(settings.catalogue_file, document)
 
+    # The audit probes skipped repos, so --offline reports everything except them.
+    audit = catalog.audit_summary(list(slots.values()), facts, layers,
+                                  probe_skips=not offline)
+
     stale = sum(1 for fact in facts.values() if fact.get("stale_pattern"))
     ambiguous = sum(1 for fact in facts.values() if fact.get("ambiguous"))
     redundant = sum(1 for fact in facts.values() if fact.get("redundant_pattern"))
@@ -60,6 +65,9 @@ def cmd_build(settings: Settings, argv: list[str]) -> None:
           f"{counters['excluded']} skipped by source, {counters['deduped']} deduped, "
           f"{counters['carried']} carried over, {counters['placeholder']} placeholders, "
           f"{stale} stale patterns, {ambiguous} ambiguous assets, {redundant} redundant patterns")
+    if audit:
+        # One annotation, no files: every item rides along.
+        print(f"::warning::{len(audit)} audit item(s) need a look: {'; '.join(audit)}")
 
 
 def cmd_render(settings: Settings, argv: list[str]) -> None:
@@ -106,8 +114,8 @@ def cmd_site(settings: Settings, argv: list[str]) -> None:
     print(f"Packed {settings.site_dir.name}/: {packed}")
 
 
-COMMANDS = {"collect": cmd_collect, "build": cmd_build, "render": cmd_render,
-            "mirror": cmd_mirror, "site": cmd_site}
+COMMANDS = {"collect": cmd_collect, "build": cmd_build,
+            "render": cmd_render, "mirror": cmd_mirror, "site": cmd_site}
 
 
 def main(argv: list[str]) -> None:

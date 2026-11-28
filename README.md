@@ -183,7 +183,7 @@ dictionary order (case-insensitive); the build refuses an unsorted file.
   `skip = true` removes it from every source, with the reason in a comment above the
   table. `skip_prerelease = true` follows the newest stable release, for a repo whose
   pre-releases are test builds. An empty table is rejected, and a correction nothing
-  else lists is reported as an intake entry.
+  else lists is warned about and skipped.
 - **Mirror another list.** Add a table keyed by their repository to `mirror.toml`,
   with `url` pointing at its list, then run `collect`. The snapshot lands as
   `<repo>.json`, named after the key's repo segment in lowercase. `collect` never
@@ -203,6 +203,14 @@ dictionary order (case-insensitive); the build refuses an unsorted file.
 
 Requires Python 3.11+ (`tomllib`) and an authenticated `gh` CLI for `build`. Tests:
 `python3 -m unittest discover -s tests` (no network).
+
+### Audit signal
+
+`build` also reports the items a person may need to act on: an `asset_pattern`
+that matches nothing, an asset choice left ambiguous, a correction whose repo no
+other source lists, or a skipped repo whose latest release now ships an `.elf`.
+None of them block a publication; they are printed as a GitHub warning naming
+each repo, so a scheduled run that drifted shows up marked in the Actions list.
 
 `python scripts/atlas.py render` regenerates exactly two blocks in this file from
 `payloads.json`, each fenced by a pair of HTML-comment markers: the record count

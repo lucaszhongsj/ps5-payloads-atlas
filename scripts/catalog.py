@@ -550,10 +550,14 @@ def _report_drift(previous: set[str], current: set[str]) -> None:
 
 # ─── merging: one opinion per repository ─────────────────────────────
 
-def slots(settings: Settings) -> dict[str, dict]:
-    """Union every source into {repo_key: slot}, curated before mirrored."""
-    layers = source_layers(settings)
-    _warn_orphan_corrections(layers)
+def slots(settings: Settings, layers: list[dict] | None = None) -> dict[str, dict]:
+    """Union every source into {repo_key: slot}, curated before mirrored.
+
+    `layers` is accepted so a caller that already read the sources (build, for
+    the audit) can hand them over instead of reading the tree twice.
+    """
+    layers = source_layers(settings) if layers is None else layers
+    orphans = _warn_orphan_corrections(layers)
     merged: dict[str, dict] = {}
     for order, layer in enumerate(layers):
         print(f"Source {layer['name']}: {len(layer['entries'])} entries")
@@ -564,6 +568,8 @@ def slots(settings: Settings) -> dict[str, dict]:
                 continue
             if not parse_repo_url(repo_url):
                 print(f"warning: {layer['name']} entry has no parseable url {repo_url!r}, skipped")
+                continue
+            if layer["role"] == CORRECTION and normalize_repo_url(repo_url) in orphans:
                 continue
             slot = merged.setdefault(normalize_repo_url(repo_url),
                                      {"repo_url": repo_url, "order": order, "sources": []})
@@ -578,23 +584,35 @@ def slots(settings: Settings) -> dict[str, dict]:
     return merged
 
 
-def _warn_orphan_corrections(layers: list[dict]) -> None:
-    """A correction whose repo nothing source_layers has become an intake by accident.
-
-    Nobody decides that on purpose; it happens when an upstream drops a repo. The
-    entry still works, but it now *creates* a payload instead of correcting one.
-    """
+def _orphan_urls(layers: list[dict]) -> set[str]:
+    """Corrections whose repo no other source lists — pure, so the audit reuses it."""
     listed = {normalize_repo_url(entry["url"])
               for layer in layers if layer["role"] != CORRECTION
               for entry in layer["entries"]}
+    corrected = {normalize_repo_url(entry.get("url") or "")
+                 for layer in layers if layer["role"] == CORRECTION
+                 for entry in layer["entries"]}
+    return (corrected - listed) - {""}
+
+
+def _warn_orphan_corrections(layers: list[dict]) -> set[str]:
+    """A correction whose repo no other source lists is skipped, never promoted.
+
+    Nobody decides that on purpose; it happens when an upstream drops a repo. A
+    correction that now *creates* a payload has stopped doing its job, so the
+    merge drops it and the log says where the entry belongs instead. Returns the
+    normalized urls to skip.
+    """
+    orphans = _orphan_urls(layers)
     for layer in layers:
         if layer["role"] != CORRECTION:
             continue
         for entry in layer["entries"]:
             url = normalize_repo_url(entry.get("url") or "")
-            if url and url not in listed:
-                print(f"warning: {layer['name']} corrects {url}, which nothing else source_layers; "
-                      f"it is now an intake entry — move it to {ADDITIONAL}.json")
+            if url in orphans:
+                print(f"warning: {layer['name']} corrects {url}, which no other source lists; "
+                      f"skipped — move it to {ADDITIONAL}.json if it should be catalogued")
+    return orphans
 
 
 # ─── releases: watch what upstream published ─────────────────────────
@@ -610,8 +628,16 @@ def _warn_orphan_corrections(layers: list[dict]) -> None:
 # to give.
 
 ASSET_SUFFIX = ".elf"
-# upstream occasionally ships PS4 and PS5 builds side by side; this PS5 catalogue wants only the latter.
-WRONG_PLATFORM_MARKER = "ps4"
+# upstream occasionally ships PS4 and PS5 builds side by side; this PS5 catalogue
+# wants only the latter. Orbis is the PS4 platform codename and travels in the
+# same releases, so it is excluded exactly like a literal "ps4".
+WRONG_PLATFORM_MARKERS = ("ps4", "orbis")
+
+
+def _wrong_platform(name: str) -> bool:
+    """True when an asset name carries a PS4-family marker."""
+    lowered = name.lower()
+    return any(marker in lowered for marker in WRONG_PLATFORM_MARKERS)
 
 
 def latest_release(repo_url: str, skip_prerelease: bool = False) -> dict | None:
@@ -685,7 +711,7 @@ def pick_asset(assets: list, asset_pattern: str, repo_url: str):
         return None, None, None, None
 
     def preferred(pool: list) -> dict:
-        return min(pool, key=lambda a: (WRONG_PLATFORM_MARKER in a["name"].lower(),
+        return min(pool, key=lambda a: (_wrong_platform(a["name"]),
                                         len(a["name"])))
 
     heuristic = preferred(candidates)
@@ -702,7 +728,7 @@ def pick_asset(assets: list, asset_pattern: str, repo_url: str):
             print(f"  warning: asset_pattern {asset_pattern!r} matched nothing for {repo_url}")
             stale = {"url": repo_url, "pattern": asset_pattern}
     else:
-        pool = [a for a in candidates if WRONG_PLATFORM_MARKER not in a["name"].lower()] or candidates
+        pool = [a for a in candidates if not _wrong_platform(a["name"])] or candidates
         if len(pool) > 1:
             ambiguous = {"url": repo_url, "candidates": sorted(a["name"] for a in pool)}
 
@@ -1137,6 +1163,79 @@ def _enforce_invariants(items: list[dict]) -> None:
         raise SystemExit("error: duplicate survived dedup "
                          f"({', '.join(k for k, v in duplicates.items() if v)}); "
                          "two entries would overwrite each other on the console")
+
+
+# ─── audit: what needs a human ───────────────────────────────────────
+# None of these signals block a release: the catalogue stays valid, a person just
+# has to look. They are collected into one document and mailed only when the set
+# changes, because a reminder that repeats itself teaches people to ignore it.
+
+
+def orphan_corrections(layers: list[dict]) -> set[str]:
+    """Corrections the merge skipped because no other source lists their repo."""
+    return _orphan_urls(layers)
+
+
+def _excluded_probe(slot: dict) -> dict | None:
+    """One skipped repo: its .elf assets, when the skip may have expired."""
+    release = latest_release(slot["repo_url"], bool(slot.get("skip_prerelease")))
+    if not release:
+        return None
+    elfs = sorted(asset["name"] for asset in release.get("assets") or []
+                  if asset["name"].endswith(ASSET_SUFFIX))
+    if not elfs:
+        return None
+    return {"repo": slot["repo_url"], "tag": release.get("tag_name") or "", "elfs": elfs}
+
+
+def audit_excluded(slots: list[dict]) -> list[dict]:
+    """Probe every skipped repo; report the ones that now ship an .elf.
+
+    A skip is a judgement and a judgement goes stale. Repos skipped because they
+    duplicate another listing match here too — that is intended: the reader
+    confirms whether the skip still holds, because the reason is a comment the
+    code cannot read.
+    """
+    excluded = [slot for slot in slots if slot.get("exclude")]
+    if not excluded:
+        return []
+    found = []
+    with ThreadPoolExecutor(max_workers=FETCH_WORKERS) as pool:
+        futures = {pool.submit(_excluded_probe, slot): slot for slot in excluded}
+        try:
+            for future in as_completed(futures):
+                try:
+                    probe = future.result()
+                except Exception as e:
+                    print(f"  error auditing skipped {futures[future]['repo_url']}: {e}")
+                    continue
+                if probe:
+                    found.append(probe)
+        except BaseException:
+            # a rate limit raises SystemExit; do not wait out the in-flight probes.
+            pool.shutdown(wait=False, cancel_futures=True)
+            raise
+    return sorted(found, key=lambda probe: probe["repo"].lower())
+
+
+def audit_summary(slots: list[dict], facts: dict[str, dict], layers: list[dict],
+                  probe_skips: bool = True) -> list[str]:
+    """One short line per signal that needs a person: kind plus repo.
+
+    The repo is what a reader acts on; the regex, the candidate list and the
+    asset names stay in the build log above, so the annotation stays scannable.
+    """
+    lines = []
+    for fact in facts.values():
+        if fact.get("stale_pattern"):
+            lines.append(f"stale pattern {fact.get('repo', '')}")
+        if fact.get("ambiguous"):
+            lines.append(f"ambiguous asset {fact.get('repo', '')}")
+    lines += [f"orphan correction {url}" for url in orphan_corrections(layers)]
+    if probe_skips:
+        lines += [f"skip ships .elf {probe['repo']} ({probe['tag']})"
+                  for probe in audit_excluded(slots)]
+    return sorted(lines)
 
 
 # ─── render: the README page ─────────────────────────────────────────

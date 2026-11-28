@@ -160,6 +160,20 @@ class Contract(unittest.TestCase):
             _, printed = quiet(lambda: source_layers(s))
             self.assertIn("not part of the manual contract", printed)
 
+    def test_shipped_sources_pass_the_same_contract(self):
+        settings = Settings(root=ROOT)
+        self.assertTrue(read_manual(settings))
+        layers, _ = quiet(lambda: source_layers(settings))
+        self.assertTrue(layers)
+
+    def test_every_shipped_correction_carries_a_reason(self):
+        lines = (ROOT / "sources" / "manual" / "manual.toml").read_text(
+            encoding="utf-8").splitlines()
+        unreasoned = [f"{i + 1}: {line}" for i, line in enumerate(lines)
+                      if line.startswith("[") and not lines[i - 1].startswith("#")]
+        self.assertEqual(unreasoned, [],
+                         "every table in manual.toml needs a comment above it")
+
 
 class Corrections(unittest.TestCase):
     def test_empty_table_corrects_nothing(self):
@@ -341,7 +355,73 @@ class OrphanCorrections(unittest.TestCase):
                       manual='["https://github.com/a/tool/"]\nasset_pattern = "^x"\n',
                       snapshots={"feed.json": ["https://github.com/a/tool"]})
             _, printed = quiet(lambda: slots(s))
-            self.assertNotIn("nothing else source_layers", printed)
+            self.assertNotIn("no other source lists", printed)
+
+    def test_unlisted_correction_is_skipped_not_fatal(self):
+        with TemporaryDirectory() as tmp:
+            s = write(Path(tmp),
+                      additional=["https://github.com/a/other"],
+                      manual='["https://github.com/a/unlisted"]\nasset_pattern = "^x"\n')
+            merged, printed = quiet(lambda: slots(s))
+            self.assertIn("https://github.com/a/unlisted", printed)
+            self.assertNotIn("https://github.com/a/unlisted", merged)
+
+
+# ─── audit ───────────────────────────────────────────────────────────
+
+class AuditSummary(unittest.TestCase):
+    def test_lists_each_signal_with_its_repo(self):
+        facts = {
+            "https://github.com/a/stale": {
+                "repo": "https://github.com/a/Stale", "stale_pattern": "^x",
+                "ambiguous": None},
+            "https://github.com/a/amb": {
+                "repo": "https://github.com/a/Amb", "stale_pattern": "",
+                "ambiguous": {"candidates": ["a.elf", "b.elf"]}},
+        }
+        layers = [
+            {"name": "manual", "role": catalog.CORRECTION,
+             "entries": [{"url": "https://github.com/a/gone"}]},
+            {"name": "additional", "role": catalog.INTAKE, "entries": []},
+        ]
+        probes = [{"repo": "https://github.com/a/skip", "tag": "v2", "elfs": ["x.elf"]}]
+        with mock.patch.object(catalog, "audit_excluded", return_value=probes):
+            lines = catalog.audit_summary([], facts, layers)
+        self.assertEqual(len(lines), 4)
+        joined = "\n".join(lines)
+        for url in ("https://github.com/a/Stale", "https://github.com/a/Amb",
+                    "https://github.com/a/gone", "https://github.com/a/skip"):
+            self.assertIn(url, joined)
+
+    def test_offline_skips_the_network_probe(self):
+        facts = {"https://github.com/a/stale": {
+            "repo": "https://github.com/a/Stale", "stale_pattern": "^x",
+            "ambiguous": None}}
+        with mock.patch.object(catalog, "audit_excluded") as probe:
+            lines = catalog.audit_summary([], facts, [], probe_skips=False)
+        probe.assert_not_called()
+        self.assertEqual(lines, ["stale pattern https://github.com/a/Stale"])
+
+
+class AuditExcluded(unittest.TestCase):
+    def test_reports_a_skipped_repo_that_ships_an_elf(self):
+        release = {"tag_name": "v2", "assets": [{"name": "tool.elf"}, {"name": "x.zip"}]}
+        with mock.patch.object(catalog, "latest_release", return_value=release):
+            found = catalog.audit_excluded(
+                [{"repo_url": "https://github.com/a/b", "exclude": True}])
+        self.assertEqual(found, [{"repo": "https://github.com/a/b", "tag": "v2",
+                                  "elfs": ["tool.elf"]}])
+
+    def test_ignores_skips_without_elf_assets(self):
+        release = {"tag_name": "v2", "assets": [{"name": "x.zip"}]}
+        with mock.patch.object(catalog, "latest_release", return_value=release):
+            self.assertEqual(catalog.audit_excluded(
+                [{"repo_url": "https://github.com/a/b", "exclude": True}]), [])
+
+    def test_never_probes_active_slots(self):
+        with mock.patch.object(catalog, "latest_release") as probe:
+            self.assertEqual(catalog.audit_excluded([{"repo_url": "https://github.com/a/b"}]), [])
+        probe.assert_not_called()
 
 
 # ─── collect ─────────────────────────────────────────────────────────
@@ -380,6 +460,22 @@ class ShrinkGuard(unittest.TestCase):
             _, printed = quiet(lambda: collect(s))
             self.assertIn("no entry in mirror.toml", printed)
             self.assertTrue((root / "sources" / "mirror" / "leftover.json").exists())
+
+
+# ─── releases asset selection ────────────────────────────────────────
+
+class AssetSelection(unittest.TestCase):
+    def test_orbis_counts_as_the_ps4_build(self):
+        assets = [{"name": "patch-bundle-orbis.elf", "browser_download_url": ""},
+                  {"name": "patch-bundle-prospero.elf", "browser_download_url": ""}]
+        chosen, *_ = catalog.pick_asset(assets, "", "https://github.com/a/b")
+        self.assertEqual(chosen["name"], "patch-bundle-prospero.elf")
+
+    def test_literal_ps4_still_excluded(self):
+        assets = [{"name": "ftpsrv-ps4.elf", "browser_download_url": ""},
+                  {"name": "ftpsrv-ps5.elf", "browser_download_url": ""}]
+        chosen, *_ = catalog.pick_asset(assets, "", "https://github.com/a/b")
+        self.assertEqual(chosen["name"], "ftpsrv-ps5.elf")
 
 
 # ─── releases digest ─────────────────────────────────────────────────
