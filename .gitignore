@@ -1,6 +1,16 @@
+# Python
 __pycache__/
 *.pyc
+
+# OS and editors
 .DS_Store
 .idea/
+
+# Build artefacts: intermediates and the packaged site. payloads.json and
+# payloads-cn.json are published content, not scratch output — the CI commit
+# step ships them, so they stay tracked.
 build/
 _site/
+
+# Local tooling state
+.omc/
