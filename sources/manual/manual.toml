@@ -5,42 +5,53 @@
 #   asset_pattern  a regex for picking the asset (re.search against the asset name, case-insensitive); which .elf ships is a judgement
 #   skip           true = do not list, across every source; the reason lives in the comment above the table, never in the data
 #   skip_prerelease  true = use the newest stable release; for repos whose pre-releases are test or diagnostic builds
-# This file corrects, it does not add: if nothing lists the repo in a table, the build says so — the entry belongs in additional.json beside this file.
+# This file corrects, it does not add: if nothing lists the repo in a table, the build warns and skips the entry — it belongs in additional.json beside this file.
 
 # ships Spotless.elf plus a Spotless-Restore.elf helper; list the main payload only
 ["https://github.com/abhi245y/spotless"]
 asset_pattern = '^Spotless\.elf$'
 
+# PS5 game distribution (PPSA… .zip + SHA256SUMS); no .elf in any release
 ["https://github.com/blackbearreloaded/prosperostore"]
 skip = true
 
-# PS5 game distribution (PPSA… .zip + SHA256SUMS); no .elf in any release
+# each release ships a ps5-kbm-diag-*.elf diagnostic build beside the payload;
+# list the main payload only
+["https://github.com/coru182/PS5-KBM-Bridge"]
+asset_pattern = '^ps5-kbm-bridge-v\d+\.elf$'
+
+# publishes .bin only; this catalogue is .elf-only
 ["https://github.com/etaHEN/etaHEN"]
 skip = true
 
-# publishes .bin only (2.1B–2.5B); this catalogue is .elf-only
+# ships desktop builds and chiral-ftp-ps5-*.zip; no .elf in any release
 ["https://github.com/herbrax/chiral-ftp-ps5"]
 skip = true
 
-# ships zipped bundles (chiral-ftp-ps5-*.zip); no bare .elf in any release
+# each release ships orbis (PS4) and prospero (PS5) builds, each as a loader and
+# an uncompressed bundle; list the PS5 loader the README has you send
 ["https://github.com/illusionyy/ps-patch-system"]
-asset_pattern = '^patch-bundle-orbis\.elf$'
+asset_pattern = '^patch-bundle-loader-prospero\.elf$'
 
+# ships PoorDS4.elf beside PoorDS4-status.elf and PoorDS4-stop.elf helpers;
+# list the main payload only
 ["https://github.com/itsblurf/poords4"]
 asset_pattern = '^PoorDS4\.elf$'
 
+# ships file-explorer.elf and a file-explorer-core.elf companion; list the payload only
 ["https://github.com/juma-sayeh/ps5-file-explorer"]
 asset_pattern = '^file-explorer\.elf$'
 
+# upstream of gcoding97/PS5-Game-Compressor but stale; both ship
+# game-compressor.elf, so listing both overwrites one another
 ["https://github.com/juma-sayeh/PS5-Game-Compressor"]
 skip = true
 
-# upstream of gcoding97/PS5-Game-Compressor but stale (v1.0.4 vs v1.1.1);
-# both ship game-compressor.elf, so listing both overwrites one another
+# alias of etaHEN/etaHEN — GitHub redirects it there, so it is the same payload
 ["https://github.com/LightningMods/etaHEN"]
 skip = true
 
-# alias of etaHEN/etaHEN — GitHub redirects it there, so it is the same payload
+# PS4 game manager and home-menu alternative; releases carry no assets
 ["https://github.com/lightningmods/itemzflow"]
 skip = true
 
@@ -48,42 +59,50 @@ skip = true
 ["https://github.com/Marice/ps5-signal"]
 asset_pattern = '^ps5-signal\.elf$'
 
-# distributes as pkg; every release has no assets at all
+# ships save-mounter.zip only; no .elf in any release
 ["https://github.com/n0llptr/playstation-5-save-mounter"]
 skip = true
 
-# ships save-mounter.zip only; no .elf in any release
+# alias of Pharaoh2k/ps5debug-NG — the repo was renamed
 ["https://github.com/opensourcerer-dev/ps5debug-ng"]
 skip = true
 
-# alias of Pharaoh2k/ps5debug-NG — the repo was renamed
+# ships one ELF per language; list the Simplified Chinese build
 ["https://github.com/owendswang/ps5-syslang"]
 asset_pattern = '^syslang-zh-Hans'
 
+# ships web-file-mgr-*.elf and a wfm-7zip-helper.elf companion; list the payload only
 ["https://github.com/owendswang/ps5-web-file-manager"]
 asset_pattern = '^web-file-mgr'
 
+# distributes as .ffpfsc packages; no .elf in any release
 ["https://github.com/pegasus-ps5/pegasus-dl"]
 skip = true
 
-# distributes as .ffpfsc packages; no .elf in any release
+# ships a pLinux5-NG-offsets.elf companion; list the payload only. The releases
+# are pre-releases, so skip_prerelease would leave the repo with none
 ["https://github.com/pLabs5/pLinux5-NG"]
 asset_pattern = '^pLinux5-NG\.elf$'
 
+# every release ships ftpsrv-ps4.elf and ftpsrv-ps5-install.elf beside the PS5
+# payload; list the PS5 payload only
 ["https://github.com/ps5-payload-dev/ftpsrv"]
 asset_pattern = '^ftpsrv-ps5\.elf$'
 
+# repo deleted (GitHub 404)
 ["https://github.com/ps5-payload-dev/jtplay"]
 skip = true
 
-# ships JTPlay.zip only; no .elf in any release
+# ships pkg/ffpfsc only; no .elf asset
 ["https://github.com/sainsaji/evo-player-ps5"]
 skip = true
 
-# current releases ship pkg/ffpfsc; the last .elf assets were v0.7.0
+# ships PS4 and PS5 builds in plain and -zhttp (web UI) form, as both .elf and
+# .bin; list the PS5 zhttp ELF
 ["https://github.com/seregonwar/zftpd"]
 asset_pattern = '^zftpd-ps5-zhttp'
 
+# ships GhostControl-*.zip only; no .elf in any release
 ["https://github.com/stonedmodder/ghostcontrol-ps5-usb-controller-patcher"]
 skip = true
 
@@ -91,7 +110,7 @@ skip = true
 ["https://github.com/stonedmodder/ghostpad"]
 skip = true
 
-# repo deleted (GitHub 404)
+# ships a zip only; no .elf asset
 ["https://github.com/stupiditytries/librespot-ps5"]
 skip = true
 
@@ -100,21 +119,20 @@ skip = true
 ["https://github.com/Techsociology/PS5-Game-Compressor"]
 skip = true
 
-# current releases ship zip only; the last .elf was v0.1.0
+# repo deleted (GitHub 404)
 ["https://github.com/theghostonline/PS5-LZ4-Compression"]
 skip = true
 
-# no such GitHub repo; releases live on theghostonline.dev, which is listed separately
+# desktop builds (rpm/deb/AppImage/dmg/exe); no .elf in any release
 ["https://github.com/venezuelanbiggie24/machete-ps5-backup-manager"]
 skip = true
 
-# each release also ships a PS5-Cleanup-Test variant; list the main payload only.
-# diagnostic builds are published as pre-releases, so ignore them and take the
-# newest stable release.
+# some releases pair the payload with a PS5-Cleanup-Test.elf diagnostic build;
+# list the main payload only. Pre-releases are test builds, so skip them.
 ["https://github.com/xXBneutzerNameXx/PS5-Cleanup"]
 asset_pattern = '^ps5cleanup_v[0-9.]+\.elf$'
 skip_prerelease = true
 
-# desktop-app builds (rpm/deb/AppImage/dmg/exe); no .elf in any release
+# ships a liveshell-fast.elf variant beside the payload; list the payload only
 ["https://github.com/zizc3/LiveShell"]
 asset_pattern = '^liveshell\.elf$'
