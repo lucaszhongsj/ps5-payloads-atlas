@@ -28,6 +28,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      # Tell queuing apart from a config mistake: compare the scheduled time
+      # with the actual UTC clock. A missing run shows up in the run history.
+      - name: Show schedule context
+        run: |
+          echo "event: ${{ github.event_name }}"
+          echo "schedule: ${{ github.event.schedule }}"
+          echo "now (UTC): $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+
       - uses: actions/checkout@v7
         with:
           # Re-runs reuse the original run's head_sha. Resolve main at checkout

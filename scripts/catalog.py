@@ -1167,8 +1167,8 @@ def _enforce_invariants(items: list[dict]) -> None:
 
 # ─── audit: what needs a human ───────────────────────────────────────
 # None of these signals block a release: the catalogue stays valid, a person just
-# has to look. They are collected into one document and mailed only when the set
-# changes, because a reminder that repeats itself teaches people to ignore it.
+# has to look. They surface as one warning line at the end of the build, so a
+# scheduled run that drifted is visible without reading the whole log.
 
 
 def orphan_corrections(layers: list[dict]) -> set[str]:
@@ -1176,54 +1176,13 @@ def orphan_corrections(layers: list[dict]) -> set[str]:
     return _orphan_urls(layers)
 
 
-def _excluded_probe(slot: dict) -> dict | None:
-    """One skipped repo: its .elf assets, when the skip may have expired."""
-    release = latest_release(slot["repo_url"], bool(slot.get("skip_prerelease")))
-    if not release:
-        return None
-    elfs = sorted(asset["name"] for asset in release.get("assets") or []
-                  if asset["name"].endswith(ASSET_SUFFIX))
-    if not elfs:
-        return None
-    return {"repo": slot["repo_url"], "tag": release.get("tag_name") or "", "elfs": elfs}
-
-
-def audit_excluded(slots: list[dict]) -> list[dict]:
-    """Probe every skipped repo; report the ones that now ship an .elf.
-
-    A skip is a judgement and a judgement goes stale. Repos skipped because they
-    duplicate another listing match here too — that is intended: the reader
-    confirms whether the skip still holds, because the reason is a comment the
-    code cannot read.
-    """
-    excluded = [slot for slot in slots if slot.get("exclude")]
-    if not excluded:
-        return []
-    found = []
-    with ThreadPoolExecutor(max_workers=FETCH_WORKERS) as pool:
-        futures = {pool.submit(_excluded_probe, slot): slot for slot in excluded}
-        try:
-            for future in as_completed(futures):
-                try:
-                    probe = future.result()
-                except Exception as e:
-                    print(f"  error auditing skipped {futures[future]['repo_url']}: {e}")
-                    continue
-                if probe:
-                    found.append(probe)
-        except BaseException:
-            # a rate limit raises SystemExit; do not wait out the in-flight probes.
-            pool.shutdown(wait=False, cancel_futures=True)
-            raise
-    return sorted(found, key=lambda probe: probe["repo"].lower())
-
-
-def audit_summary(slots: list[dict], facts: dict[str, dict], layers: list[dict],
-                  probe_skips: bool = True) -> list[str]:
+def audit_summary(facts: dict[str, dict], layers: list[dict]) -> list[str]:
     """One short line per signal that needs a person: kind plus repo.
 
-    The repo is what a reader acts on; the regex, the candidate list and the
-    asset names stay in the build log above, so the annotation stays scannable.
+    The repo is what a reader acts on; the regex and the candidate list stay in
+    the build log above, so the annotation stays scannable. Skipped repos are not
+    probed: most skips are deliberate duplicates or renames whose .elf assets
+    never change the decision, so that signal was pure noise.
     """
     lines = []
     for fact in facts.values():
@@ -1232,9 +1191,6 @@ def audit_summary(slots: list[dict], facts: dict[str, dict], layers: list[dict],
         if fact.get("ambiguous"):
             lines.append(f"ambiguous asset {fact.get('repo', '')}")
     lines += [f"orphan correction {url}" for url in orphan_corrections(layers)]
-    if probe_skips:
-        lines += [f"skip ships .elf {probe['repo']} ({probe['tag']})"
-                  for probe in audit_excluded(slots)]
     return sorted(lines)
 
 

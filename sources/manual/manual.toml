@@ -93,6 +93,10 @@ asset_pattern = '^ftpsrv-ps5\.elf$'
 ["https://github.com/ps5-payload-dev/jtplay"]
 skip = true
 
+# ships BrowserPS5.elf beside check and uninstall helpers; list the payload only
+["https://github.com/ramalhoboss/BrowserPS5"]
+asset_pattern = '^BrowserPS5\.elf$'
+
 # ships pkg/ffpfsc only; no .elf asset
 ["https://github.com/sainsaji/evo-player-ps5"]
 skip = true

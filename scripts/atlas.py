@@ -54,9 +54,7 @@ def cmd_build(settings: Settings, argv: list[str]) -> None:
     document, counters = catalog.build(settings, slots, facts)
     catalog.atomic_write_json(settings.catalogue_file, document)
 
-    # The audit probes skipped repos, so --offline reports everything except them.
-    audit = catalog.audit_summary(list(slots.values()), facts, layers,
-                                  probe_skips=not offline)
+    audit = catalog.audit_summary(facts, layers)
 
     stale = sum(1 for fact in facts.values() if fact.get("stale_pattern"))
     ambiguous = sum(1 for fact in facts.values() if fact.get("ambiguous"))

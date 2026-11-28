@@ -384,44 +384,16 @@ class AuditSummary(unittest.TestCase):
              "entries": [{"url": "https://github.com/a/gone"}]},
             {"name": "additional", "role": catalog.INTAKE, "entries": []},
         ]
-        probes = [{"repo": "https://github.com/a/skip", "tag": "v2", "elfs": ["x.elf"]}]
-        with mock.patch.object(catalog, "audit_excluded", return_value=probes):
-            lines = catalog.audit_summary([], facts, layers)
-        self.assertEqual(len(lines), 4)
+        lines = catalog.audit_summary(facts, layers)
+        self.assertEqual(len(lines), 3)
         joined = "\n".join(lines)
         for url in ("https://github.com/a/Stale", "https://github.com/a/Amb",
-                    "https://github.com/a/gone", "https://github.com/a/skip"):
+                    "https://github.com/a/gone"):
             self.assertIn(url, joined)
 
-    def test_offline_skips_the_network_probe(self):
-        facts = {"https://github.com/a/stale": {
-            "repo": "https://github.com/a/Stale", "stale_pattern": "^x",
-            "ambiguous": None}}
-        with mock.patch.object(catalog, "audit_excluded") as probe:
-            lines = catalog.audit_summary([], facts, [], probe_skips=False)
-        probe.assert_not_called()
-        self.assertEqual(lines, ["stale pattern https://github.com/a/Stale"])
-
-
-class AuditExcluded(unittest.TestCase):
-    def test_reports_a_skipped_repo_that_ships_an_elf(self):
-        release = {"tag_name": "v2", "assets": [{"name": "tool.elf"}, {"name": "x.zip"}]}
-        with mock.patch.object(catalog, "latest_release", return_value=release):
-            found = catalog.audit_excluded(
-                [{"repo_url": "https://github.com/a/b", "exclude": True}])
-        self.assertEqual(found, [{"repo": "https://github.com/a/b", "tag": "v2",
-                                  "elfs": ["tool.elf"]}])
-
-    def test_ignores_skips_without_elf_assets(self):
-        release = {"tag_name": "v2", "assets": [{"name": "x.zip"}]}
-        with mock.patch.object(catalog, "latest_release", return_value=release):
-            self.assertEqual(catalog.audit_excluded(
-                [{"repo_url": "https://github.com/a/b", "exclude": True}]), [])
-
-    def test_never_probes_active_slots(self):
-        with mock.patch.object(catalog, "latest_release") as probe:
-            self.assertEqual(catalog.audit_excluded([{"repo_url": "https://github.com/a/b"}]), [])
-        probe.assert_not_called()
+    def test_clean_observation_produces_no_signal(self):
+        facts = {"a": {"repo": "r", "stale_pattern": "", "ambiguous": None}}
+        self.assertEqual(catalog.audit_summary(facts, []), [])
 
 
 # ─── collect ─────────────────────────────────────────────────────────
