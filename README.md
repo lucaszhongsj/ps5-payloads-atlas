@@ -98,12 +98,12 @@ The full catalogue as of the last scheduled build:
 | [owendswang/ps5-aria2](https://github.com/owendswang/ps5-aria2) | `v1.37.0-3` | Utilities & Tools | aria2 for PS5 | `2026-10-05` |
 | [xxbneutzernamexx/ps5-cleanup](https://github.com/xxbneutzernamexx/ps5-cleanup) | `v1.3` | Utilities & Tools | Clean up a jailbroken PS5 like new, no reinstall. | `2026-11-22` |
 | [kerrdec97/ps5-date-time-sync](https://github.com/kerrdec97/ps5-date-time-sync) | `v1.0.0` | Utilities & Tools | Standalone PS5 payload that automatically restores the system date and time using public NTP servers. | `2026-08-24` |
-| [igorwojda/ps5-disk-space-analyzer](https://github.com/igorwojda/ps5-disk-space-analyzer) | `v1.0.0-beta9` | Utilities & Tools | Disk Space Analyzer for PS5 | `2026-11-28` |
+| [igorwojda/ps5-disk-space-analyzer](https://github.com/igorwojda/ps5-disk-space-analyzer) | `v1.0.1` | Utilities & Tools | Disk Space Analyzer for PS5 | `2026-11-29` |
 | [quer3q/ps5-dump-forge](https://github.com/quer3q/ps5-dump-forge) | `v0.6.0` | Utilities & Tools | A toolkit for working with PS5 game dumps. Cross-platform - including the PS5 itself. | `2026-11-27` |
 | [marice/ps5-exporter](https://github.com/marice/ps5-exporter) | `v0.3.1` | Utilities & Tools | Prometheus exporter payload for a jailbroken PS5: temperatures, uptime, storage and ShadowMountPlus game stat… | `2026-10-20` |
 | [owendswang/ps5-fan-control](https://github.com/owendswang/ps5-fan-control) | `v0.3` | Utilities & Tools | Small PS5 daemon keeps applying fan temperature threshold. | `2026-08-09` |
 | [juma-sayeh/ps5-file-explorer](https://github.com/juma-sayeh/ps5-file-explorer) | `v0.2.1` | Utilities & Tools | Browser-based PS5 file explorer payload | `2026-06-19` |
-| [hsgod/ps5-fpsunlocker-gta6](https://github.com/hsgod/ps5-fpsunlocker-gta6) | `v1.18` | Utilities & Tools | Unlock FPS on Grand Theft Auto VI for jailbroken PS5 [.elf] | `2026-11-28` |
+| [hsgod/ps5-fpsunlocker-gta6](https://github.com/hsgod/ps5-fpsunlocker-gta6) | `v1.18` | Utilities & Tools | Unlock FPS on Vice City for jailbroken PS5 [.elf] | `2026-11-28` |
 | [gcoding97/ps5-game-compressor](https://github.com/gcoding97/ps5-game-compressor) | `v1.1.1` | Utilities & Tools | Standalone PS5 payload for compressing, unpacking, validating, and repairing ShadowMountPlus-mounted games | `2026-10-02` |
 | [theghostonline/ps5-game-updater](https://theghostonline.dev/theghostonline/ps5-game-updater) | `v1.1.2` | Utilities & Tools | Update your installed PS5 games in a few taps, on the console. Finds the newest official update for each game… | `2026-10-28` |
 | [marice/ps5-homeassistant](https://github.com/marice/ps5-homeassistant) | `v0.3.0` | Utilities & Tools | Your jailbroken PS5 as a Home Assistant device: a payload that publishes temperatures, power, FPS and the gam… | `2026-10-23` |
@@ -112,7 +112,7 @@ The full catalogue as of the last scheduled build:
 | [ps5-linux/ps5-linux-loader](https://github.com/ps5-linux/ps5-linux-loader) | `v2.5` | Loaders | Linux payload implementing HV exploits to run a custom bootloader | `2026-09-05` |
 | [theghostonline/ps5-lz4-compression](https://theghostonline.dev/theghostonline/ps5-lz4-compression) | `v1.6.4` | Utilities & Tools | Shrink PS5 games on the console itself with LZ4 asset packs and .ffpfsc compression. | `2026-10-26` |
 | [knutwurst/ps5-patchdl](https://github.com/knutwurst/ps5-patchdl) | `v0.3.13` | Utilities & Tools | Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest upda… | `2026-11-14` |
-| [itsplk/ps5-payload-manager](https://github.com/itsplk/ps5-payload-manager) | `v0.6.3` | Utilities & Tools | A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5. | `2026-10-19` |
+| [itsplk/ps5-payload-manager](https://github.com/itsplk/ps5-payload-manager) | `v0.6.4` | Utilities & Tools | A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5. | `2026-11-29` |
 | [itsplk/ps5-pkg-manager](https://github.com/itsplk/ps5-pkg-manager) | `v1.5.1` | Utilities & Tools | A clean and intuitive package manager for PS5 | `2026-10-10` |
 | [marice/ps5-signal](https://github.com/marice/ps5-signal) | `v0.2.1` | Networking & Servers | PS5 background payload that plays beep tunes and LED colour patterns for homebrew, through a small HTTP API o… | `2026-10-20` |
 | [marice/ps5-smbd](https://github.com/marice/ps5-smbd) | `v0.3.0` | Utilities & Tools | The PS5's /data and /mnt as Windows shares (SMB2/3), from a payload | `2026-11-01` |
@@ -127,7 +127,7 @@ The full catalogue as of the last scheduled build:
 | [pharaoh2k/ps5debug-ng](https://github.com/pharaoh2k/ps5debug-ng) | `1.3.2` | Utilities & Tools | PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore. GPL-3. | `2026-09-23` |
 | [tojala1998/ps5diag](https://github.com/tojala1998/ps5diag) | `v1.0.1` | Utilities & Tools | Read-only PlayStation 5 hardware diagnostics, live system monitoring, and DxDiag-style reporting for jailbrok… | `2026-10-25` |
 | [heni0xyz/ps5save](https://github.com/heni0xyz/ps5save) | `v3` | Utilities & Tools | USB save backup utility for jailbroken PS5’s | `2026-11-15` |
-| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | `v13.0.2` | Networking & Servers | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browse… | `2026-11-29` |
+| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | `v13.0.6` | Networking & Servers | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browse… | `2026-11-29` |
 | [armanate/rdr2-60fps-runtime-patcher](https://github.com/armanate/rdr2-60fps-runtime-patcher) | `v2.0` | Utilities & Tools | Unlocks 60 FPS in Red Dead Redemption 2 (PS4, v1.32) on a jailbroken PS5. | `2026-10-11` |
 | [elripalda/recompstore](https://github.com/elripalda/recompstore) | `v2.7.4` | Utilities & Tools | RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emul… | `2026-10-30` |
 | [earthonion/remoteplay_unlock](https://github.com/earthonion/remoteplay_unlock) | `latest-testing` | Utilities & Tools | — | `2026-11-02` |

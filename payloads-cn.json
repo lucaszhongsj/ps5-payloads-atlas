@@ -680,15 +680,15 @@
     {
       "id": "ps5-disk-space-analyzer",
       "name": "ps5-disk-space-analyzer",
-      "filename": "disk-space-analyzer-v1.0.0-beta9.elf",
-      "url": "https://ghfast.top/https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.0.0-beta9/disk-space-analyzer-v1.0.0-beta9.elf",
+      "filename": "disk-space-analyzer-v1.0.1.elf",
+      "url": "https://ghfast.top/https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.0.1/disk-space-analyzer-v1.0.1.elf",
       "source": "https://github.com/igorwojda/ps5-disk-space-analyzer",
       "author": "igorwojda",
       "description": "Disk Space Analyzer for PS5",
-      "version": "v1.0.0-beta9",
+      "version": "v1.0.1",
       "category": "Utilities & Tools",
-      "checksum": "bafd35b01d845d1da62b14b3c3087c129aad8b846b68e3962aced1461e625fcd",
-      "last_update": "2026-11-28T20:43:35+08:00"
+      "checksum": "c83c85963b798f0a1a5d8774e732c02cabc1f5cb5855b285c08d585f290ac037",
+      "last_update": "2026-11-29T08:20:10+08:00"
     },
     {
       "id": "ps5-dump-forge",
@@ -749,7 +749,7 @@
       "url": "https://ghfast.top/https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.18/GTAVI.UnlockFPS_v1.18.elf",
       "source": "https://github.com/hsgod/ps5-fpsunlocker-gta6",
       "author": "HSgod",
-      "description": "Unlock FPS on Grand Theft Auto VI for jailbroken PS5 [.elf]",
+      "description": "Unlock FPS on Vice City for jailbroken PS5 [.elf]",
       "version": "v1.18",
       "category": "Utilities & Tools",
       "checksum": "40f4d7ca51a641efaab82b9b16df72c4c1aef6e8e8e106cdbb982eb36fb5a95f",
@@ -862,15 +862,15 @@
     {
       "id": "ps5-payload-manager",
       "name": "ps5-payload-manager",
-      "filename": "pldmgr_v0.6.3.elf",
-      "url": "https://ghfast.top/https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.3/pldmgr_v0.6.3.elf",
+      "filename": "pldmgr_v0.6.4.elf",
+      "url": "https://ghfast.top/https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.4/pldmgr_v0.6.4.elf",
       "source": "https://github.com/itsplk/ps5-payload-manager",
       "author": "itsplk",
       "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
-      "version": "v0.6.3",
+      "version": "v0.6.4",
       "category": "Utilities & Tools",
-      "checksum": "2a42054fd9725e1d9595ff4add95abc30e5b49446fcdcb96c06775a376a841c4",
-      "last_update": "2026-10-19T21:42:55+08:00"
+      "checksum": "0d88b76560f14a704eac9bdd90d4cf73dd156e08e72a6ee6e15bb46d41f32528",
+      "last_update": "2026-11-29T04:14:22+08:00"
     },
     {
       "id": "pkg-manager",
@@ -1057,15 +1057,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.0.2.elf",
-      "url": "https://ghfast.top/https://github.com/phantomptr/ps5upload/releases/download/v13.0.2/ps5upload-13.0.2.elf",
+      "filename": "ps5upload-13.0.6.elf",
+      "url": "https://ghfast.top/https://github.com/phantomptr/ps5upload/releases/download/v13.0.6/ps5upload-13.0.6.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v13.0.2",
+      "version": "v13.0.6",
       "category": "Networking & Servers",
-      "checksum": "50af546cdb423c4db816e04d9cf360183fe56948ad5d7a90b208a273a11d0309",
-      "last_update": "2026-11-29T03:14:38+08:00"
+      "checksum": "535bbe7583a0da07e74ee85e9adf797c0f8fddb5885947a36fc3384bfd6dfaec",
+      "last_update": "2026-11-29T11:20:38+08:00"
     },
     {
       "id": "rdr2-60fps-ps5-runtime-patcher",
