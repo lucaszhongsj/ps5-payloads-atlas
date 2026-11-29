@@ -226,27 +226,27 @@
       "id": "garlic-savemgr-for-ps5",
       "name": "garlic-savemgr",
       "filename": "garlic-savemgr.elf",
-      "url": "https://git.etawen.dev/earthonion/garlic-savemgr/releases/download/v2.0/garlic-savemgr.elf",
+      "url": "https://git.etawen.dev/earthonion/garlic-savemgr/releases/download/v2.0.2/garlic-savemgr.elf",
       "source": "https://git.etawen.dev/earthonion/garlic-savemgr",
       "author": "earthonion",
       "description": "",
-      "version": "v2.0",
+      "version": "v2.0.2",
       "category": "Utilities & Tools",
       "checksum": "",
-      "last_update": "2026-11-21T01:29:16+08:00"
+      "last_update": "2026-11-27T12:33:49+08:00"
     },
     {
       "id": "garlic-worker",
       "name": "garlic-worker",
       "filename": "garlic-worker-ps5.elf",
-      "url": "https://git.etawen.dev/earthonion/garlic-worker/releases/download/v1.5.6/garlic-worker-ps5.elf",
+      "url": "https://git.etawen.dev/earthonion/garlic-worker/releases/download/v1.6.6/garlic-worker-ps5.elf",
       "source": "https://git.etawen.dev/earthonion/garlic-worker",
       "author": "earthonion",
       "description": "",
-      "version": "v1.5.6",
+      "version": "v1.6.6",
       "category": "Utilities & Tools",
       "checksum": "",
-      "last_update": "2026-11-12T06:19:40+08:00"
+      "last_update": "2026-11-19T00:36:59+08:00"
     },
     {
       "id": "gdbsrv-ps5",
@@ -330,14 +330,14 @@
       "id": "kraken-mount",
       "name": "kraken-mount",
       "filename": "kraken-mount.elf",
-      "url": "https://ghfast.top/https://github.com/quer3q/kraken-mount/releases/download/v0.4.2/kraken-mount.elf",
+      "url": "https://ghfast.top/https://github.com/quer3q/kraken-mount/releases/download/v0.4.3/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount",
       "author": "quer3q",
-      "description": "Minimalist PS5 game mounter supporting PKG, folder dumps, zstd and lz4",
-      "version": "v0.4.2",
+      "description": "Minimalist PS5 game mounter",
+      "version": "v0.4.3",
       "category": "Utilities & Tools",
-      "checksum": "4d4ec0fc2b436d7be3e9d573dc63e6c94c64eac0d72c08aa15fe54446a19201f",
-      "last_update": "2026-11-28T00:52:15+08:00"
+      "checksum": "36cd0ce5c1e1be00ffaa78593dd3d073d86fa1ccbddc713ed95c36dd9587339a",
+      "last_update": "2026-11-29T19:35:52+08:00"
     },
     {
       "id": "kstuff-lite-drakmor-fpkg-optimized",
@@ -680,28 +680,28 @@
     {
       "id": "ps5-disk-space-analyzer",
       "name": "ps5-disk-space-analyzer",
-      "filename": "disk-space-analyzer-v1.0.1.elf",
-      "url": "https://ghfast.top/https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.0.1/disk-space-analyzer-v1.0.1.elf",
+      "filename": "disk-space-analyzer-v1.2.1.elf",
+      "url": "https://ghfast.top/https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.2.1/disk-space-analyzer-v1.2.1.elf",
       "source": "https://github.com/igorwojda/ps5-disk-space-analyzer",
       "author": "igorwojda",
       "description": "Disk Space Analyzer for PS5",
-      "version": "v1.0.1",
+      "version": "v1.2.1",
       "category": "Utilities & Tools",
-      "checksum": "c83c85963b798f0a1a5d8774e732c02cabc1f5cb5855b285c08d585f290ac037",
-      "last_update": "2026-11-29T08:20:10+08:00"
+      "checksum": "e1e11e76226cb6c20bebb9f4145f6202e26ca00e2d28a5431d94d04e4e4da38a",
+      "last_update": "2026-11-30T03:47:14+08:00"
     },
     {
       "id": "ps5-dump-forge",
       "name": "ps5-dump-forge",
-      "filename": "ps5-dump-forge-0.6.0-ps5.elf",
-      "url": "https://ghfast.top/https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.0/ps5-dump-forge-0.6.0-ps5.elf",
+      "filename": "ps5-dump-forge-0.6.1-ps5.elf",
+      "url": "https://ghfast.top/https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.1/ps5-dump-forge-0.6.1-ps5.elf",
       "source": "https://github.com/quer3q/ps5-dump-forge",
       "author": "quer3q",
       "description": "A toolkit for working with PS5 game dumps. Cross-platform - including the PS5 itself.",
-      "version": "v0.6.0",
+      "version": "v0.6.1",
       "category": "Utilities & Tools",
-      "checksum": "420265c626d517ed433ecf360092dc28e1061fd0ac29346de488c41cde3ac0d2",
-      "last_update": "2026-11-27T00:25:55+08:00"
+      "checksum": "58de06dfbdc47d31b5b920431fb81505a25776acb35f6276cd3f2b43a5385bac",
+      "last_update": "2026-11-29T20:24:33+08:00"
     },
     {
       "id": "ps5-exporter",
@@ -1018,15 +1018,15 @@
     {
       "id": "ps5debug-ng",
       "name": "ps5debug-NG",
-      "filename": "ps5debug-ng_v1.3.2.elf",
-      "url": "https://ghfast.top/https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.2/ps5debug-NG_v1.3.2.elf",
+      "filename": "ps5debug-ng_v1.3.3.elf",
+      "url": "https://ghfast.top/https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.3/ps5debug-NG_v1.3.3.elf",
       "source": "https://github.com/pharaoh2k/ps5debug-ng",
       "author": "pharaoh2k",
       "description": "PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore. GPL-3.",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "category": "Utilities & Tools",
-      "checksum": "949b0e6e0fe3f24f4a820319fd76d9ccb92f9770cbb1a64b09a8eca5c1fc9ff3",
-      "last_update": "2026-09-23T11:21:00+08:00"
+      "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
+      "last_update": "2026-11-30T03:50:21+08:00"
     },
     {
       "id": "ps5diag",
@@ -1045,27 +1045,27 @@
       "id": "ps5save",
       "name": "PS5Save",
       "filename": "backup.elf",
-      "url": "https://ghfast.top/https://github.com/heni0xyz/PS5Save/releases/download/v3/backup.elf",
+      "url": "https://ghfast.top/https://github.com/heni0xyz/PS5Save/releases/download/v4/backup.elf",
       "source": "https://github.com/heni0xyz/ps5save",
       "author": "heni0xyz",
       "description": "USB save backup utility for jailbroken PS5’s",
-      "version": "v3",
+      "version": "v4",
       "category": "Utilities & Tools",
-      "checksum": "06897d7fb166c37329e6ac6c8904225abba03e847a5f705bf2c93963b1402794",
-      "last_update": "2026-11-15T08:18:47+08:00"
+      "checksum": "4ad1d8c60e62a0a8a1e55c5241116e9b5a6e7e14f7989e7fa3b62ef862e0e844",
+      "last_update": "2026-11-29T22:59:46+08:00"
     },
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.0.6.elf",
-      "url": "https://ghfast.top/https://github.com/phantomptr/ps5upload/releases/download/v13.0.6/ps5upload-13.0.6.elf",
+      "filename": "ps5upload-13.0.7.elf",
+      "url": "https://ghfast.top/https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/ps5upload-13.0.7.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v13.0.6",
+      "version": "v13.0.7",
       "category": "Networking & Servers",
-      "checksum": "535bbe7583a0da07e74ee85e9adf797c0f8fddb5885947a36fc3384bfd6dfaec",
-      "last_update": "2026-11-29T11:20:38+08:00"
+      "checksum": "1eca5d7702141d6ea7d3d80626cdd30fd1fdc420a651e9491335b6a841eaf5f6",
+      "last_update": "2026-11-30T02:38:55+08:00"
     },
     {
       "id": "rdr2-60fps-ps5-runtime-patcher",
