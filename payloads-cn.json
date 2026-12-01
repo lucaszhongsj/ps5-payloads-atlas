@@ -125,7 +125,7 @@
       "url": "https://ghfast.top/https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.1/CheatRunner.elf",
       "source": "https://github.com/notmaj0r/cheatrunner",
       "author": "notmaj0r",
-      "description": "Web-Based Cheat Trainer for PS5!",
+      "description": "A web-based Cheats & Patches for PS5!",
       "version": "v0.18.1",
       "category": "Utilities & Tools",
       "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
@@ -364,6 +364,19 @@
       "category": "System & Jailbreak",
       "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
       "last_update": "2026-09-21T03:08:36+08:00"
+    },
+    {
+      "id": "kstuff-ng",
+      "name": "kstuff-ng",
+      "filename": "kstuff-ng.elf",
+      "url": "https://ghfast.top/https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
+      "source": "https://github.com/echostretch/kstuff-ng",
+      "author": "echostretch",
+      "description": "",
+      "version": "v1.00",
+      "category": "System & Jailbreak",
+      "checksum": "bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c",
+      "last_update": "2026-11-30T10:19:34+08:00"
     },
     {
       "id": "kylin-core",
@@ -680,15 +693,15 @@
     {
       "id": "ps5-disk-space-analyzer",
       "name": "ps5-disk-space-analyzer",
-      "filename": "disk-space-analyzer-v1.3.1.elf",
-      "url": "https://ghfast.top/https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.3.1/disk-space-analyzer-v1.3.1.elf",
+      "filename": "disk-space-analyzer-v1.4.1.elf",
+      "url": "https://ghfast.top/https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.4.1/disk-space-analyzer-v1.4.1.elf",
       "source": "https://github.com/igorwojda/ps5-disk-space-analyzer",
       "author": "igorwojda",
       "description": "Disk Space Analyzer for PS5",
-      "version": "v1.3.1",
+      "version": "v1.4.1",
       "category": "Utilities & Tools",
-      "checksum": "7ba21d0a4c657166220b40313ef65bbd741c90e222eb2f8a246f8d05d68a9f7a",
-      "last_update": "2026-11-30T07:51:21+08:00"
+      "checksum": "7fbb22afb3063b0fc9ae70ff0faffecd09c7c58c182e92be0b5a6f9c359a6487",
+      "last_update": "2026-12-01T06:10:03+08:00"
     },
     {
       "id": "ps5-dump-forge",
@@ -745,15 +758,15 @@
     {
       "id": "ps5-fpsunlocker-gta6",
       "name": "ps5-fpsunlocker-gta6",
-      "filename": "gtavi.unlockfps_v1.18.elf",
-      "url": "https://ghfast.top/https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.18/GTAVI.UnlockFPS_v1.18.elf",
+      "filename": "gtavi.unlockfps_v1.21.elf",
+      "url": "https://ghfast.top/https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.21/GTAVI.UnlockFPS_v1.21.elf",
       "source": "https://github.com/hsgod/ps5-fpsunlocker-gta6",
       "author": "HSgod",
-      "description": "Unlock FPS on Vice City for jailbroken PS5 [.elf]",
-      "version": "v1.18",
+      "description": "Unlock FPS on Vice City for jailbroken PS5, better than ever before [.elf]",
+      "version": "v1.21",
       "category": "Utilities & Tools",
-      "checksum": "40f4d7ca51a641efaab82b9b16df72c4c1aef6e8e8e106cdbb982eb36fb5a95f",
-      "last_update": "2026-11-28T23:46:00+08:00"
+      "checksum": "e3ef72d0d9981a6220c27b396803fa93d82827295574e82bc3431cffebd6d748",
+      "last_update": "2026-12-01T04:35:11+08:00"
     },
     {
       "id": "ps5-game-compressor",
@@ -847,6 +860,19 @@
       "last_update": "2026-10-26T10:34:12+08:00"
     },
     {
+      "id": "ps5-mvfg",
+      "name": "ps5-mvfg",
+      "filename": "lsfg60.elf",
+      "url": "https://ghfast.top/https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.5/lsfg60.elf",
+      "source": "https://github.com/swordpdf/ps5-mvfg",
+      "author": "Swordpdf",
+      "description": "Frame generation injected into PS5 games on a jailbroken PS5 Pro (private research)",
+      "version": "v0.5",
+      "category": "Utilities & Tools",
+      "checksum": "032034749f415e03feedbb87c911ce6ed384f9a66ebf9aab60ec10bc11cb5734",
+      "last_update": "2026-12-01T07:00:40+08:00"
+    },
+    {
       "id": "ps5-patchdl",
       "name": "ps5-patchdl",
       "filename": "patchdl_0.3.13.elf",
@@ -862,15 +888,15 @@
     {
       "id": "ps5-payload-manager",
       "name": "ps5-payload-manager",
-      "filename": "pldmgr_v0.6.4.elf",
-      "url": "https://ghfast.top/https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.4/pldmgr_v0.6.4.elf",
+      "filename": "pldmgr_v0.6.5.elf",
+      "url": "https://ghfast.top/https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf",
       "source": "https://github.com/itsplk/ps5-payload-manager",
       "author": "itsplk",
       "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
-      "version": "v0.6.4",
+      "version": "v0.6.5",
       "category": "Utilities & Tools",
-      "checksum": "0d88b76560f14a704eac9bdd90d4cf73dd156e08e72a6ee6e15bb46d41f32528",
-      "last_update": "2026-11-29T04:14:22+08:00"
+      "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d",
+      "last_update": "2026-11-30T22:54:32+08:00"
     },
     {
       "id": "pkg-manager",
@@ -962,6 +988,19 @@
       "category": "Networking & Servers",
       "checksum": "77a1df19da8c269c4738dd9cffa054ce0a0a3993a8f3d8b3b9a10ea1f22d4d36",
       "last_update": "2026-10-10T01:12:13+08:00"
+    },
+    {
+      "id": "ps5-web-browser-fullscreen",
+      "name": "ps5-web-browser-fullscreen",
+      "filename": "web-browser-restore-v0.1b.elf",
+      "url": "https://ghfast.top/https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.1b/web-browser-restore-v0.1b.elf",
+      "source": "https://github.com/owendswang/ps5-web-browser-fullscreen",
+      "author": "owendswang",
+      "description": "Make PS5 web browser opens in fullscreen mode.",
+      "version": "v0.1b",
+      "category": "Utilities & Tools",
+      "checksum": "337035a591c05ee8ffc41a5c94acec1cc9d6dfba266e78af89e503f1e18936a3",
+      "last_update": "2026-11-10T15:54:49+08:00"
     },
     {
       "id": "ps5-web-file-manager",
@@ -1057,15 +1096,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.0.10.elf",
-      "url": "https://ghfast.top/https://github.com/phantomptr/ps5upload/releases/download/v13.0.10/ps5upload-13.0.10.elf",
+      "filename": "ps5upload-13.0.15.elf",
+      "url": "https://ghfast.top/https://github.com/phantomptr/ps5upload/releases/download/v13.0.15/ps5upload-13.0.15.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v13.0.10",
+      "version": "v13.0.15",
       "category": "Networking & Servers",
-      "checksum": "1efef2b7784808e5f79e4391df2dbe781eb9127c4bca1c0c9020c82141275b57",
-      "last_update": "2026-11-30T15:40:39+08:00"
+      "checksum": "52d03e0bea9fb81c6b9d6bf8bb6e7714cee55021971d8690442d530e1fd6eab7",
+      "last_update": "2026-12-01T08:44:10+08:00"
     },
     {
       "id": "rdr2-60fps-ps5-runtime-patcher",
@@ -1084,14 +1123,14 @@
       "id": "recompstore",
       "name": "RecompStore",
       "filename": "recompstore-installer.elf",
-      "url": "https://ghfast.top/https://github.com/elripalda/RecompStore/releases/download/v2.7.4/RecompStore-Installer.elf",
+      "url": "https://ghfast.top/https://github.com/elripalda/RecompStore/releases/download/v3.0.0/RecompStore-Installer.elf",
       "source": "https://github.com/elripalda/recompstore",
       "author": "elripalda",
       "description": "RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.",
-      "version": "v2.7.4",
+      "version": "v3.0.0",
       "category": "Utilities & Tools",
-      "checksum": "3a20194226cf5e1ee66a5a67d81610c1ac9bf82deee7b791c752d0e7d6202d5c",
-      "last_update": "2026-10-30T12:00:44+08:00"
+      "checksum": "daa791f5cec0db4f259f30f5d8f951619deaf029acf5a656c1786d8427b35345",
+      "last_update": "2026-12-01T00:20:41+08:00"
     },
     {
       "id": "remoteplay_unlock",
