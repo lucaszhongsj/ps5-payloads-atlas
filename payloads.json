@@ -330,14 +330,14 @@
       "id": "kraken-mount",
       "name": "kraken-mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.3/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.4/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount",
       "author": "quer3q",
       "description": "Minimalist PS5 game mounter",
-      "version": "v0.4.3",
+      "version": "v0.4.4",
       "category": "Utilities & Tools",
-      "checksum": "36cd0ce5c1e1be00ffaa78593dd3d073d86fa1ccbddc713ed95c36dd9587339a",
-      "last_update": "2026-11-29T19:35:52+08:00"
+      "checksum": "196d13b899063901ddad9fa0b9f571a6db9c363874feceb2bbada1ad7b91e820",
+      "last_update": "2026-12-02T23:01:14+08:00"
     },
     {
       "id": "kstuff-lite-drakmor-fpkg-optimized",
@@ -499,14 +499,14 @@
       "id": "onionhen",
       "name": "onionHEN",
       "filename": "onionhen.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/nightly/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-02/OnionHEN.elf",
       "source": "https://github.com/aydencharles/onionhen",
       "author": "aydencharles",
       "description": "Yet another HEN enabler for jailbroken PS5",
-      "version": "nightly",
+      "version": "nightly-2026-12-02",
       "category": "System & Jailbreak",
-      "checksum": "8188e52591865fee9601c3472c55d3ab96fe49d65e75c962a440e2b379da00f1",
-      "last_update": "2026-11-12T12:24:50+08:00"
+      "checksum": "d4699c4da309e7dd7060156c5844b1543bd2a5b475faae2a83700ce1ff496155",
+      "last_update": "2026-12-02T13:17:36+08:00"
     },
     {
       "id": "orbit-play-ps5",
@@ -693,15 +693,15 @@
     {
       "id": "ps5-disk-space-analyzer",
       "name": "ps5-disk-space-analyzer",
-      "filename": "disk-space-analyzer-v1.5.0.elf",
-      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.5.0/disk-space-analyzer-v1.5.0.elf",
+      "filename": "disk-space-analyzer-v1.5.1.elf",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.5.1/disk-space-analyzer-v1.5.1.elf",
       "source": "https://github.com/igorwojda/ps5-disk-space-analyzer",
       "author": "igorwojda",
       "description": "Disk Space Analyzer for PS5",
-      "version": "v1.5.0",
+      "version": "v1.5.1",
       "category": "Utilities & Tools",
-      "checksum": "598f4c36eba6e45340aca3f4e86be3874f40b8c79a2452946ee85b3e476c295b",
-      "last_update": "2026-12-02T08:20:40+08:00"
+      "checksum": "5a1cd056724e974963e689772d49bc04cb02824e06b4fff22a2a57b073e13100",
+      "last_update": "2026-12-03T06:59:07+08:00"
     },
     {
       "id": "ps5-dump-forge",
@@ -758,15 +758,15 @@
     {
       "id": "ps5-fpsunlocker-gta6",
       "name": "ps5-fpsunlocker-gta6",
-      "filename": "gtavi.unlockfps_v1.30.elf",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.30/GTAVI.UnlockFPS_v1.30.elf",
+      "filename": "gtavi.unlockfps_v1.32.elf",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.32/GTAVI.UnlockFPS_v1.32.elf",
       "source": "https://github.com/hsgod/ps5-fpsunlocker-gta6",
       "author": "HSgod",
-      "description": "Unlock FPS and enable FrameGen on Vice City for jailbroken PS5, better than ever before [.elf]",
-      "version": "v1.30",
+      "description": "Unlock FPS, enable FrameGen and fix Weather on Vice City for jailbroken PS5, better than ever before [.elf]",
+      "version": "v1.32",
       "category": "Utilities & Tools",
-      "checksum": "bd29e3fda4bad8d009454e6490350ad32db6410a3f77d6514d9e242d6df10dd0",
-      "last_update": "2026-12-01T19:59:19+08:00"
+      "checksum": "4bd91739f26f1ac02bd8ca89ff2daccf1131e7b15ef500e7b3c8a62bde320992",
+      "last_update": "2026-12-02T22:10:28+08:00"
     },
     {
       "id": "ps5-game-compressor",
@@ -810,15 +810,15 @@
     {
       "id": "ps5-kbm-bridge",
       "name": "PS5-KBM-Bridge",
-      "filename": "ps5-kbm-bridge-v0151.elf",
-      "url": "https://github.com/coru182/PS5-KBM-Bridge/releases/download/v0.15.1/ps5-kbm-bridge-v0151.elf",
+      "filename": "ps5-kbm-bridge-v019.elf",
+      "url": "https://github.com/coru182/PS5-KBM-Bridge/releases/download/v0.19/ps5-kbm-bridge-v019.elf",
       "source": "https://github.com/coru182/ps5-kbm-bridge",
       "author": "coru182",
       "description": "Mouse and keyboard support for unsupported PS5 games",
-      "version": "v0.15.1",
+      "version": "v0.19",
       "category": "Utilities & Tools",
-      "checksum": "0c0a3214cab44e323e5f656863822cb36e8d950ffa9d094d82e7d808d7cfa631",
-      "last_update": "2026-11-28T00:20:38+08:00"
+      "checksum": "98f2fa914cf1b1cc65e15391a3b9df667c49fa405e1e852c2536b8e365d8a797",
+      "last_update": "2026-12-03T11:32:57+08:00"
     },
     {
       "id": "lapy-jb-daemon",
@@ -863,14 +863,14 @@
       "id": "ps5-mvfg",
       "name": "ps5-mvfg",
       "filename": "lsfg60.elf",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.5.1/lsfg60.elf",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/lsfg60.elf",
       "source": "https://github.com/swordpdf/ps5-mvfg",
       "author": "Swordpdf",
       "description": "Frame generation injected into PS5 games on a jailbroken PS5 Pro (private research)",
-      "version": "v0.5.1",
+      "version": "v0.8",
       "category": "Utilities & Tools",
-      "checksum": "208d7e27bf6371ffa53d19e72d0a6343e8e2fcfb2221630bf1ed52eae5f7eeb3",
-      "last_update": "2026-12-01T23:57:10+08:00"
+      "checksum": "2e52a653672dc01b46bdb2a669976b63142bced641b30028666a25a9d1dedcc3",
+      "last_update": "2026-12-03T00:25:33+08:00"
     },
     {
       "id": "ps5-patchdl",
@@ -966,15 +966,15 @@
     {
       "id": "ps5-tailscale",
       "name": "ps5-tailscale",
-      "filename": "tailscale-0.7.5.elf",
-      "url": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.5/tailscale-0.7.5.elf",
+      "filename": "tailscale-0.7.6.elf",
+      "url": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.6/tailscale-0.7.6.elf",
       "source": "https://github.com/holdmysocks/ps5-tailscale",
       "author": "holdmysocks",
       "description": "Tailscale for jailbroken PS5: reach the console over your tailnet for Remote Play and stream to it with Moonlight/Sunshine (unofficial)",
-      "version": "v0.7.5",
+      "version": "v0.7.6",
       "category": "Networking & Servers",
-      "checksum": "4a3ee8758115d16875eecc8b89443746097f55362e9fef2fae9c6392814efb5e",
-      "last_update": "2026-11-19T21:00:20+08:00"
+      "checksum": "00bfee616f4969ed8dbbb456c43111a3ceac4929148da42130498dbe3de1f66a",
+      "last_update": "2026-12-03T04:53:23+08:00"
     },
     {
       "id": "ps5-tailscale-2",
@@ -1096,15 +1096,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.0.17.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.17/ps5upload-13.0.17.elf",
+      "filename": "ps5upload-13.0.21.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.21/ps5upload-13.0.21.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v13.0.17",
+      "version": "v13.0.21",
       "category": "Networking & Servers",
-      "checksum": "2a9bdd7081555db0c8d5921b1d60ec79ef4c04dd4781e4d65824a844d7a8a6b4",
-      "last_update": "2026-12-02T08:58:36+08:00"
+      "checksum": "64e56f877a1a3839537892cdcb36ea04055e39bd03f9d351f676f577bdb45294",
+      "last_update": "2026-12-03T08:05:27+08:00"
     },
     {
       "id": "rdr2-60fps-ps5-runtime-patcher",
