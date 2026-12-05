@@ -369,14 +369,14 @@
       "id": "kstuff-ng",
       "name": "kstuff-ng",
       "filename": "kstuff-ng.elf",
-      "url": "https://ghfast.top/https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
+      "url": "https://ghfast.top/https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
       "source": "https://github.com/echostretch/kstuff-ng",
       "author": "echostretch",
       "description": "",
-      "version": "v1.03",
+      "version": "v1.04",
       "category": "System & Jailbreak",
-      "checksum": "f14010100ae5eff5c198f28e66cbe93e5f00c6fc3a276036025ea1e414e3c701",
-      "last_update": "2026-12-04T02:05:38+08:00"
+      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
+      "last_update": "2026-12-05T07:19:32+08:00"
     },
     {
       "id": "kylin-core",
@@ -403,6 +403,19 @@
       "category": "Utilities & Tools",
       "checksum": "c16ddbdf5e84698281a5a18b48be4b1d3d9e153e704bcb6b8eaabe2c27fe95eb",
       "last_update": "2026-11-11T02:03:09+08:00"
+    },
+    {
+      "id": "lpz-framegen",
+      "name": "LPZ-Framegen",
+      "filename": "lpz_framegen.elf",
+      "url": "https://ghfast.top/https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.3/lpz_framegen.elf",
+      "source": "https://github.com/lilpez/lpz-framegen",
+      "author": "Lilpez",
+      "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!",
+      "version": "v1.3.3",
+      "category": "Utilities & Tools",
+      "checksum": "5eec7e41b02d955b07a0c2c146a424a6ba47f5770d4c8f8e2ed782cbdfada04b",
+      "last_update": "2026-12-04T02:44:00+08:00"
     },
     {
       "id": "memdbg",
@@ -499,14 +512,14 @@
       "id": "onionhen",
       "name": "onionHEN",
       "filename": "onionhen.elf",
-      "url": "https://ghfast.top/https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta2/OnionHEN.elf",
+      "url": "https://ghfast.top/https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-05/OnionHEN.elf",
       "source": "https://github.com/aydencharles/onionhen",
       "author": "aydencharles",
       "description": "Yet another HEN enabler for jailbroken PS5",
-      "version": "v1.0.0-beta2",
+      "version": "nightly-2026-12-05",
       "category": "System & Jailbreak",
-      "checksum": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922",
-      "last_update": "2026-12-03T22:07:32+08:00"
+      "checksum": "ed4e998637888eda6dd610bbd950611fb6614c8f01719c8fef6d694de3eb244b",
+      "last_update": "2026-12-05T06:28:49+08:00"
     },
     {
       "id": "orbit-play-ps5",
@@ -667,15 +680,15 @@
     {
       "id": "ps5-cleanup",
       "name": "PS5-Cleanup",
-      "filename": "ps5cleanup_v1.4.elf",
-      "url": "https://ghfast.top/https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.4/ps5cleanup_v1.4.elf",
+      "filename": "ps5cleanup_v1.5.elf",
+      "url": "https://ghfast.top/https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.5/ps5cleanup_v1.5.elf",
       "source": "https://github.com/xxbneutzernamexx/ps5-cleanup",
       "author": "xXBneutzerNameXx",
       "description": "Clean up a jailbroken PS5 like new, no reinstall.",
-      "version": "v1.4",
+      "version": "v1.5",
       "category": "Utilities & Tools",
-      "checksum": "b696f850b31dabd63b3942327a58c0ca65056bda8b3fe74c695e1792f80cb114",
-      "last_update": "2026-11-29T01:50:13+08:00"
+      "checksum": "ae0a35f9dfc7097ea5d7f2de3bb70b06376895fd77de9aae9570508c556476bb",
+      "last_update": "2026-12-05T18:09:36+08:00"
     },
     {
       "id": "ps5-control-hub",
@@ -719,15 +732,15 @@
     {
       "id": "ps5-dump-forge",
       "name": "ps5-dump-forge",
-      "filename": "ps5-dump-forge-0.6.1-ps5.elf",
-      "url": "https://ghfast.top/https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.1/ps5-dump-forge-0.6.1-ps5.elf",
+      "filename": "ps5-dump-forge-0.6.2-ps5.elf",
+      "url": "https://ghfast.top/https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-0.6.2-ps5.elf",
       "source": "https://github.com/quer3q/ps5-dump-forge",
       "author": "quer3q",
       "description": "A toolkit for working with PS5 game dumps. Cross-platform - including the PS5 itself.",
-      "version": "v0.6.1",
+      "version": "v0.6.2",
       "category": "Utilities & Tools",
-      "checksum": "58de06dfbdc47d31b5b920431fb81505a25776acb35f6276cd3f2b43a5385bac",
-      "last_update": "2026-11-29T20:24:33+08:00"
+      "checksum": "8923c555485134a77d1c860e998a279432a41d7ed39d29dcd0bd2f79caa152ec",
+      "last_update": "2026-12-05T21:57:38+08:00"
     },
     {
       "id": "ps5-exporter",
@@ -862,15 +875,15 @@
     {
       "id": "ps5-mvfg",
       "name": "ps5-mvfg",
-      "filename": "lsfg60.elf",
-      "url": "https://ghfast.top/https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/lsfg60.elf",
+      "filename": "fwprobe.elf",
+      "url": "https://ghfast.top/https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/fwprobe.elf",
       "source": "https://github.com/swordpdf/ps5-mvfg",
       "author": "Swordpdf",
-      "description": "Frame generation injected into PS5 games on a jailbroken PS5 Pro (private research)",
-      "version": "v0.8",
+      "description": "Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu",
+      "version": "v0.9",
       "category": "Utilities & Tools",
-      "checksum": "2e52a653672dc01b46bdb2a669976b63142bced641b30028666a25a9d1dedcc3",
-      "last_update": "2026-12-03T00:25:33+08:00"
+      "checksum": "69b754e7c988f09a32b1cc53861460e375e034a3ec37cee9594d0b2173e64e58",
+      "last_update": "2026-12-05T06:43:11+08:00"
     },
     {
       "id": "ps5-patchdl",
@@ -888,15 +901,15 @@
     {
       "id": "ps5-payload-manager",
       "name": "ps5-payload-manager",
-      "filename": "pldmgr_v0.6.5.elf",
-      "url": "https://ghfast.top/https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf",
+      "filename": "pldmgr_v0.6.6.elf",
+      "url": "https://ghfast.top/https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.6/pldmgr_v0.6.6.elf",
       "source": "https://github.com/itsplk/ps5-payload-manager",
       "author": "itsplk",
       "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
-      "version": "v0.6.5",
+      "version": "v0.6.6",
       "category": "Utilities & Tools",
-      "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d",
-      "last_update": "2026-11-30T22:54:32+08:00"
+      "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
+      "last_update": "2026-12-05T08:31:07+08:00"
     },
     {
       "id": "pkg-manager",
@@ -1096,15 +1109,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.2.elf",
-      "url": "https://ghfast.top/https://github.com/phantomptr/ps5upload/releases/download/v13.1.2/ps5upload-13.1.2.elf",
+      "filename": "ps5upload-13.1.6.elf",
+      "url": "https://ghfast.top/https://github.com/phantomptr/ps5upload/releases/download/v13.1.6/ps5upload-13.1.6.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v13.1.2",
+      "version": "v13.1.6",
       "category": "Networking & Servers",
-      "checksum": "c41363867c04f2e7e0bc269085c4deb5013f086859381b13fa2eee399e3f6fcc",
-      "last_update": "2026-12-04T19:13:19+08:00"
+      "checksum": "719e5faca9f8f55d20821bbf5da2d850abb10d0b3ab34e825ae03cfbbc48448e",
+      "last_update": "2026-12-05T22:15:39+08:00"
     },
     {
       "id": "rdr2-60fps-ps5-runtime-patcher",
