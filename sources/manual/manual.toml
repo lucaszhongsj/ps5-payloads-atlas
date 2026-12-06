@@ -12,139 +12,151 @@
 ["https://git.etawen.dev/earthonion/garlic-savemgr"]
 skip = true
 
+# ships Spotless.elf plus a Spotless-Restore.elf helper; list the main payload only
 ["https://git.etawen.dev/earthonion/garlic-worker"]
 skip = true
 
-# ships Spotless.elf plus a Spotless-Restore.elf helper; list the main payload only
+# PS5 game distribution (PPSA… .zip + SHA256SUMS); no .elf in any release
 ["https://github.com/abhi245y/spotless"]
 asset_pattern = '^Spotless\.elf$'
 
-# PS5 game distribution (PPSA… .zip + SHA256SUMS); no .elf in any release
+# each release ships a ps5-kbm-diag-*.elf diagnostic build beside the payload;
+# list the main payload only
 ["https://github.com/blackbearreloaded/prosperostore"]
 skip = true
 
-# each release ships a ps5-kbm-diag-*.elf diagnostic build beside the payload;
-# list the main payload only
+# publishes .bin only; this catalogue is .elf-only
 ["https://github.com/coru182/PS5-KBM-Bridge"]
 asset_pattern = '^ps5-kbm-bridge-v\d+\.elf$'
 
-# publishes .bin only; this catalogue is .elf-only
-["https://github.com/etaHEN/etaHEN"]
-skip = true
+# publishes only pre-releases; every build is a working payload, so keep watching them
+["https://github.com/earthonion/remoteplay_unlock"]
+track_prerelease = true
 
 # ships desktop builds and chiral-ftp-ps5-*.zip; no .elf in any release
-["https://github.com/herbrax/chiral-ftp-ps5"]
+["https://github.com/etaHEN/etaHEN"]
 skip = true
 
 # each release ships orbis (PS4) and prospero (PS5) builds, each as a loader and
 # an uncompressed bundle; list the PS5 loader the README has you send
-["https://github.com/illusionyy/ps-patch-system"]
-asset_pattern = '^patch-bundle-loader-prospero\.elf$'
+["https://github.com/herbrax/chiral-ftp-ps5"]
+skip = true
 
 # ships PoorDS4.elf beside PoorDS4-status.elf and PoorDS4-stop.elf helpers;
 # list the main payload only
+["https://github.com/illusionyy/ps-patch-system"]
+asset_pattern = '^patch-bundle-loader-prospero\.elf$'
+
+# publishes only pre-releases; every build is a working payload, so keep watching them
+["https://github.com/itsblurf/bfplayer"]
+track_prerelease = true
+
+# ships file-explorer.elf and a file-explorer-core.elf companion; list the payload only
 ["https://github.com/itsblurf/poords4"]
 asset_pattern = '^PoorDS4\.elf$'
 
-# ships file-explorer.elf and a file-explorer-core.elf companion; list the payload only
+# upstream of gcoding97/PS5-Game-Compressor but stale; both ship
+# game-compressor.elf, so listing both overwrites one another
 ["https://github.com/juma-sayeh/ps5-file-explorer"]
 asset_pattern = '^file-explorer\.elf$'
 
-# upstream of gcoding97/PS5-Game-Compressor but stale; both ship
-# game-compressor.elf, so listing both overwrites one another
+# alias of etaHEN/etaHEN — GitHub redirects it there, so it is the same payload
 ["https://github.com/juma-sayeh/PS5-Game-Compressor"]
 skip = true
 
-# alias of etaHEN/etaHEN — GitHub redirects it there, so it is the same payload
+# PS4 game manager and home-menu alternative; releases carry no assets
 ["https://github.com/LightningMods/etaHEN"]
 skip = true
 
-# PS4 game manager and home-menu alternative; releases carry no assets
+# every release ships both ps5-signal.elf and a ps5-signal-dev.elf debug variant; list only the former
 ["https://github.com/lightningmods/itemzflow"]
 skip = true
 
-# every release ships both ps5-signal.elf and a ps5-signal-dev.elf debug variant; list only the former
+# ships save-mounter.zip only; no .elf in any release
 ["https://github.com/Marice/ps5-signal"]
 asset_pattern = '^ps5-signal\.elf$'
 
-# ships save-mounter.zip only; no .elf in any release
+# alias of Pharaoh2k/ps5debug-NG — the repo was renamed
 ["https://github.com/n0llptr/playstation-5-save-mounter"]
 skip = true
 
-# alias of Pharaoh2k/ps5debug-NG — the repo was renamed
+# ships one ELF per language; list the Simplified Chinese build
 ["https://github.com/opensourcerer-dev/ps5debug-ng"]
 skip = true
 
-# ships one ELF per language; list the Simplified Chinese build
+# ships web-file-mgr-*.elf and a wfm-7zip-helper.elf companion; list the payload only
 ["https://github.com/owendswang/ps5-syslang"]
 asset_pattern = '^syslang-zh-Hans'
 
-# ships web-file-mgr-*.elf and a wfm-7zip-helper.elf companion; list the payload only
+# distributes as .ffpfsc packages; no .elf in any release
 ["https://github.com/owendswang/ps5-web-file-manager"]
 asset_pattern = '^web-file-mgr'
 
-# distributes as .ffpfsc packages; no .elf in any release
+# ships a pLinux5-NG-offsets.elf companion; list the payload only. The releases
+# are pre-releases, so skip_prerelease would leave the repo with none
 ["https://github.com/pegasus-ps5/pegasus-dl"]
 skip = true
 
-# ships a pLinux5-NG-offsets.elf companion; list the payload only. The releases
-# are pre-releases, so skip_prerelease would leave the repo with none
+# every release ships ftpsrv-ps4.elf and ftpsrv-ps5-install.elf beside the PS5
+# payload; list the PS5 payload only
 ["https://github.com/pLabs5/pLinux5-NG"]
 asset_pattern = '^pLinux5-NG\.elf$'
 
-# every release ships ftpsrv-ps4.elf and ftpsrv-ps5-install.elf beside the PS5
-# payload; list the PS5 payload only
+# repo deleted (GitHub 404)
 ["https://github.com/ps5-payload-dev/ftpsrv"]
 asset_pattern = '^ftpsrv-ps5\.elf$'
 
-# repo deleted (GitHub 404)
+# ships BrowserPS5.elf beside check and uninstall helpers; list the payload only
 ["https://github.com/ps5-payload-dev/jtplay"]
 skip = true
 
-# ships BrowserPS5.elf beside check and uninstall helpers; list the payload only
+# ships pkg/ffpfsc only; no .elf asset
 ["https://github.com/ramalhoboss/BrowserPS5"]
 asset_pattern = '^BrowserPS5\.elf$'
 
-# ships pkg/ffpfsc only; no .elf asset
+# ships PS4 and PS5 builds in plain and -zhttp (web UI) form, as both .elf and
+# .bin; list the PS5 zhttp ELF
 ["https://github.com/sainsaji/evo-player-ps5"]
 skip = true
 
-# ships PS4 and PS5 builds in plain and -zhttp (web UI) form, as both .elf and
-# .bin; list the PS5 zhttp ELF
+# ships GhostControl-*.zip only; no .elf in any release
 ["https://github.com/seregonwar/zftpd"]
 asset_pattern = '^zftpd-ps5-zhttp'
 
-# ships GhostControl-*.zip only; no .elf in any release
+# repo deleted (GitHub 404)
 ["https://github.com/stonedmodder/ghostcontrol-ps5-usb-controller-patcher"]
 skip = true
 
-# repo deleted (GitHub 404)
-["https://github.com/stonedmodder/ghostpad"]
-skip = true
-
 # ships a zip only; no .elf asset
-["https://github.com/stupiditytries/librespot-ps5"]
+["https://github.com/stonedmodder/ghostpad"]
 skip = true
 
 # both ship game-compressor.elf and collide with gcoding97/PS5-Game-Compressor,
 # the fork kept in the catalogue; this one is stale, so skip it
-["https://github.com/Techsociology/PS5-Game-Compressor"]
+["https://github.com/stupiditytries/librespot-ps5"]
 skip = true
 
 # repo deleted (GitHub 404)
-["https://github.com/theghostonline/PS5-LZ4-Compression"]
+["https://github.com/Techsociology/PS5-Game-Compressor"]
 skip = true
 
 # desktop builds (rpm/deb/AppImage/dmg/exe); no .elf in any release
-["https://github.com/venezuelanbiggie24/machete-ps5-backup-manager"]
+["https://github.com/theghostonline/PS5-LZ4-Compression"]
 skip = true
 
 # some releases pair the payload with a PS5-Cleanup-Test.elf diagnostic build;
 # list the main payload only. Pre-releases are test builds, so skip them.
+["https://github.com/venezuelanbiggie24/machete-ps5-backup-manager"]
+skip = true
+
+# ships a liveshell-fast.elf variant beside the payload; list the payload only
 ["https://github.com/xXBneutzerNameXx/PS5-Cleanup"]
 asset_pattern = '^ps5cleanup_v[0-9.]+\.elf$'
 skip_prerelease = true
 
-# ships a liveshell-fast.elf variant beside the payload; list the payload only
+["https://github.com/XXD3V3L0P3RXX/BlackwireSMB"]
+track_prerelease = true
+# publishes only pre-releases; every build is a working payload, so keep watching them
 ["https://github.com/zizc3/LiveShell"]
 asset_pattern = '^liveshell\.elf$'
+
