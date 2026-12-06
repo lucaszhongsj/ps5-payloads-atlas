@@ -265,27 +265,27 @@
       "id": "haul",
       "name": "Haul",
       "filename": "haul.elf",
-      "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.3.1/haul.elf",
+      "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.4.1/haul.elf",
       "source": "https://github.com/dang3rzone/haul",
       "author": "dang3rzone",
-      "description": "See every game on every drive of your jailbroken PS5 and move them safely between internal storage, M.2 and USB",
-      "version": "v0.3.1",
+      "description": "See every game on every drive of your jailbroken PS5 and move them safely between internal storage, M.2 and USB. Upgraded file management system.",
+      "version": "v0.4.1",
       "category": "Utilities & Tools",
-      "checksum": "4c99dd8b0741f8e62fa3eef7f9f28c866b10d433c93d0a2bfd56353dca0eb55c",
-      "last_update": "2026-12-06T01:32:35+08:00"
+      "checksum": "ae052e0a35014ac911c207c870fc4c771e12436bff68902e4c49de10310de3bc",
+      "last_update": "2026-12-07T01:50:27+08:00"
     },
     {
       "id": "hearbridge-ps5",
       "name": "HearBridge-PS5",
-      "filename": "hearbridge-1.4.3.elf",
-      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.3/HearBridge-1.4.3.elf",
+      "filename": "hearbridge-1.4.4.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.4/HearBridge-1.4.4.elf",
       "source": "https://github.com/x-f1reball-x/hearbridge-ps5",
       "author": "x-f1reball-x",
       "description": "Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5",
-      "version": "v1.4.3",
+      "version": "v1.4.4",
       "category": "Utilities & Tools",
-      "checksum": "cc3ed39ee208ab76d0da2b3e99596a7037474f6d7238f98452c23130bdc7f379",
-      "last_update": "2026-11-20T03:48:23+08:00"
+      "checksum": "25ae2e73a2ec0627c4d45f61a5f7c420fe688cbb4a7de2cf4167764d95d0f3d8",
+      "last_update": "2026-12-07T01:04:11+08:00"
     },
     {
       "id": "hush",
@@ -810,15 +810,15 @@
     {
       "id": "ps5-fpsunlocker-gta6",
       "name": "ps5-fpsunlocker-gta6",
-      "filename": "vicetuner_v2.0.0.elf",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.0.0/ViceTuner_v2.0.0.elf",
+      "filename": "vicetuner_v2.1.0.elf",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.0/ViceTuner_v2.1.0.elf",
       "source": "https://github.com/hsgod/ps5-fpsunlocker-gta6",
       "author": "HSgod",
-      "description": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
-      "version": "v2.0.0",
+      "description": "ViceTuner - Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
+      "version": "v2.1.0",
       "category": "Utilities & Tools",
-      "checksum": "a1053262b03730a0854be070f61cda08379a4201955bb2c2e248714b1ccfaba5",
-      "last_update": "2026-12-04T15:44:46+08:00"
+      "checksum": "96fa56c7915721136f6270efa15aefb833fe765363f57b12b42246f78c16a505",
+      "last_update": "2026-12-06T17:57:50+08:00"
     },
     {
       "id": "ps5-game-compressor",
@@ -1135,15 +1135,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.8.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.8/ps5upload-13.1.8.elf",
+      "filename": "ps5upload-13.1.10.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/ps5upload-13.1.10.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v13.1.8",
+      "version": "v13.1.10",
       "category": "Networking & Servers",
-      "checksum": "c763621f2e606c2a5e93da3611bfe71459d17342d24064e2db060e3d320756b4",
-      "last_update": "2026-12-06T09:47:56+08:00"
+      "checksum": "6bf0789e619a249e8fdc6af278491859c63810b75bdb391ea5fa8cb622e975ed",
+      "last_update": "2026-12-06T23:51:37+08:00"
     },
     {
       "id": "rdr2-60fps-ps5-runtime-patcher",
@@ -1265,15 +1265,15 @@
     {
       "id": "wfm-7-zip-helper",
       "name": "wfm-7zip-helper",
-      "filename": "wfm-7zip-helper-v26.04-0.elf",
-      "url": "https://github.com/owendswang/wfm-7zip-helper/releases/download/v26.04-0/wfm-7zip-helper-v26.04-0.elf",
+      "filename": "wfm-7zip-helper-v26.06-0.elf",
+      "url": "https://github.com/owendswang/wfm-7zip-helper/releases/download/v26.06-0/wfm-7zip-helper-v26.06-0.elf",
       "source": "https://github.com/owendswang/wfm-7zip-helper",
       "author": "owendswang",
       "description": "A separate extraction helper based on 7zip for PS5 Web File Manager.",
-      "version": "v26.04-0",
+      "version": "v26.06-0",
       "category": "Utilities & Tools",
-      "checksum": "6acc2972d358dfc92b5ac66cf8cb9ca8613c096bde56ce790077a6831fb17825",
-      "last_update": "2026-10-22T23:27:06+08:00"
+      "checksum": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
+      "last_update": "2026-12-07T02:19:50+08:00"
     },
     {
       "id": "y2jb-update-blocker",
