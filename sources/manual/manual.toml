@@ -7,6 +7,14 @@
 #   skip_prerelease  true = use the newest stable release; for repos whose pre-releases are test or diagnostic builds
 # This file corrects, it does not add: if nothing lists the repo in a table, the build warns and skips the entry — it belongs in additional.json beside this file.
 
+# catalogued from their GitHub sources — the Forgejo identities are lagging
+# duplicates of the same payloads; drop them
+["https://git.etawen.dev/earthonion/garlic-savemgr"]
+skip = true
+
+["https://git.etawen.dev/earthonion/garlic-worker"]
+skip = true
+
 # ships Spotless.elf plus a Spotless-Restore.elf helper; list the main payload only
 ["https://github.com/abhi245y/spotless"]
 asset_pattern = '^Spotless\.elf$'
