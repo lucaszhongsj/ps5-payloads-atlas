@@ -1093,9 +1093,10 @@ def build(settings: Settings, slots: dict, facts: dict) -> tuple[dict, dict]:
     items, listed = [], set()
     for slot in active:
         key = normalize_repo_url(slot["repo_url"])
-        observed = facts.get(key)
-        # note: a successful observation carries an empty reason; a bare `or` fallback would read success as missing.
-        reason = observed.get("reason", "") if observed else "no observation"
+        # a missing observation becomes an empty fact set carrying the reason, so
+        # the else branch below always holds facts (never None).
+        observed = facts.get(key) or empty_facts(slot["repo_url"], "no observation")
+        reason = observed.get("reason", "")
 
         if reason:
             fallback = _fallback(slot, key, reason, previous_records, counters)
@@ -1221,7 +1222,7 @@ def stats_line(payloads: list[dict]) -> str:
     return f"**{len(payloads)} records** — Categories: {categories}."
 
 
-def _cell(text: str) -> str:
+def _cell(text: str | None) -> str:
     """Markdown table cells cannot contain a bare pipe or a newline."""
     return " ".join((text or "").split()).replace("|", "\\|")
 
@@ -1293,12 +1294,26 @@ def render_readme(settings: Settings) -> None:
 # one that streams a real release asset, so a dead or redirecting proxy is
 # skipped instead of frozen into the published file. The probe runs on the CI
 # runner, so it proves liveness and streaming, not mainland reachability.
+#
+# Pool history (random-10 probes, 2026-12-06):
+#   round 1:  gh-proxy.com 10/10 · ghproxy.net 1/10 · ghfast.top 0/10 · gh.llkk.cc 0/10
+#   round 2:  gh-proxy.com 10/10 · ghproxy.net 10/10
+#   round 3:  gh-proxy.com 10/10 · ghproxy.net 2/10 · ghfast.top 0/10 · gh.llkk.cc 0/10
+#   round 4:  gh-proxy.com 8/10 · ghproxy.net 7/10 · five new candidates 0/10 each
+#   round 5:  gh-proxy.com 3/3  · ghproxy.net 0/3
+# `ghfast.top` and `gh.llkk.cc` were removed after three dead rounds; the removal
+# stands. `ghproxy.net` is flaky (1/10, 10/10, 2/10, 7/10, 0/3) rather than dead,
+# so it stays and the majority vote carries it — one bad sample never removes a
+# candidate.
+# Search-discovered candidates tested the same day, all 0/10, none added:
+#   mirror.ghproxy.com, github.moeyy.xyz, gh.api.99988866.xyz, gh.ddlc.top,
+#   hub.gitmirror.com
+# The community mirror pool ages out fast: a candidate earns a place in this
+# tuple only after a probe proves it, never before.
 
 CN_PROXIES = (
-    "https://ghfast.top/",
     "https://gh-proxy.com/",
     "https://ghproxy.net/",
-    "https://gh.llkk.cc/",
 )
 CN_RELEASE_PATH = "/releases/download/"
 PROBE_BYTES = 1 << 16
