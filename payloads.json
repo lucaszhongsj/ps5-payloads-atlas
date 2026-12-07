@@ -421,14 +421,14 @@
       "id": "lpz-framegen",
       "name": "LPZ-Framegen",
       "filename": "lpz_framegen.elf",
-      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.3/lpz_framegen.elf",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.4/lpz_framegen.elf",
       "source": "https://github.com/lilpez/lpz-framegen",
       "author": "Lilpez",
       "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!",
-      "version": "v1.3.3",
+      "version": "v1.3.4",
       "category": "Utilities & Tools",
-      "checksum": "5eec7e41b02d955b07a0c2c146a424a6ba47f5770d4c8f8e2ed782cbdfada04b",
-      "last_update": "2026-12-04T02:44:00+08:00"
+      "checksum": "54c70f0a5ffacb02e5ee70db0d74e5b5532d6145d340924e58ab57699865c635",
+      "last_update": "2026-12-07T08:13:36+08:00"
     },
     {
       "id": "memdbg",
@@ -525,14 +525,14 @@
       "id": "onionhen",
       "name": "onionHEN",
       "filename": "onionhen.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta2/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf",
       "source": "https://github.com/aydencharles/onionhen",
       "author": "aydencharles",
       "description": "Yet another HEN enabler for jailbroken PS5",
-      "version": "v1.0.0-beta2",
+      "version": "v1.0.0-beta3",
       "category": "System & Jailbreak",
-      "checksum": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922",
-      "last_update": "2026-12-03T22:07:32+08:00"
+      "checksum": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8",
+      "last_update": "2026-12-07T13:02:28+08:00"
     },
     {
       "id": "orbit-play-ps5",
@@ -1044,15 +1044,15 @@
     {
       "id": "ps5-web-file-manager",
       "name": "ps5-web-file-manager",
-      "filename": "web-file-mgr-v1.15.elf",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15/web-file-mgr-v1.15.elf",
+      "filename": "web-file-mgr-v1.15b.elf",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15b/web-file-mgr-v1.15b.elf",
       "source": "https://github.com/owendswang/ps5-web-file-manager",
       "author": "owendswang",
       "description": "A file manager for PS5 with a web UI.",
-      "version": "v1.15",
+      "version": "v1.15b",
       "category": "Utilities & Tools",
-      "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff",
-      "last_update": "2026-11-26T22:19:41+08:00"
+      "checksum": "3acdc0dd415ba6929fdca84d8c6698d92c72111847aae3f27c5a698d0235d8b5",
+      "last_update": "2026-12-07T12:59:34+08:00"
     },
     {
       "id": "ps5-webkit-autoloader",
@@ -1135,15 +1135,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.10.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/ps5upload-13.1.10.elf",
+      "filename": "ps5upload-13.1.12.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/ps5upload-13.1.12.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v13.1.10",
+      "version": "v13.1.12",
       "category": "Networking & Servers",
-      "checksum": "6bf0789e619a249e8fdc6af278491859c63810b75bdb391ea5fa8cb622e975ed",
-      "last_update": "2026-12-06T23:51:37+08:00"
+      "checksum": "0f64c1cc9f638e5945f89d95092b0620a44d48cb97821db0fa3cb4acc2ff241d",
+      "last_update": "2026-12-07T14:37:25+08:00"
     },
     {
       "id": "rdr2-60fps-ps5-runtime-patcher",
