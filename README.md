@@ -66,7 +66,7 @@ The full catalogue as of the last scheduled build:
 | [earthonion/garlic-savemgr](https://github.com/earthonion/garlic-savemgr) | `v2.0.4` | Utilities & Tools | A Local Save Manager for your PS5 | `2026-12-04` |
 | [earthonion/garlic-worker](https://github.com/earthonion/garlic-worker) | `v1.7.5` | Utilities & Tools | Help decrypt, encrypt, and resign PS4/PS5 saves | `2026-12-06` |
 | [ps5-payload-dev/gdbsrv](https://github.com/ps5-payload-dev/gdbsrv) | `v0.9` | Networking & Servers | A simple GDB server for jailbroken PS4s and PS5s | `2026-08-03` |
-| [dang3rzone/haul](https://github.com/dang3rzone/haul) | `v0.6.0` | Utilities & Tools | See every game on every drive of your jailbroken PS5 and move them safely between internal storage, M.2 and U… | `2026-12-08` |
+| [dang3rzone/haul](https://github.com/dang3rzone/haul) | `v0.6.3` | Utilities & Tools | See every game on every drive of your jailbroken PS5 and move them safely between internal storage, M.2 and U… | `2026-12-09` |
 | [x-f1reball-x/hearbridge-ps5](https://github.com/x-f1reball-x/hearbridge-ps5) | `v1.4.4` | Utilities & Tools | Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5 | `2026-12-07` |
 | [disco-trooper/hush](https://github.com/disco-trooper/hush) | `v1.1.1` | Utilities & Tools | Turns off the PlayStation 5's continuous recent-gameplay recording. With nothing encoded, there is nothing fo… | `2026-11-04` |
 | [stupiditytries/kabuki-ps5](https://github.com/stupiditytries/kabuki-ps5) | `v0.2.0-rc.1` | Utilities & Tools | Kabuki: a native ShellUI control-centre overlay for the PS5 that homebrew can add tiles to | `2026-10-17` |
@@ -81,7 +81,7 @@ The full catalogue as of the last scheduled build:
 | [lilpez/lpz-framegen](https://github.com/lilpez/lpz-framegen) | `v1.3.6` | Utilities & Tools | Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling! | `2026-12-08` |
 | [seregonwar/memdbg](https://github.com/seregonwar/memdbg) | `nightly-20261112-g6e31144` | Utilities & Tools | MemDBG is a high-performance memory debugging and inspection suite designed for PlayStation 4 and PlayStation… | `2026-11-13` |
 | [drakmor/nanodns](https://github.com/drakmor/nanodns) | `0.4` | Networking & Servers | Playstation 4/5 DNS proxy server | `2026-08-05` |
-| [gasb07/neoenabler](https://github.com/gasb07/neoenabler) | `0.7.0` | Utilities & Tools | Allows PS4 games with no PS4 Pro Support to receive patches via illusionyy's ps-patch-system that can unlock… | `2026-11-16` |
+| [gasb07/neoenabler](https://github.com/gasb07/neoenabler) | `v0.8.0` | Utilities & Tools | Allows PS4 games with no PS4 Pro Support to receive patches via illusionyy's ps-patch-system that can unlock… | `2026-12-08` |
 | [zerodayofficial/noupdate](https://github.com/zerodayofficial/noupdate) | `v1.0.0` | Utilities & Tools | — | `2026-11-21` |
 | [earthonion/np-fake-signin](https://git.etawen.dev/earthonion/np-fake-signin) | `v1.4` | Utilities & Tools | — | `2026-10-02` |
 | [theghostonline/nuvio-ps5](https://theghostonline.dev/theghostonline/nuvio-ps5) | `v1.9.1` | Utilities & Tools | Nuvio as a PS5 app, with a native 4K HDR player built for the console's own video hardware. | `2026-10-20` |
@@ -93,7 +93,7 @@ The full catalogue as of the last scheduled build:
 | [itsblurf/poords4](https://github.com/itsblurf/poords4) | `v0.2.0` | Utilities & Tools | Use a wireless DualShock 4 in native PS5 games on jailbroken consoles. | `2026-10-21` |
 | [x1nons/prefbar](https://github.com/x1nons/prefbar) | `v0.3.1` | Utilities & Tools | Standalone PS5 Performance Overlay | `2026-11-24` |
 | [notmaj0r/prosperomgr](https://github.com/notmaj0r/prosperomgr) | `v1.2.1` | Utilities & Tools | All-In-One manager for your PS5! | `2026-11-15` |
-| [illusionyy/ps-patch-system](https://github.com/illusionyy/ps-patch-system) | `38108724867` | Utilities & Tools | App patching system for PS4/PS5 | `2026-10-11` |
+| [illusionyy/ps-patch-system](https://github.com/illusionyy/ps-patch-system) | `48007192576` | Utilities & Tools | App patching system for PS4/PS5 | `2026-12-08` |
 | [mounirhero/ps-play](https://github.com/mounirhero/ps-play) | `2.1` | Utilities & Tools | — | `2026-08-15` |
 | [gasb07/ps4mount](https://github.com/gasb07/ps4mount) | `v0.8.0` | Utilities & Tools | Allows for PKG games on USB external devices to mount on jailbroken PS5s without installing on internal stora… | `2026-11-14` |
 | [eladharels/ps5-60fps](https://github.com/eladharels/ps5-60fps) | `v1.0.0` | Utilities & Tools | — | `2026-10-16` |
@@ -133,7 +133,7 @@ The full catalogue as of the last scheduled build:
 | [pharaoh2k/ps5debug-ng](https://github.com/pharaoh2k/ps5debug-ng) | `1.3.3` | Utilities & Tools | PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore. GPL-3. | `2026-11-30` |
 | [tojala1998/ps5diag](https://github.com/tojala1998/ps5diag) | `v1.0.1` | Utilities & Tools | Read-only PlayStation 5 hardware diagnostics, live system monitoring, and DxDiag-style reporting for jailbrok… | `2026-10-25` |
 | [heni0xyz/ps5save](https://github.com/heni0xyz/ps5save) | `v4` | Utilities & Tools | USB save backup utility for jailbroken PS5’s | `2026-11-29` |
-| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | `v13.1.14` | Networking & Servers | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browse… | `2026-12-08` |
+| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | `v13.1.18` | Networking & Servers | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browse… | `2026-12-08` |
 | [mr-native/pswloader](https://github.com/mr-native/pswloader) | `v1.3.31` | Loaders | Native Windows 11 on PS5 | `2026-12-07` |
 | [armanate/rdr2-60fps-runtime-patcher](https://github.com/armanate/rdr2-60fps-runtime-patcher) | `v2.0` | Utilities & Tools | Unlocks 60 FPS in Red Dead Redemption 2 (PS4, v1.32) on a jailbroken PS5. | `2026-10-11` |
 | [elripalda/recompstore](https://github.com/elripalda/recompstore) | `v3.0.0` | Utilities & Tools | RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emul… | `2026-12-01` |

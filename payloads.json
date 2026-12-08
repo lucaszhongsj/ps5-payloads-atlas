@@ -265,14 +265,14 @@
       "id": "haul",
       "name": "Haul",
       "filename": "haul.elf",
-      "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.6.0/haul.elf",
+      "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.6.3/haul.elf",
       "source": "https://github.com/dang3rzone/haul",
       "author": "dang3rzone",
       "description": "See every game on every drive of your jailbroken PS5 and move them safely between internal storage, M.2 and USB. Upgraded file management system.",
-      "version": "v0.6.0",
+      "version": "v0.6.3",
       "category": "Utilities & Tools",
-      "checksum": "141bdb4d3b3b90476b14c681363061a15f10cfeb27b1edb556440420196ec08c",
-      "last_update": "2026-12-08T03:53:49+08:00"
+      "checksum": "263201fc4f01f793af601d7d08fe0aff3ee7ffd4bb9b4b645c4b93176ce66d27",
+      "last_update": "2026-12-09T01:50:20+08:00"
     },
     {
       "id": "hearbridge-ps5",
@@ -460,14 +460,14 @@
       "id": "neoenabler",
       "name": "NeoEnabler",
       "filename": "neo-manager.elf",
-      "url": "https://github.com/gasb07/NeoEnabler/releases/download/0.7.0/neo-manager.elf",
+      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.0/neo-manager.elf",
       "source": "https://github.com/gasb07/neoenabler",
       "author": "gasb07",
       "description": "Allows PS4 games with no PS4 Pro Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
-      "version": "0.7.0",
+      "version": "v0.8.0",
       "category": "Utilities & Tools",
-      "checksum": "4195e02fa9f1d3d6ecacdf37149db1ba4ba3e6261d6a10d47d3c92b56ce9d4c6",
-      "last_update": "2026-11-16T18:20:02+08:00"
+      "checksum": "1004116f467bad96c75623f1992317cc55c6196db0cd72830a3a5369fa554852",
+      "last_update": "2026-12-08T13:39:14+08:00"
     },
     {
       "id": "noupdate",
@@ -616,14 +616,14 @@
       "id": "ps-patch-system",
       "name": "ps-patch-system",
       "filename": "patch-bundle-loader-prospero.elf",
-      "url": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-prospero.elf",
+      "url": "https://github.com/illusionyy/ps-patch-system/releases/download/48007192576/patch-bundle-loader-prospero.elf",
       "source": "https://github.com/illusionyy/ps-patch-system",
       "author": "illusionyy",
       "description": "App patching system for PS4/PS5",
-      "version": "38108724867",
+      "version": "48007192576",
       "category": "Utilities & Tools",
-      "checksum": "10d8636e1b0f07f3f046aadb5c050a24ed9b0fae3585ec29a1ecabec07035589",
-      "last_update": "2026-10-11T11:33:58+08:00"
+      "checksum": "9d0efb2f842ae820b378199269253a008cde8c303dd4494a15c9fc48ad9db489",
+      "last_update": "2026-12-08T15:05:21+08:00"
     },
     {
       "id": "ps-play",
@@ -1135,15 +1135,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.14.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.14/ps5upload-13.1.14.elf",
+      "filename": "ps5upload-13.1.18.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.18/ps5upload-13.1.18.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v13.1.14",
+      "version": "v13.1.18",
       "category": "Networking & Servers",
-      "checksum": "a4191c475f291b91985d7c0c7365cb6dd783bcb06a4098a548b135aeb42ea629",
-      "last_update": "2026-12-08T05:55:10+08:00"
+      "checksum": "3a6380953e4b81642b08e9886f658ba76ebd34c88d408c1f262b52e36b85dfe5",
+      "last_update": "2026-12-08T21:34:08+08:00"
     },
     {
       "id": "pswloader",
