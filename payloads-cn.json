@@ -265,14 +265,14 @@
       "id": "haul",
       "name": "Haul",
       "filename": "haul.elf",
-      "url": "https://gh-proxy.com/https://github.com/Dang3rZone/Haul/releases/download/v0.4.1/haul.elf",
+      "url": "https://gh-proxy.com/https://github.com/Dang3rZone/Haul/releases/download/v0.6.0/haul.elf",
       "source": "https://github.com/dang3rzone/haul",
       "author": "dang3rzone",
       "description": "See every game on every drive of your jailbroken PS5 and move them safely between internal storage, M.2 and USB. Upgraded file management system.",
-      "version": "v0.4.1",
+      "version": "v0.6.0",
       "category": "Utilities & Tools",
-      "checksum": "ae052e0a35014ac911c207c870fc4c771e12436bff68902e4c49de10310de3bc",
-      "last_update": "2026-12-07T01:50:27+08:00"
+      "checksum": "141bdb4d3b3b90476b14c681363061a15f10cfeb27b1edb556440420196ec08c",
+      "last_update": "2026-12-08T03:53:49+08:00"
     },
     {
       "id": "hearbridge-ps5",
@@ -421,14 +421,14 @@
       "id": "lpz-framegen",
       "name": "LPZ-Framegen",
       "filename": "lpz_framegen.elf",
-      "url": "https://gh-proxy.com/https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.4/lpz_framegen.elf",
+      "url": "https://gh-proxy.com/https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.6/lpz_framegen.elf",
       "source": "https://github.com/lilpez/lpz-framegen",
       "author": "Lilpez",
       "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!",
-      "version": "v1.3.4",
+      "version": "v1.3.6",
       "category": "Utilities & Tools",
-      "checksum": "54c70f0a5ffacb02e5ee70db0d74e5b5532d6145d340924e58ab57699865c635",
-      "last_update": "2026-12-07T08:13:36+08:00"
+      "checksum": "87f1f738122a23fc37b543da516c816c67ddd1788959be7d8dcc67bf00b6e0fa",
+      "last_update": "2026-12-08T09:35:21+08:00"
     },
     {
       "id": "memdbg",
@@ -706,15 +706,15 @@
     {
       "id": "ps5-cleanup",
       "name": "PS5-Cleanup",
-      "filename": "ps5cleanup_v1.5.elf",
-      "url": "https://gh-proxy.com/https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.5/ps5cleanup_v1.5.elf",
+      "filename": "ps5cleanup_v1.6.elf",
+      "url": "https://gh-proxy.com/https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.6/ps5cleanup_v1.6.elf",
       "source": "https://github.com/xxbneutzernamexx/ps5-cleanup",
       "author": "xXBneutzerNameXx",
       "description": "Clean up a jailbroken PS5 like new, no reinstall.",
-      "version": "v1.5",
+      "version": "v1.6",
       "category": "Utilities & Tools",
-      "checksum": "ae0a35f9dfc7097ea5d7f2de3bb70b06376895fd77de9aae9570508c556476bb",
-      "last_update": "2026-12-05T18:09:36+08:00"
+      "checksum": "41e4bea53f211b99a5611d82a7c77ff356d89849a141833380307e2be1b36e81",
+      "last_update": "2026-12-08T05:57:14+08:00"
     },
     {
       "id": "ps5-control-hub",
@@ -810,15 +810,15 @@
     {
       "id": "ps5-fpsunlocker-gta6",
       "name": "ps5-fpsunlocker-gta6",
-      "filename": "vicetuner_v2.1.0.elf",
-      "url": "https://gh-proxy.com/https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.0/ViceTuner_v2.1.0.elf",
+      "filename": "vicetuner_v2.1.1.elf",
+      "url": "https://gh-proxy.com/https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.1/ViceTuner_v2.1.1.elf",
       "source": "https://github.com/hsgod/ps5-fpsunlocker-gta6",
       "author": "HSgod",
       "description": "ViceTuner - Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
-      "version": "v2.1.0",
+      "version": "v2.1.1",
       "category": "Utilities & Tools",
-      "checksum": "96fa56c7915721136f6270efa15aefb833fe765363f57b12b42246f78c16a505",
-      "last_update": "2026-12-06T17:57:50+08:00"
+      "checksum": "8378200a9e42f173d530dd6a0f5ba1970518712f2a8f32e0c2dc1cb53661e639",
+      "last_update": "2026-12-07T18:42:26+08:00"
     },
     {
       "id": "ps5-game-compressor",
@@ -1057,15 +1057,15 @@
     {
       "id": "ps5-webkit-autoloader",
       "name": "ps5-webkit-autoloader",
-      "filename": "webkit-autoloader-installer_v0.8.4.elf",
-      "url": "https://gh-proxy.com/https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.8.4/webkit-autoloader-installer_v0.8.4.elf",
+      "filename": "webkit-autoloader-installer_v0.9.0.elf",
+      "url": "https://gh-proxy.com/https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
       "source": "https://github.com/itsplk/ps5-webkit-autoloader",
       "author": "itsplk",
       "description": "An automated payload loader for exploited PS5 consoles",
-      "version": "v0.8.4",
+      "version": "v0.9.0",
       "category": "Loaders",
-      "checksum": "6224b1d4e221b3dcae1f198883ee998f16c824e518112e64189c5d1d376ed8d6",
-      "last_update": "2026-11-23T09:00:21+08:00"
+      "checksum": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe",
+      "last_update": "2026-12-08T01:53:09+08:00"
     },
     {
       "id": "ps5_appcache_remove",
@@ -1135,15 +1135,28 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.12.elf",
-      "url": "https://gh-proxy.com/https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/ps5upload-13.1.12.elf",
+      "filename": "ps5upload-13.1.14.elf",
+      "url": "https://gh-proxy.com/https://github.com/phantomptr/ps5upload/releases/download/v13.1.14/ps5upload-13.1.14.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v13.1.12",
+      "version": "v13.1.14",
       "category": "Networking & Servers",
-      "checksum": "0f64c1cc9f638e5945f89d95092b0620a44d48cb97821db0fa3cb4acc2ff241d",
-      "last_update": "2026-12-07T14:37:25+08:00"
+      "checksum": "a4191c475f291b91985d7c0c7365cb6dd783bcb06a4098a548b135aeb42ea629",
+      "last_update": "2026-12-08T05:55:10+08:00"
+    },
+    {
+      "id": "pswloader",
+      "name": "PSWloader",
+      "filename": "pswloader.elf",
+      "url": "https://gh-proxy.com/https://github.com/mr-Native/PSWloader/releases/download/v1.3.31/PSWloader.elf",
+      "source": "https://github.com/mr-native/pswloader",
+      "author": "mr-native",
+      "description": "Native Windows 11 on PS5",
+      "version": "v1.3.31",
+      "category": "Loaders",
+      "checksum": "60490f9822c626b1446deb38777fa032e4654d30b7043c27a87bdf2bc5b3636f",
+      "last_update": "2026-12-07T11:27:30+08:00"
     },
     {
       "id": "rdr2-60fps-ps5-runtime-patcher",
