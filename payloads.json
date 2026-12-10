@@ -470,6 +470,19 @@
       "last_update": "2026-12-08T13:39:14+08:00"
     },
     {
+      "id": "nexhen",
+      "name": "nexHEN",
+      "filename": "nexhen-ps5.elf",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.05/nexHEN-PS5.elf",
+      "source": "https://github.com/itsjokerzz/nexhen",
+      "author": "itsjokerzz",
+      "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
+      "version": "v1.05",
+      "category": "Utilities & Tools",
+      "checksum": "d4e5c8bcd550c7a7c23605956150e5b265505a59e83fde33406493e01676e7d1",
+      "last_update": "2026-12-10T07:26:33+08:00"
+    },
+    {
       "id": "noupdate",
       "name": "NoUpdate",
       "filename": "noupdate.elf",
@@ -525,14 +538,14 @@
       "id": "onionhen",
       "name": "onionHEN",
       "filename": "onionhen.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta4/OnionHEN.elf",
       "source": "https://github.com/aydencharles/onionhen",
       "author": "aydencharles",
       "description": "Yet another HEN enabler for jailbroken PS5",
-      "version": "v1.0.0-beta3",
+      "version": "v1.0.0-beta4",
       "category": "System & Jailbreak",
-      "checksum": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8",
-      "last_update": "2026-12-07T13:02:28+08:00"
+      "checksum": "3bc848afabb262ad35220dbe482bd5de16fbbf04c13369c1c5bfe1f3dffa68f0",
+      "last_update": "2026-12-09T22:58:16+08:00"
     },
     {
       "id": "orbit-play-ps5",
@@ -758,15 +771,15 @@
     {
       "id": "ps5-dump-forge",
       "name": "ps5-dump-forge",
-      "filename": "ps5-dump-forge-0.6.2-ps5.elf",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-0.6.2-ps5.elf",
+      "filename": "ps5-dump-forge-0.6.3-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.3/ps5-dump-forge-0.6.3-ps5.elf",
       "source": "https://github.com/quer3q/ps5-dump-forge",
       "author": "quer3q",
       "description": "A toolkit for working with PS5 game dumps. Cross-platform - including the PS5 itself.",
-      "version": "v0.6.2",
+      "version": "v0.6.3",
       "category": "Utilities & Tools",
-      "checksum": "8923c555485134a77d1c860e998a279432a41d7ed39d29dcd0bd2f79caa152ec",
-      "last_update": "2026-12-05T21:57:38+08:00"
+      "checksum": "c7791e158642e8be979f7892ccba1f2a8163b4e0490e8a6ccf261eabb4eb138b",
+      "last_update": "2026-12-09T22:33:40+08:00"
     },
     {
       "id": "ps5-exporter",
@@ -810,15 +823,15 @@
     {
       "id": "ps5-fpsunlocker-gta6",
       "name": "ps5-fpsunlocker-gta6",
-      "filename": "vicetuner_v2.1.1.elf",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.1/ViceTuner_v2.1.1.elf",
+      "filename": "vicetuner_v2.2.0.elf",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.2.0/ViceTuner_v2.2.0.elf",
       "source": "https://github.com/hsgod/ps5-fpsunlocker-gta6",
       "author": "HSgod",
       "description": "ViceTuner - Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
-      "version": "v2.1.1",
+      "version": "v2.2.0",
       "category": "Utilities & Tools",
-      "checksum": "8378200a9e42f173d530dd6a0f5ba1970518712f2a8f32e0c2dc1cb53661e639",
-      "last_update": "2026-12-07T18:42:26+08:00"
+      "checksum": "8a3ddf04cc24740feee3da2be12aae299b74ce308fcb3d97ab1fde409b9d9b46",
+      "last_update": "2026-12-09T23:12:04+08:00"
     },
     {
       "id": "ps5-game-compressor",
@@ -914,15 +927,15 @@
     {
       "id": "ps5-patchdl",
       "name": "ps5-patchdl",
-      "filename": "patchdl_0.3.13.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.13/patchdl_0.3.13.elf",
+      "filename": "patchdl_0.3.14.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.14/patchdl_0.3.14.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl",
       "author": "knutwurst",
       "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
-      "version": "v0.3.13",
+      "version": "v0.3.14",
       "category": "Utilities & Tools",
-      "checksum": "257cce632b9ad701094dad3f8c0206ff87ab6b417415a57ebfd558c5ee3b0c50",
-      "last_update": "2026-11-14T20:10:44+08:00"
+      "checksum": "9fad5acfb60be984da6f401f559669153102fbb072f7f27de67ebed5161c1f10",
+      "last_update": "2026-12-09T21:05:54+08:00"
     },
     {
       "id": "ps5-payload-manager",
@@ -1044,15 +1057,15 @@
     {
       "id": "ps5-web-file-manager",
       "name": "ps5-web-file-manager",
-      "filename": "web-file-mgr-v1.15b.elf",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15b/web-file-mgr-v1.15b.elf",
+      "filename": "web-file-mgr-v1.16.elf",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.16/web-file-mgr-v1.16.elf",
       "source": "https://github.com/owendswang/ps5-web-file-manager",
       "author": "owendswang",
       "description": "A file manager for PS5 with a web UI.",
-      "version": "v1.15b",
+      "version": "v1.16",
       "category": "Utilities & Tools",
-      "checksum": "3acdc0dd415ba6929fdca84d8c6698d92c72111847aae3f27c5a698d0235d8b5",
-      "last_update": "2026-12-07T12:59:34+08:00"
+      "checksum": "ffbcb33767ff746a6a756b2b2835b27b08e58678b054cab6f46fcb0769f15471",
+      "last_update": "2026-12-10T00:32:21+08:00"
     },
     {
       "id": "ps5-webkit-autoloader",
@@ -1135,15 +1148,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.20.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.20/ps5upload-13.1.20.elf",
+      "filename": "ps5upload-13.1.22.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.22/ps5upload-13.1.22.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v13.1.20",
+      "version": "v13.1.22",
       "category": "Networking & Servers",
-      "checksum": "082574651a2e67444c0d45eb13d51d1c688d58545ca37a01ac71619fa8d1daea",
-      "last_update": "2026-12-09T07:47:57+08:00"
+      "checksum": "bee91202e62a6e91c247fbfbc0f6530ecc6bfeb1884ac987e86de9fd059e4aac",
+      "last_update": "2026-12-10T09:26:00+08:00"
     },
     {
       "id": "pswloader",
