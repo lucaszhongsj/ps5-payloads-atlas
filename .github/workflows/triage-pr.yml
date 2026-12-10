@@ -26,7 +26,8 @@ jobs:
         uses: actions/github-script@v7
         with:
           script: |
-            // pull_request_target 在基线分支上下文运行，读 PR 文件列表是安全的
+            // pull_request_target runs in the base-branch context; reading the
+            // PR file list (never checking out PR code) is fork-safe
             const files = await github.paginate(github.rest.pulls.listFiles, {
               owner: context.repo.owner,
               repo: context.repo.repo,
@@ -45,7 +46,8 @@ jobs:
 
             let body;
             if (touchesCatalog && touchesGenerated) {
-              // 混合 PR：条目与产物都在改动里，两个问题都点明
+              // mixed PR: call out both problems instead of pretending only
+              // one exists
               body = [
                 'Thanks for the pull request! Two things here:',
                 '',
