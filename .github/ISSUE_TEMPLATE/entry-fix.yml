@@ -1,0 +1,45 @@
+name: Fix a catalogue entry
+description: Report something wrong with an entry already in the catalogue
+labels: [entry-fix]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep the catalogue accurate! Corrections are
+        applied by the owner; your name is credited in the commit that
+        lands the fix. Pull requests that change catalogue entries are
+        closed with thanks — this form is the way in.
+  - type: input
+    id: entry
+    attributes:
+      label: Which entry?
+      description: The repository URL or the payload id/name from the catalogue.
+      placeholder: https://github.com/author/repo
+    validations:
+      required: true
+  - type: checkboxes
+    id: problem
+    attributes:
+      label: What is wrong?
+      options:
+        - label: The wrong .elf asset is listed
+        - label: The download link is broken
+        - label: The description or metadata is outdated
+        - label: A release is missing / skipped that should be listed
+        - label: Something else (describe below)
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: >
+        Release page URL, the asset names you see, or anything else that
+        shows the current state of upstream.
+    validations:
+      required: true
+  - type: textarea
+    id: suggested-fix
+    attributes:
+      label: Suggested fix
+      description: What the entry should look like instead.
+    validations:
+      required: false

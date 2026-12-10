@@ -1,0 +1,16 @@
+name: Question or something else
+description: Ask about the catalogue or propose an improvement that fits no template
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For suggesting a repository use "Add a repository"; for problems
+        with an existing entry use "Fix a catalogue entry". Everything
+        else goes here.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question or proposal
+    validations:
+      required: true

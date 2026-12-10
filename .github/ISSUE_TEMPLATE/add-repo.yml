@@ -1,0 +1,47 @@
+name: Add a repository
+description: Suggest a PS5 payload repository for the catalogue
+labels: [repo-suggestion]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a repository! The catalogue is curated by the
+        owner: your suggestion gets added to the manual sources, and your
+        name is credited in the commit that lands it. Pull requests that
+        add repositories are closed with thanks — this form is the way in.
+  - type: input
+    id: repo-url
+    attributes:
+      label: Repository URL
+      description: >
+        The GitHub (or Forgejo) repository that publishes the payload.
+        Check first that it is not already in the catalogue:
+        https://lucaszhongsj.github.io/ps5-payloads-atlas/payloads.json
+      placeholder: https://github.com/author/repo
+    validations:
+      required: true
+  - type: textarea
+    id: what-it-does
+    attributes:
+      label: What does the payload do?
+      description: One or two sentences.
+    validations:
+      required: true
+  - type: input
+    id: asset-name
+    attributes:
+      label: Main payload asset name
+      description: >
+        The .elf file in the release that should be listed, when a release
+        ships more than one (e.g. shadowripper-v1.0.3.elf).
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: >
+        Supported firmware, pre-release caveats, or a related repo already
+        in the catalogue.
+    validations:
+      required: false

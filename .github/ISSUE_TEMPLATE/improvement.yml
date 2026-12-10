@@ -1,0 +1,38 @@
+name: Improve the project
+description: Suggest an improvement to the tooling, workflow or docs
+labels: [improvement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For suggesting a repository use "Add a repository"; for problems
+        with an existing entry use "Fix a catalogue entry". This template
+        is for everything about the project itself: scripts, the CI
+        workflow, rendered pages, documentation. Pull requests are closed
+        with thanks — this form is the way in.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which area?
+      options:
+        - scripts/ (catalogue pipeline)
+        - CI workflow (.github/workflows/)
+        - Rendered pages (https://lucaszhongsj.github.io/ps5-payloads-atlas/)
+        - Documentation (README, AGENTS.md)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What should change?
+      description: What is wrong or missing, and what you propose instead.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why?
+      description: The problem this solves or the value it adds.
+    validations:
+      required: false
