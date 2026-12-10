@@ -25,9 +25,10 @@ asset_pattern = '^Spotless\.elf$'
 ["https://github.com/blackbearreloaded/prosperostore"]
 skip = true
 
-# publishes .bin only; this catalogue is .elf-only
+# renamed to PS5-Control-Hub; the payload is ps5-control-hub-v*.elf, the
+# diag build beside it is not a payload
 ["https://github.com/coru182/PS5-KBM-Bridge"]
-asset_pattern = '^ps5-kbm-bridge-v\d+\.elf$'
+asset_pattern = '^ps5-control-hub-v\d+\.elf$'
 
 # publishes only pre-releases; every build is a working payload, so keep watching them
 ["https://github.com/earthonion/remoteplay_unlock"]
@@ -88,6 +89,10 @@ skip = true
 ["https://github.com/owendswang/ps5-syslang"]
 asset_pattern = '^syslang-zh-Hans'
 
+# ships the payload plus a *-restore.elf helper; list the payload only
+["https://github.com/owendswang/ps5-web-browser-fullscreen"]
+asset_pattern = '^web-browser-fullscreen'
+
 # distributes as .ffpfsc packages; no .elf in any release
 ["https://github.com/owendswang/ps5-web-file-manager"]
 asset_pattern = '^web-file-mgr'
@@ -136,6 +141,11 @@ skip = true
 ["https://github.com/stupiditytries/librespot-ps5"]
 skip = true
 
+# ships a payload plus a one-shot launch build and a fwprobe diagnostics probe;
+# the auto-launcher is the recommended file
+["https://github.com/Swordpdf/ps5-mvfg"]
+asset_pattern = '^auto-mvfg'
+
 # repo deleted (GitHub 404)
 ["https://github.com/Techsociology/PS5-Game-Compressor"]
 skip = true
@@ -157,6 +167,7 @@ asset_pattern = '^ps5cleanup_v[0-9.]+\.elf$'
 # publishes only pre-releases; every build is a working payload, so keep watching them
 ["https://github.com/XXD3V3L0P3RXX/BlackwireSMB"]
 track_prerelease = true
+
 # publishes only pre-releases; every build is a working payload, so keep watching them
 ["https://github.com/zizc3/LiveShell"]
 asset_pattern = '^liveshell\.elf$'

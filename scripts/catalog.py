@@ -632,12 +632,27 @@ ASSET_SUFFIX = ".elf"
 # wants only the latter. Orbis is the PS4 platform codename and travels in the
 # same releases, so it is excluded exactly like a literal "ps4".
 WRONG_PLATFORM_MARKERS = ("ps4", "orbis")
+# assets whose name announces they are not the payload itself, but its
+# diagnostic, restore or stop helper. Mostly matched as whole tokens so
+# "latest" is not a test build; "probe" is matched as a substring because
+# probing tools embed it ("fwprobe") rather than standing alone.
+HELPER_TOKENS = ("check", "debug", "dev", "diag", "helper", "restore",
+                 "status", "stop", "test", "uninstall")
+PROBE_SUBSTRINGS = ("probe",)
 
 
 def _wrong_platform(name: str) -> bool:
     """True when an asset name carries a PS4-family marker."""
     lowered = name.lower()
     return any(marker in lowered for marker in WRONG_PLATFORM_MARKERS)
+
+
+def _is_helper(name: str) -> bool:
+    """True when the asset looks like a companion build, not the payload."""
+    lowered = name.lower()
+    if any(marker in lowered for marker in PROBE_SUBSTRINGS):
+        return True
+    return any(token in re.split(r"[^a-z0-9]+", lowered) for token in HELPER_TOKENS)
 
 
 def latest_release(repo_url: str, include_prereleases: bool = False) -> dict | None:
@@ -699,6 +714,8 @@ def pick_asset(assets: list, asset_pattern: str, repo_url: str):
 
     - `stale` — a curated pattern no longer matches any asset. Selection falls
       back so the entry keeps working, but curation has drifted from upstream.
+      The heuristic prefers a payload over a diagnostic or restore helper of
+      the same name family, so the fallback is rarely the wrong file.
     - `ambiguous` — no pattern, and the heuristics still leave several plausible
       builds. This is the only case that genuinely needs a person to choose.
     - `redundant` — a pattern that still matches, but picks exactly the asset the
@@ -713,6 +730,7 @@ def pick_asset(assets: list, asset_pattern: str, repo_url: str):
 
     def preferred(pool: list) -> dict:
         return min(pool, key=lambda a: (_wrong_platform(a["name"]),
+                                        _is_helper(a["name"]),
                                         len(a["name"])))
 
     heuristic = preferred(candidates)
