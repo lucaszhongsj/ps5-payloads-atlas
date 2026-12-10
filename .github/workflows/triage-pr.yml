@@ -30,6 +30,11 @@ jobs:
               pull_number: context.issue.number,
               per_page: 100,
             });
+            const author = context.payload.pull_request.user.login;
+            if (author === context.repo.owner) {
+              // the owner's own pull requests are reviewed and merged, not redirected
+              return;
+            }
             const paths = files.map(f => f.filename);
             const inCatalog = p => p.startsWith('sources/manual/');
             const generated = p =>

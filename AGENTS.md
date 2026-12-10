@@ -10,20 +10,18 @@ Improvements to `scripts/`, the CI workflow, rendered pages or documentation are
 
 Check first the repository is not already listed: https://lucaszhongsj.github.io/ps5-payloads-atlas/payloads.json
 
-## Commits to main
+## Landing changes into main
 
-Never commit generated files (`payloads.json`, `payloads-cn.json`, `README.md`, `sources/mirror/`, `_site/`, `build/`) — CI produces them; human commits contain only `sources/` and `scripts/`. Fix generated content at its source (`sources/manual/additional.json`, `sources/manual/manual.toml`, `scripts/catalog.py`).
+Land every change on a branch and open a pull request for it — outside contributors get their suggestions credited in the commit message, and reviewed changes merge like ordinary ones. Never commit generated files (`payloads.json`, `payloads-cn.json`, `README.md`, `sources/mirror/`, `_site/`, `build/`): human commits contain only `sources/` and `scripts/`, and CI rebuilds the generated snapshot on every push of those directories to main. Fix generated content at its source (`sources/manual/additional.json`, `sources/manual/manual.toml`, `scripts/catalog.py`).
 
-CI and humans both push main, so a rejected push is normal:
+When a rebase stops on a conflict in generated files, take CI's version:
 
 ```bash
-git fetch origin main
-git rebase origin/main
 git checkout origin/main -- payloads.json payloads-cn.json README.md sources/mirror/
-git push origin main
+git add payloads.json payloads-cn.json README.md sources/mirror/
 ```
 
-Take CI's version for conflicted generated files; discard local artifact changes freely.
+Local changes to generated files can be thrown away freely — CI regenerates them; never stash them.
 
 ## Local check
 
