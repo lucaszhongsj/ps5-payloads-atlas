@@ -30,3 +30,4 @@ python scripts/atlas.py check
 ```
 
 One command: unit tests, then `build --offline` (reuses the cached release observations — no network after one networked `build`) and `render`. On a fresh clone, run `python scripts/atlas.py build` once first so the cache exists; after that `check` is hermetic. It must end with `check: all green`.
+
