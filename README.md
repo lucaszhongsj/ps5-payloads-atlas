@@ -72,7 +72,7 @@ The full catalogue as of the last scheduled build:
 | [stupiditytries/kabuki-ps5](https://github.com/stupiditytries/kabuki-ps5) | `v0.2.0-rc.1` | Utilities & Tools | Kabuki: a native ShellUI control-centre overlay for the PS5 that homebrew can add tiles to | `2026-10-17` |
 | [mortyzip/keepawake](https://github.com/mortyzip/keepawake) | `v1.5.0` | Utilities & Tools | — | `2026-10-10` |
 | [ps5-payload-dev/klogsrv](https://github.com/ps5-payload-dev/klogsrv) | `v0.9` | Networking & Servers | A socket server for jailbroken PS4s and PS5s that redirects /dev/klog to sockets connected on port 3232 | `2026-08-03` |
-| [quer3q/kraken-mount](https://github.com/quer3q/kraken-mount) | `v0.4.4` | Utilities & Tools | Minimalist PS5 game mounter | `2026-12-02` |
+| [quer3q/kraken-mount](https://github.com/quer3q/kraken-mount) | `v0.4.5` | Utilities & Tools | Minimalist PS5 game mounter | `2026-12-10` |
 | [drakmor/kstuff-lite](https://github.com/drakmor/kstuff-lite) | `1.2-dr-test1` | System & Jailbreak | — | `2026-05-31` |
 | [echostretch/kstuff-lite](https://github.com/echostretch/kstuff-lite) | `v1.11` | System & Jailbreak | — | `2026-09-21` |
 | [echostretch/kstuff-ng](https://github.com/echostretch/kstuff-ng) | `v1.04` | System & Jailbreak | — | `2026-12-05` |

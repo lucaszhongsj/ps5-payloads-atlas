@@ -343,14 +343,14 @@
       "id": "kraken-mount",
       "name": "kraken-mount",
       "filename": "kraken-mount.elf",
-      "url": "https://gh-proxy.com/https://github.com/quer3q/kraken-mount/releases/download/v0.4.4/kraken-mount.elf",
+      "url": "https://gh-proxy.com/https://github.com/quer3q/kraken-mount/releases/download/v0.4.5/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount",
       "author": "quer3q",
       "description": "Minimalist PS5 game mounter",
-      "version": "v0.4.4",
+      "version": "v0.4.5",
       "category": "Utilities & Tools",
-      "checksum": "196d13b899063901ddad9fa0b9f571a6db9c363874feceb2bbada1ad7b91e820",
-      "last_update": "2026-12-02T23:01:14+08:00"
+      "checksum": "aa60afbca183c9f3636a5a381e570af0feab6bb6d371f9acddd1220e8640460f",
+      "last_update": "2026-12-10T22:09:02+08:00"
     },
     {
       "id": "kstuff-lite-drakmor-fpkg-optimized",
