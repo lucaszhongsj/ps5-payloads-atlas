@@ -174,6 +174,59 @@ class Contract(unittest.TestCase):
         self.assertEqual(unreasoned, [],
                          "every table in manual.toml needs a comment above it")
 
+    def test_built_catalogue_never_ships_a_helper_asset(self):
+        # the invariant the helper heuristic grades, end to end: observe runs
+        # the curated pattern and the heuristic together, build publishes
+        # the single file observe picked. each fixture repo ships the payload
+        # beside a companion build, like the three real releases this branch
+        # fixed; without the heuristic the companion would win whenever the
+        # pattern had drifted or gone missing
+        repos = ["https://github.com/a/diag-repo",
+                 "https://github.com/a/fwprobe-repo",
+                 "https://github.com/a/plain-repo",
+                 "https://github.com/a/restore-repo"]
+        manual = (
+            '# comment above every table\n'
+            '["https://github.com/a/diag-repo"]\n'
+            'asset_pattern = \'^ps5-control-hub-v\\d+\\.elf$\'\n'
+            '\n'
+            '["https://github.com/a/restore-repo"]\n'
+            'asset_pattern = \'^web-browser-fullscreen\'\n')
+        releases = {
+            "https://github.com/a/fwprobe-repo":
+                ["auto-mvfg120.elf", "fwprobe.elf", "mvfg120.elf"],
+            "https://github.com/a/restore-repo":
+                ["web-browser-fullscreen-v0.1b.elf",
+                 "web-browser-restore-v0.1b.elf"],
+            "https://github.com/a/diag-repo":
+                ["ps5-control-hub-v021.elf",
+                 "ps5-control-hub-diag-v021.elf"],
+            "https://github.com/a/plain-repo": ["plain.elf"],
+        }
+        with TemporaryDirectory() as tmp:
+            s = write(Path(tmp), additional=repos, manual=manual)
+            slots_map, _ = quiet(lambda: slots(s))
+
+            def release_for(url, include_prereleases=False):
+                return {"tag_name": "v1.0",
+                        "published_at": "2026-10-21T20:55:47Z",
+                        "assets": [{"name": n,
+                                    "browser_download_url": f"{url}/d/{n}"}
+                                   for n in releases[url]]}
+            with mock.patch.object(catalog, "latest_release",
+                                   side_effect=release_for), \
+                    mock.patch.object(catalog, "repo_metadata",
+                                     return_value={"name": "Tool",
+                                                  "description": "d"}):
+                facts, _ = quiet(lambda: catalog.observe(list(slots_map.values())))
+            built, _printed = quiet(lambda: catalog.build(s, slots_map, facts))
+            document, _counters = built
+        offenders = [p["filename"] for p in document["payloads"]
+                    if catalog._is_helper(p["filename"])
+                    and "helper" not in p["source"].rsplit("/", 1)[-1].lower()]
+        self.assertEqual(offenders, [],
+                         "built catalogue carries companion builds, not payloads")
+
 
 class Corrections(unittest.TestCase):
     def test_empty_table_corrects_nothing(self):
@@ -434,6 +487,26 @@ class AssetSelection(unittest.TestCase):
                   {"name": "ftpsrv-ps5.elf", "browser_download_url": ""}]
         chosen, *_ = catalog.pick_asset(assets, "", "https://github.com/a/b")
         self.assertEqual(chosen["name"], "ftpsrv-ps5.elf")
+
+    def test_companion_builds_never_outrank_the_payload(self):
+        # one property over the whole vocabulary: whatever companion name
+        # shape upstream ships, the payload must be what gets published
+        for token in catalog.HELPER_TOKENS + catalog.PROBE_SUBSTRINGS:
+            for companion in (f"mytool-{token}.elf", f"mytool-{token}-v2.elf"):
+                assets = [{"name": "mytool.elf", "browser_download_url": ""},
+                          {"name": companion, "browser_download_url": ""}]
+                chosen, *_ = catalog.pick_asset(assets, "",
+                                               "https://github.com/a/b")
+                self.assertEqual(chosen["name"], "mytool.elf",
+                                 f"{companion} outranked the payload")
+
+    def test_latest_token_is_not_a_helper_marker(self):
+        # substring matching would call "latest" a test build; token
+        # matching must not
+        assets = [{"name": "mvfg-latest.elf", "browser_download_url": ""},
+                  {"name": "mvfg-restore.elf", "browser_download_url": ""}]
+        chosen, *_ = catalog.pick_asset(assets, "", "https://github.com/a/b")
+        self.assertEqual(chosen["name"], "mvfg-latest.elf")
 
 
 # ─── releases digest ─────────────────────────────────────────────────
