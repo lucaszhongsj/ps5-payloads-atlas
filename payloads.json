@@ -914,14 +914,14 @@
     {
       "id": "ps5-mvfg",
       "name": "ps5-mvfg",
-      "filename": "fwprobe.elf",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/fwprobe.elf",
+      "filename": "auto-mvfg120.elf",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
       "source": "https://github.com/swordpdf/ps5-mvfg",
       "author": "Swordpdf",
       "description": "Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu",
       "version": "v0.9",
       "category": "Utilities & Tools",
-      "checksum": "69b754e7c988f09a32b1cc53861460e375e034a3ec37cee9594d0b2173e64e58",
+      "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
       "last_update": "2026-12-05T06:43:11+08:00"
     },
     {
@@ -1044,14 +1044,14 @@
     {
       "id": "ps5-web-browser-fullscreen",
       "name": "ps5-web-browser-fullscreen",
-      "filename": "web-browser-restore-v0.1b.elf",
-      "url": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.1b/web-browser-restore-v0.1b.elf",
+      "filename": "web-browser-fullscreen-v0.1b.elf",
+      "url": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.1b/web-browser-fullscreen-v0.1b.elf",
       "source": "https://github.com/owendswang/ps5-web-browser-fullscreen",
       "author": "owendswang",
       "description": "Make PS5 web browser opens in fullscreen mode.",
       "version": "v0.1b",
       "category": "Utilities & Tools",
-      "checksum": "337035a591c05ee8ffc41a5c94acec1cc9d6dfba266e78af89e503f1e18936a3",
+      "checksum": "520977607a22ecdf51c8d8b75360486026e0bd8780ded8026c3456fac7997a97",
       "last_update": "2026-11-10T15:54:49+08:00"
     },
     {
@@ -1148,15 +1148,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.24.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.24/ps5upload-13.1.24.elf",
+      "filename": "ps5upload-13.1.25.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.25/ps5upload-13.1.25.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v13.1.24",
+      "version": "v13.1.25",
       "category": "Networking & Servers",
-      "checksum": "e9a936986d17b3aa0a6d016883b262c08f223550889d1d926ae31a4f19a34471",
-      "last_update": "2026-12-10T17:22:04+08:00"
+      "checksum": "61a89b9a8a93bf949062a31f5335499f92cd8343807b190db3177a2dad022a53",
+      "last_update": "2026-12-10T23:32:56+08:00"
     },
     {
       "id": "pswloader",
