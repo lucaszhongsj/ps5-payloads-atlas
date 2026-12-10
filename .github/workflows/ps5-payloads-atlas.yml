@@ -50,6 +50,10 @@ jobs:
         with:
           python-version: '3.x'
 
+      # 0) Unit tests: the pure logic of catalog.py, run before anything touches the network.
+      - name: Unit tests
+        run: python -m unittest discover -s tests
+
       # 1) Collect: writes sources/mirror/ only; manual/ is never touched, and a failed fetch keeps the old snapshot.
       - name: Collect upstream lists
         run: python scripts/atlas.py collect

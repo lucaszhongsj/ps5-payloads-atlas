@@ -154,6 +154,7 @@ skip = true
 asset_pattern = '^ps5cleanup_v[0-9.]+\.elf$'
 skip_prerelease = true
 
+# publishes only pre-releases; every build is a working payload, so keep watching them
 ["https://github.com/XXD3V3L0P3RXX/BlackwireSMB"]
 track_prerelease = true
 # publishes only pre-releases; every build is a working payload, so keep watching them

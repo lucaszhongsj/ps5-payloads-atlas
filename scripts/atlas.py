@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """The atlas pipeline behind one entry point — five stages, one command each.
 
+    python scripts/atlas.py check              # local self-test: all the steps above minus the network
     python scripts/atlas.py collect [--force]   # refresh mirror snapshots (network)
     python scripts/atlas.py build [--offline]   # observe + shape the catalogue (network)
     python scripts/atlas.py render              # refresh the README page (idempotent)
@@ -112,8 +113,33 @@ def cmd_site(settings: Settings, argv: list[str]) -> None:
     print(f"Packed {settings.site_dir.name}/: {packed}")
 
 
+def cmd_check(settings: Settings, argv: list[str]) -> None:
+    """One-command local self-test: unit tests, then build --offline + render.
+
+    build --offline reuses build/releases.json, so after one networked
+    `build` this stage needs no network at all. On a fresh clone run
+    `python scripts/atlas.py build` once first — it is the only stage here
+    that talks to the network.
+    """
+    import subprocess
+    stages = [
+        ("unit tests", [sys.executable, "-m", "unittest", "discover", "-s", "tests"]),
+        ("build --offline", [sys.executable, "scripts/atlas.py", "build", "--offline"]),
+        ("render", [sys.executable, "scripts/atlas.py", "render"]),
+    ]
+    failed = []
+    for name, stage_argv in stages:
+        print(f"== {name} ==")
+        if subprocess.run(stage_argv, cwd=settings.root).returncode != 0:
+            failed.append(name)
+    if failed:
+        sys.exit(f"check failed: {', '.join(failed)}")
+    print("check: all green")
+
+
 COMMANDS = {"collect": cmd_collect, "build": cmd_build,
-            "render": cmd_render, "mirror": cmd_mirror, "site": cmd_site}
+            "render": cmd_render, "mirror": cmd_mirror, "site": cmd_site,
+            "check": cmd_check}
 
 
 def main(argv: list[str]) -> None:

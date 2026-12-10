@@ -28,7 +28,7 @@ Take CI's version for conflicted generated files; discard local artifact changes
 ## Local check
 
 ```bash
-python scripts/atlas.py collect && python scripts/atlas.py build && python scripts/atlas.py render
+python scripts/atlas.py check
 ```
 
-`build` must end with `Wrote payloads.json` and no `error:` lines.
+One command: unit tests, then `build --offline` (reuses the cached release observations — no network after one networked `build`) and `render`. On a fresh clone, run `python scripts/atlas.py build` once first so the cache exists; after that `check` is hermetic. It must end with `check: all green`.

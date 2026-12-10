@@ -515,13 +515,15 @@ class LatestRelease(unittest.TestCase):
     def test_newer_prerelease_wins_over_older_stable(self):
         with mock.patch.object(catalog, "gh_api",
                                return_value=[self.PRERELEASE, self.STABLE]):
-            release = catalog.latest_release("https://github.com/a/tool")
+            release = catalog.latest_release("https://github.com/a/tool",
+                                            skip_prerelease=False)
         self.assertEqual(release["tag_name"], "v1.1-rc1")
 
     def test_draft_on_top_does_not_hide_the_newest_published(self):
         with mock.patch.object(catalog, "gh_api",
                                return_value=[self.DRAFT, self.PRERELEASE, self.STABLE]):
-            release = catalog.latest_release("https://github.com/a/tool")
+            release = catalog.latest_release("https://github.com/a/tool",
+                                           skip_prerelease=False)
         self.assertEqual(release["tag_name"], "v1.1-rc1")
 
     def test_stable_only_repo_is_unchanged(self):
@@ -532,7 +534,8 @@ class LatestRelease(unittest.TestCase):
     def test_forgejo_lists_use_the_limit_page(self):
         with mock.patch.object(catalog, "forgejo_api",
                                return_value=[self.PRERELEASE]) as api:
-            release = catalog.latest_release("https://codeberg.org/a/tool")
+            release = catalog.latest_release("https://codeberg.org/a/tool",
+                                          skip_prerelease=False)
         api.assert_called_once_with("codeberg.org", "repos/a/tool/releases?limit=10")
         self.assertEqual(release["tag_name"], "v1.1-rc1")
 
