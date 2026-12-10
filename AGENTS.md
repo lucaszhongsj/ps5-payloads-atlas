@@ -2,33 +2,24 @@
 
 ## Contributing
 
-Suggesting a repository, or reporting an entry that is wrong or outdated: open an issue with the **Add a repository** or **Fix a catalogue entry** template — the owner lands accepted changes by hand and credits the suggester in the commit message. Pull requests touching `sources/manual/` are closed with thanks and redirected to those templates.
+Suggesting a repository, or reporting an entry that is wrong or outdated: open an issue with the **Add a repository** or **Fix a catalogue entry** template — the owner lands accepted changes by hand and credits the suggester in the commit message.
 
-Pull requests touching generated files (`payloads.json`, `payloads-cn.json`, `README.md`, `sources/mirror/`, `_site/`, `build/`) are also closed with thanks — CI produces them, so they can never be accepted; fix the source instead (`sources/manual/additional.json`, `sources/manual/manual.toml`, `scripts/catalog.py`).
+First, check that the repository is not already listed: https://lucaszhongsj.github.io/ps5-payloads-atlas/payloads.json
 
-Improvements to `scripts/`, the CI workflow, rendered pages or documentation are welcome as pull requests.
-
-Check first the repository is not already listed: https://lucaszhongsj.github.io/ps5-payloads-atlas/payloads.json
+Pull requests touching `sources/manual/` are closed with thanks and redirected: catalogue content goes through the issue templates above. Pull requests editing generated files directly (`payloads.json`, `payloads-cn.json`, `README.md`, `_site/`, `build/`, and the mirrored snapshots in `sources/mirror/` — collect rewrites those from upstream) are also closed. Changes to `scripts/`, the CI workflow or tests are welcome as pull requests.
 
 ## Landing changes into main
 
-Never commit generated files (`payloads.json`, `payloads-cn.json`, `README.md`, `sources/mirror/`, `_site/`, `build/`): human commits contain only `sources/` and `scripts/`, and CI rebuilds the generated snapshot on every push of those directories to main. Fix generated content at its source (`sources/manual/additional.json`, `sources/manual/manual.toml`, `scripts/catalog.py`).
+Never edit generated files (`payloads.json`, `payloads-cn.json`, `README.md`, `sources/mirror/*.json`, `_site/`, `build/`) — and therefore never commit them: the catalogue workflow rebuilds them on every push of `sources/manual/` or `scripts/` to main, so hand-made changes are overwritten and fight the next automated one. Catalogue entries live in `sources/manual/` and are suggested through the issue templates above.
 
-When a rebase stops on a conflict in generated files, take CI's version:
-
-```bash
-git checkout origin/main -- payloads.json payloads-cn.json README.md sources/mirror/
-git add payloads.json payloads-cn.json README.md sources/mirror/
-```
-
-Local changes to generated files can be thrown away freely — CI regenerates them; never stash them.
+CI and humans both write main, so a rejected push is normal. Run the fixed loop instead of improvising — the only correct resolution for generated-file conflicts is to take CI's version. Discard local changes to the generated files freely — CI owns them and regenerates them.
 
 ## Local check
 
-Before opening an improvement pull request, run this once:
+Before opening an improvement pull request, run this on the branch:
 
 ```bash
 python scripts/atlas.py check
 ```
 
-It must end with `check: all green`.
+One command: the unit tests, then a build of the catalogue — networked on a fresh clone, where it seeds the release cache for later reuse — then a cached rebuild, then the README render. Success is the line `check: all green`; a failing stage exits non-zero and names itself.
