@@ -114,14 +114,18 @@ def cmd_site(settings: Settings, argv: list[str]) -> None:
 
 
 def cmd_check(settings: Settings, argv: list[str]) -> None:
-    """One-command local self-test: unit tests, then build --offline + render.
+    """One-command local self-test: unit tests, then build + render.
 
-    build --offline reuses build/releases.json, so after one networked
-    `build` this stage needs no network at all. On a fresh clone run
-    `python scripts/atlas.py build` once first — it is the only stage here
-    that talks to the network.
+    One networked `build` seeds build/releases.json; after that build
+    reuses the cache. On a fresh clone check runs that networked build
+    itself, so one command works on any clone.
     """
     import subprocess
+    if not settings.facts_file.exists():
+        print("== build (first run; seeds the cache) ==")
+        if subprocess.run([sys.executable, "scripts/atlas.py", "build"],
+                         cwd=settings.root).returncode != 0:
+            sys.exit("check failed: build")
     stages = [
         ("unit tests", [sys.executable, "-m", "unittest", "discover", "-s", "tests"]),
         ("build --offline", [sys.executable, "scripts/atlas.py", "build", "--offline"]),

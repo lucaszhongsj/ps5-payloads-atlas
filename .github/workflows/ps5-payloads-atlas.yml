@@ -10,11 +10,13 @@ name: ps5-payloads-atlas
 on:
   schedule:
     - cron: '15 */6 * * *' # every 6 hours. ( 08:15 / 14:15 / 20:15 / 02:15 in UTC+8 )
-  # Manual catalogue edits land in sources/manual/. A push there rebuilds the
-  # catalogue immediately; the paths filter keeps unrelated pushes out.
+  # Manual catalogue edits and pipeline improvements land via reviewed pull
+  # requests; a merge to main rebuilds the catalogue immediately. The paths
+  # filter keeps unrelated pushes out.
   push:
     paths:
       - 'sources/manual/**'
+      - 'scripts/**'
   workflow_dispatch:
 
 permissions:
