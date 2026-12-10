@@ -265,14 +265,14 @@
       "id": "haul",
       "name": "Haul",
       "filename": "haul.elf",
-      "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.6.5/haul.elf",
+      "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.6.6/haul.elf",
       "source": "https://github.com/dang3rzone/haul",
       "author": "dang3rzone",
       "description": "See every game on every drive of your jailbroken PS5 and move them safely between internal storage, M.2 and USB. Upgraded file management system.",
-      "version": "v0.6.5",
+      "version": "v0.6.6",
       "category": "Utilities & Tools",
-      "checksum": "affad7f124ff70399c670986bcd2f8a9a3192322ba78e3cfcc0eb02fb502fe9a",
-      "last_update": "2026-12-09T16:32:54+08:00"
+      "checksum": "b21607fb187ed726771538f60a7d21a7a2aafb1f9a1de308fdbb07842dd667f5",
+      "last_update": "2026-12-10T17:44:09+08:00"
     },
     {
       "id": "hearbridge-ps5",
@@ -343,14 +343,14 @@
       "id": "kraken-mount",
       "name": "kraken-mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.4/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.5/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount",
       "author": "quer3q",
       "description": "Minimalist PS5 game mounter",
-      "version": "v0.4.4",
+      "version": "v0.4.5",
       "category": "Utilities & Tools",
-      "checksum": "196d13b899063901ddad9fa0b9f571a6db9c363874feceb2bbada1ad7b91e820",
-      "last_update": "2026-12-02T23:01:14+08:00"
+      "checksum": "aa60afbca183c9f3636a5a381e570af0feab6bb6d371f9acddd1220e8640460f",
+      "last_update": "2026-12-10T22:09:02+08:00"
     },
     {
       "id": "kstuff-lite-drakmor-fpkg-optimized",
@@ -927,15 +927,15 @@
     {
       "id": "ps5-patchdl",
       "name": "ps5-patchdl",
-      "filename": "patchdl_0.3.14.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.14/patchdl_0.3.14.elf",
+      "filename": "patchdl_0.3.15.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.15/patchdl_0.3.15.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl",
       "author": "knutwurst",
       "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
-      "version": "v0.3.14",
+      "version": "v0.3.15",
       "category": "Utilities & Tools",
-      "checksum": "9fad5acfb60be984da6f401f559669153102fbb072f7f27de67ebed5161c1f10",
-      "last_update": "2026-12-09T21:05:54+08:00"
+      "checksum": "c992687dab04802df887213a745aa52035e62f31fa78f99b1b0dda1ac141c8ed",
+      "last_update": "2026-12-10T16:38:19+08:00"
     },
     {
       "id": "ps5-payload-manager",
@@ -992,15 +992,15 @@
     {
       "id": "ps5-syslang",
       "name": "ps5-syslang",
-      "filename": "syslang-zh-hans-v0.3.elf",
-      "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-zh-Hans-v0.3.elf",
+      "filename": "syslang-zh-hans-v0.4.elf",
+      "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.4/syslang-zh-Hans-v0.4.elf",
       "source": "https://github.com/owendswang/ps5-syslang",
       "author": "owendswang",
       "description": "Small PS5 payload for switching the ShellUI system language.",
-      "version": "v0.3",
+      "version": "v0.4",
       "category": "Utilities & Tools",
-      "checksum": "9a5c270219aae9e3df64f03f487da2c3f1c5613026fb04ee6077cf75881874ba",
-      "last_update": "2026-10-19T00:22:59+08:00"
+      "checksum": "21a76d605cc8637b4d7f12e4cbccd3b1e5a0edbdc3e10be0579819d6f5fdc19d",
+      "last_update": "2026-12-10T22:31:26+08:00"
     },
     {
       "id": "ps5-tabshifter",
@@ -1148,15 +1148,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.22.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.22/ps5upload-13.1.22.elf",
+      "filename": "ps5upload-13.1.24.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.24/ps5upload-13.1.24.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v13.1.22",
+      "version": "v13.1.24",
       "category": "Networking & Servers",
-      "checksum": "bee91202e62a6e91c247fbfbc0f6530ecc6bfeb1884ac987e86de9fd059e4aac",
-      "last_update": "2026-12-10T09:26:00+08:00"
+      "checksum": "e9a936986d17b3aa0a6d016883b262c08f223550889d1d926ae31a4f19a34471",
+      "last_update": "2026-12-10T17:22:04+08:00"
     },
     {
       "id": "pswloader",
@@ -1222,6 +1222,19 @@
       "category": "Utilities & Tools",
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "last_update": "2026-11-09T04:02:14+08:00"
+    },
+    {
+      "id": "shadowripper",
+      "name": "ShadowRipper",
+      "filename": "shadowripper-v1.0.3.elf",
+      "url": "https://github.com/Muhammad939/ShadowRipper/releases/download/v1.0.3/shadowripper-v1.0.3.elf",
+      "source": "https://github.com/muhammad939/shadowripper",
+      "author": "Muhammad939",
+      "description": "A PS5 homebrew ELF payload to rip game discs and installed titles to an exFAT USB drive with SHA-256 verification and a console-style web UI. Outputs mount-ready backups and burnable disc images for PC Blu-ray burners (PS5 drive is read-only).",
+      "version": "v1.0.3",
+      "category": "Utilities & Tools",
+      "checksum": "71992fd5f8a5cfbcce6defa7b1c02766826d4ef5687ebeccee0962cc9b19db33",
+      "last_update": "2026-12-07T18:08:51+08:00"
     },
     {
       "id": "shsrv",
