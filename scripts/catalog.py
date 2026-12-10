@@ -319,7 +319,7 @@ ADDITIONAL = "additional"
 INTAKE = "intake"
 CORRECTION = "correction"
 # Keys allowed in manual.toml. Any other key (category, once) is a dead branch: zero uses in the data.
-MANUAL_KEYS = ("asset_pattern", "skip", "skip_prerelease", "track_prerelease")
+MANUAL_KEYS = ("asset_pattern", "skip", "track_prerelease")
 # a mirror shedding many repos at once is almost always upstream truncation or a revamp, not a real purge.
 SHRINK_RATIO = 0.7
 SHRINK_FLOOR = 10
@@ -419,8 +419,6 @@ def read_manual(settings: Settings) -> list[dict]:
         if "skip" in body and body["skip"] is not True:
             sys.exit(f"error: {path}: [{url}] skip must be `true`; "
                      "the reason belongs in a comment above the table")
-        if "skip_prerelease" in body and body["skip_prerelease"] is not True:
-            sys.exit(f"error: {path}: [{url}] skip_prerelease must be `true`")
         if "track_prerelease" in body and body["track_prerelease"] is not True:
             sys.exit(f"error: {path}: [{url}] track_prerelease must be `true`")
         entries.append({"url": url, **body})
@@ -642,7 +640,7 @@ def _wrong_platform(name: str) -> bool:
     return any(marker in lowered for marker in WRONG_PLATFORM_MARKERS)
 
 
-def latest_release(repo_url: str, skip_prerelease: bool = True) -> dict | None:
+def latest_release(repo_url: str, include_prereleases: bool = False) -> dict | None:
     """The newest release; drafts never ship.
 
     Both APIs list releases newest-first and include pre-releases — only the
@@ -650,10 +648,9 @@ def latest_release(repo_url: str, skip_prerelease: bool = True) -> dict | None:
     `-rc` or `-beta` updates the catalogue without waiting for a stable tag,
     but a catalogue of shipped payloads should not track test builds by
     default: a pre-release never a second redeems a console file. A repo
-    whose meaningful releases are pre-releases opted back in with
-    `track_prerelease` in manual.toml; `skip_prerelease` additionally looks
-    past diagnostic pre-releases even when tracking is on. Ten entries are
-    scanned so a stale draft on top cannot hide the newest published one.
+    whose meaningful releases are pre-releases opts back in with
+    `track_prerelease` in manual.toml. Ten entries are scanned so a stale
+    draft on top cannot hide the newest published one.
     """
     info = parse_repo_url(repo_url)
     if not info:
@@ -665,7 +662,7 @@ def latest_release(repo_url: str, skip_prerelease: bool = True) -> dict | None:
     for release in releases:
         if not isinstance(release, dict) or release.get("draft"):
             continue
-        if skip_prerelease and release.get("prerelease"):
+        if not include_prereleases and release.get("prerelease"):
             continue
         return release
     return None
@@ -785,7 +782,7 @@ def resolve(slot: dict) -> dict:
     print(f"Checking {repo_url}...")
     # track_prerelease opts a repo back into pre-release watching; every other
     # repo stops at the newest stable release.
-    release = latest_release(repo_url, not slot.get("track_prerelease"))
+    release = latest_release(repo_url, include_prereleases=bool(slot.get("track_prerelease")))
     if not release:
         facts["reason"] = "no release found (or repo unreachable)"
         return facts

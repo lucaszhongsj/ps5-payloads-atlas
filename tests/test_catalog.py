@@ -226,20 +226,6 @@ class Corrections(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 read_manual(s)
 
-    def test_skip_prerelease_must_be_true(self):
-        with TemporaryDirectory() as tmp:
-            s = write(Path(tmp), additional=[],
-                      manual='["https://github.com/a/t"]\nskip_prerelease = false\n')
-            with self.assertRaises(SystemExit):
-                read_manual(s)
-
-    def test_skip_prerelease_is_carried_into_the_slot(self):
-        with TemporaryDirectory() as tmp:
-            s = write(Path(tmp), additional=["https://github.com/a/t"],
-                      manual='["https://github.com/a/t"]\nskip_prerelease = true\n')
-            self.assertTrue(slots(s)["https://github.com/a/t"]["skip_prerelease"])
-
-
 class Manifest(unittest.TestCase):
     def test_mirror_needs_a_url(self):
         with TemporaryDirectory() as tmp:
@@ -516,14 +502,14 @@ class LatestRelease(unittest.TestCase):
         with mock.patch.object(catalog, "gh_api",
                                return_value=[self.PRERELEASE, self.STABLE]):
             release = catalog.latest_release("https://github.com/a/tool",
-                                            skip_prerelease=False)
+                                            include_prereleases=True)
         self.assertEqual(release["tag_name"], "v1.1-rc1")
 
     def test_draft_on_top_does_not_hide_the_newest_published(self):
         with mock.patch.object(catalog, "gh_api",
                                return_value=[self.DRAFT, self.PRERELEASE, self.STABLE]):
             release = catalog.latest_release("https://github.com/a/tool",
-                                           skip_prerelease=False)
+                                           include_prereleases=True)
         self.assertEqual(release["tag_name"], "v1.1-rc1")
 
     def test_stable_only_repo_is_unchanged(self):
@@ -535,7 +521,7 @@ class LatestRelease(unittest.TestCase):
         with mock.patch.object(catalog, "forgejo_api",
                                return_value=[self.PRERELEASE]) as api:
             release = catalog.latest_release("https://codeberg.org/a/tool",
-                                          skip_prerelease=False)
+                                          include_prereleases=True)
         api.assert_called_once_with("codeberg.org", "repos/a/tool/releases?limit=10")
         self.assertEqual(release["tag_name"], "v1.1-rc1")
 
@@ -543,24 +529,17 @@ class LatestRelease(unittest.TestCase):
         with mock.patch.object(catalog, "gh_api", return_value=[]):
             self.assertIsNone(catalog.latest_release("https://github.com/a/tool"))
 
-    def test_skip_prerelease_takes_the_newest_stable(self):
+    def test_default_takes_the_newest_stable(self):
         with mock.patch.object(catalog, "gh_api",
                                return_value=[self.PRERELEASE, self.STABLE]):
             release = catalog.latest_release("https://github.com/a/tool",
-                                             skip_prerelease=True)
+                                             include_prereleases=False)
         self.assertEqual(release["tag_name"], "v1.0")
 
-    def test_skip_prerelease_can_exhaust_the_list(self):
+    def test_default_returns_none_when_only_prereleases(self):
         with mock.patch.object(catalog, "gh_api", return_value=[self.PRERELEASE]):
             self.assertIsNone(catalog.latest_release("https://github.com/a/tool",
-                                                     skip_prerelease=True))
-
-    def test_resolve_passes_the_skip_prerelease_flag(self):
-        with mock.patch.object(catalog, "latest_release", return_value=None) as latest:
-            catalog.resolve({"repo_url": "https://github.com/a/tool",
-                             "skip_prerelease": True})
-        latest.assert_called_once_with("https://github.com/a/tool", True)
-
+                                                     include_prereleases=False))
 
 # ─── build: field shaping ────────────────────────────────────────────
 

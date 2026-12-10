@@ -4,7 +4,7 @@
 # keys are:
 #   asset_pattern  a regex for picking the asset (re.search against the asset name, case-insensitive); which .elf ships is a judgement
 #   skip           true = do not list, across every source; the reason lives in the comment above the table, never in the data
-#   skip_prerelease  true = use the newest stable release; for repos whose pre-releases are test or diagnostic builds
+#   track_prerelease  true = use the newest release even when it is a pre-release; for repos whose meaningful releases are pre-releases
 # This file corrects, it does not add: if nothing lists the repo in a table, the build warns and skips the entry — it belongs in additional.json beside this file.
 
 # catalogued from their GitHub sources — the Forgejo identities are lagging
@@ -93,7 +93,7 @@ asset_pattern = '^syslang-zh-Hans'
 asset_pattern = '^web-file-mgr'
 
 # ships a pLinux5-NG-offsets.elf companion; list the payload only. The releases
-# are pre-releases, so skip_prerelease would leave the repo with none
+# are pre-releases, and the catalogue lists only shipped payloads by default
 ["https://github.com/pegasus-ps5/pegasus-dl"]
 skip = true
 
@@ -149,10 +149,10 @@ skip = true
 ["https://github.com/venezuelanbiggie24/machete-ps5-backup-manager"]
 skip = true
 
-# ships a liveshell-fast.elf variant beside the payload; list the payload only
+# ships a liveshell-fast.elf variant beside the payload; list the payload only.
+# Pre-releases are test builds, so the catalogue lists the newest stable release.
 ["https://github.com/xXBneutzerNameXx/PS5-Cleanup"]
 asset_pattern = '^ps5cleanup_v[0-9.]+\.elf$'
-skip_prerelease = true
 
 # publishes only pre-releases; every build is a working payload, so keep watching them
 ["https://github.com/XXD3V3L0P3RXX/BlackwireSMB"]
