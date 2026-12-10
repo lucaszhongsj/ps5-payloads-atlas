@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Classify, thank, redirect and close
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             // pull_request_target runs in the base-branch context; reading the PR file list (never checking out PR code) is fork-safe
