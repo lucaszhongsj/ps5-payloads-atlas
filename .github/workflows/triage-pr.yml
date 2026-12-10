@@ -1,8 +1,9 @@
 name: triage-pr
 
 on:
-  pull_request_target:
-    types: [opened]
+  push:
+    branches: [main]
+  workflow_dispatch:
 
 permissions:
   pull-requests: write
