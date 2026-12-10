@@ -538,14 +538,14 @@
       "id": "onionhen",
       "name": "onionHEN",
       "filename": "onionhen.elf",
-      "url": "https://gh-proxy.com/https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta4/OnionHEN.elf",
+      "url": "https://gh-proxy.com/https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta5/OnionHEN.elf",
       "source": "https://github.com/aydencharles/onionhen",
       "author": "aydencharles",
       "description": "Yet another HEN enabler for jailbroken PS5",
-      "version": "v1.0.0-beta4",
+      "version": "v1.0.0-beta5",
       "category": "System & Jailbreak",
-      "checksum": "3bc848afabb262ad35220dbe482bd5de16fbbf04c13369c1c5bfe1f3dffa68f0",
-      "last_update": "2026-12-09T22:58:16+08:00"
+      "checksum": "ee7335fc41cffdcd7702f0db141aaaba7c51fab96a1e485f6ec4f063e8bfa051",
+      "last_update": "2026-12-10T23:59:28+08:00"
     },
     {
       "id": "orbit-play-ps5",
