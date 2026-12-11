@@ -265,14 +265,14 @@
       "id": "haul",
       "name": "Haul",
       "filename": "haul.elf",
-      "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.6.6/haul.elf",
+      "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.7.0/haul.elf",
       "source": "https://github.com/dang3rzone/haul",
       "author": "dang3rzone",
-      "description": "See every game on every drive of your jailbroken PS5 and move them safely between internal storage, M.2 and USB. Upgraded file management system.",
-      "version": "v0.6.6",
+      "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
+      "version": "v0.7.0",
       "category": "Utilities & Tools",
-      "checksum": "b21607fb187ed726771538f60a7d21a7a2aafb1f9a1de308fdbb07842dd667f5",
-      "last_update": "2026-12-10T17:44:09+08:00"
+      "checksum": "cf939fdaab5f71f5fc3fdc942377dbedebbd1e1077aefc699f19a436cc570bc1",
+      "last_update": "2026-12-11T22:40:00+08:00"
     },
     {
       "id": "hearbridge-ps5",
@@ -538,14 +538,14 @@
       "id": "onionhen",
       "name": "onionHEN",
       "filename": "onionhen.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta5/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta6/OnionHEN.elf",
       "source": "https://github.com/aydencharles/onionhen",
       "author": "aydencharles",
       "description": "Yet another toolbox for jailbroken PS5",
-      "version": "v1.0.0-beta5",
+      "version": "v1.0.0-beta6",
       "category": "System & Jailbreak",
-      "checksum": "ee7335fc41cffdcd7702f0db141aaaba7c51fab96a1e485f6ec4f063e8bfa051",
-      "last_update": "2026-12-10T23:59:28+08:00"
+      "checksum": "59df71ea09c878cd881c64ab727c57894ae02f50ca1dab1652df52c8dde0c4b8",
+      "last_update": "2026-12-11T20:51:20+08:00"
     },
     {
       "id": "orbit-play-ps5",
@@ -819,19 +819,6 @@
       "category": "Utilities & Tools",
       "checksum": "1013c23b12980e1bc97decc150c8cd5abc8447dc03cf86dbd106266dd000a6e1",
       "last_update": "2026-06-19T20:34:09+08:00"
-    },
-    {
-      "id": "ps5-fpsunlocker-gta6",
-      "name": "ps5-fpsunlocker-gta6",
-      "filename": "vicetuner_v2.2.0.elf",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.2.0/ViceTuner_v2.2.0.elf",
-      "source": "https://github.com/hsgod/ps5-fpsunlocker-gta6",
-      "author": "HSgod",
-      "description": "ViceTuner - Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
-      "version": "v2.2.0",
-      "category": "Utilities & Tools",
-      "checksum": "8a3ddf04cc24740feee3da2be12aae299b74ce308fcb3d97ab1fde409b9d9b46",
-      "last_update": "2026-12-09T23:12:04+08:00"
     },
     {
       "id": "ps5-game-compressor",
@@ -1161,15 +1148,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.27.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.27/ps5upload-13.1.27.elf",
+      "filename": "ps5upload-13.1.29.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.29/ps5upload-13.1.29.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v13.1.27",
+      "version": "v13.1.29",
       "category": "Networking & Servers",
-      "checksum": "080b6aa80d0a91f62d89cf92fe3a076f39a5d739e3021de680c967a012307138",
-      "last_update": "2026-12-11T12:34:18+08:00"
+      "checksum": "745acf8058655393d52f9d37195f9c962d86675ea4e17cfe67c399e43cf0930e",
+      "last_update": "2026-12-11T22:51:40+08:00"
     },
     {
       "id": "pswloader",
@@ -1287,6 +1274,19 @@
       "category": "Utilities & Tools",
       "checksum": "2ef04b0bc8fc1932b29da1a53336c40ed0a3f6a945a0746bef2e5dde52149701",
       "last_update": "2026-06-18T22:24:15+08:00"
+    },
+    {
+      "id": "vicetuner",
+      "name": "ViceTuner",
+      "filename": "vicetuner_v2.3.0.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.0/ViceTuner_v2.3.0.elf",
+      "source": "https://github.com/hsgod/vicetuner",
+      "author": "HSgod",
+      "description": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
+      "version": "v2.3.0",
+      "category": "Utilities & Tools",
+      "checksum": "61e41f3c9a4f1509611fc8e367fc96123b9d77dabb429dfbd9eb797cefe7ac63",
+      "last_update": "2026-12-11T20:57:45+08:00"
     },
     {
       "id": "websrv",
