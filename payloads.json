@@ -265,27 +265,27 @@
       "id": "haul",
       "name": "Haul",
       "filename": "haul.elf",
-      "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.7.0/haul.elf",
+      "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.7.1/haul.elf",
       "source": "https://github.com/dang3rzone/haul",
       "author": "dang3rzone",
       "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
-      "version": "v0.7.0",
+      "version": "v0.7.1",
       "category": "Utilities & Tools",
-      "checksum": "cf939fdaab5f71f5fc3fdc942377dbedebbd1e1077aefc699f19a436cc570bc1",
-      "last_update": "2026-12-11T22:40:00+08:00"
+      "checksum": "829c517d7c524a44e7ae13c1d4fafb4f5b629b151d848fae461ffa69b5777339",
+      "last_update": "2026-12-12T17:06:19+08:00"
     },
     {
       "id": "hearbridge-ps5",
       "name": "HearBridge-PS5",
-      "filename": "hearbridge-1.4.5.elf",
-      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.5/HearBridge-1.4.5.elf",
+      "filename": "hearbridge-1.5.0.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.0/HearBridge-1.5.0.elf",
       "source": "https://github.com/x-f1reball-x/hearbridge-ps5",
       "author": "x-f1reball-x",
       "description": "Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5",
-      "version": "v1.4.5",
+      "version": "v1.5.0",
       "category": "Utilities & Tools",
-      "checksum": "b27618d078207db57d6187261184453da0228079158db1081e97ee1404e01fb6",
-      "last_update": "2026-12-12T03:46:07+08:00"
+      "checksum": "a99c94b742378e0abb6d432b7f73adb661d5d0a3e0d8b99b6f39411f7435dccf",
+      "last_update": "2026-12-12T13:05:25+08:00"
     },
     {
       "id": "hush",
@@ -1148,15 +1148,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.30.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.30/ps5upload-13.1.30.elf",
+      "filename": "ps5upload-13.1.31.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.31/ps5upload-13.1.31.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v13.1.30",
+      "version": "v13.1.31",
       "category": "Networking & Servers",
-      "checksum": "5d2c72b9836bdceb65e86429e10a50d2b416b1f2d1fb65ae54cc04dd2451dc41",
-      "last_update": "2026-12-12T03:37:17+08:00"
+      "checksum": "e6f69abd9a870e3eb87b2e1dd0925215c28c9b30658f6ce8cea4b1cad54c9388",
+      "last_update": "2026-12-12T15:43:35+08:00"
     },
     {
       "id": "pswloader",
