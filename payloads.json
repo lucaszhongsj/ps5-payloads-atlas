@@ -265,14 +265,14 @@
       "id": "haul",
       "name": "Haul",
       "filename": "haul.elf",
-      "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.7.1/haul.elf",
+      "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.8.0/haul.elf",
       "source": "https://github.com/dang3rzone/haul",
       "author": "dang3rzone",
       "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
-      "version": "v0.7.1",
+      "version": "v0.8.0",
       "category": "Utilities & Tools",
-      "checksum": "829c517d7c524a44e7ae13c1d4fafb4f5b629b151d848fae461ffa69b5777339",
-      "last_update": "2026-12-12T17:06:19+08:00"
+      "checksum": "d8656cd3885f0876d910ebf7dc25529d22c0a514bf0e7ef09cd050bf0f83e7f3",
+      "last_update": "2026-12-12T22:56:55+08:00"
     },
     {
       "id": "hearbridge-ps5",
@@ -771,15 +771,15 @@
     {
       "id": "ps5-dump-forge",
       "name": "ps5-dump-forge",
-      "filename": "ps5-dump-forge-0.6.3-ps5.elf",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.3/ps5-dump-forge-0.6.3-ps5.elf",
+      "filename": "ps5-dump-forge-0.6.4-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.4/ps5-dump-forge-0.6.4-ps5.elf",
       "source": "https://github.com/quer3q/ps5-dump-forge",
       "author": "quer3q",
       "description": "A toolkit for working with PS5 game dumps. Cross-platform - including the PS5 itself.",
-      "version": "v0.6.3",
+      "version": "v0.6.4",
       "category": "Utilities & Tools",
-      "checksum": "c7791e158642e8be979f7892ccba1f2a8163b4e0490e8a6ccf261eabb4eb138b",
-      "last_update": "2026-12-09T22:33:40+08:00"
+      "checksum": "033ae5e174f536ca416ab74c3bd0142d80bcc275fe9f128eaaf5c0a166795883",
+      "last_update": "2026-12-12T20:48:06+08:00"
     },
     {
       "id": "ps5-exporter",
@@ -914,28 +914,28 @@
     {
       "id": "ps5-mvfg-fsr4",
       "name": "ps5-mvfg-fsr4",
-      "filename": "ps5-fg-f4x.elf",
-      "url": "https://github.com/windystrife/ps5-mvfg-fsr4/releases/download/fsr4-f4x-20261207/ps5-fg-f4x.elf",
+      "filename": "ps5-fg-f7c.elf",
+      "url": "https://github.com/windystrife/ps5-mvfg-fsr4/releases/download/fsr4-f7c-20261213/ps5-fg-f7c.elf",
       "source": "https://github.com/windystrife/ps5-mvfg-fsr4",
       "author": "windystrife",
       "description": "Private working copy of Swordpdf/ps5-mvfg (GPL-3.0) for FSR4-Lite upscaler research",
-      "version": "fsr4-f4x-20261207",
+      "version": "fsr4-f7c-20261213",
       "category": "Utilities & Tools",
-      "checksum": "9b7d32b3c6bcbd8bdfb04b9c509c6445a200c8e8f0b3865652f841005c005606",
-      "last_update": "2026-12-07T18:09:03+08:00"
+      "checksum": "8c0d47904fc623d8fa53721719f6e84cbfbab01a60a7f8d4350f4a9ce7fb4c62",
+      "last_update": "2026-12-13T03:53:11+08:00"
     },
     {
       "id": "ps5-patchdl",
       "name": "ps5-patchdl",
-      "filename": "patchdl_0.3.15.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.15/patchdl_0.3.15.elf",
+      "filename": "patchdl_0.3.16.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.16/patchdl_0.3.16.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl",
       "author": "knutwurst",
       "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
-      "version": "v0.3.15",
+      "version": "v0.3.16",
       "category": "Utilities & Tools",
-      "checksum": "c992687dab04802df887213a745aa52035e62f31fa78f99b1b0dda1ac141c8ed",
-      "last_update": "2026-12-10T16:38:19+08:00"
+      "checksum": "2a8396ee08da771d6dca41a26d4a2242e12737ac2d37844b2f9ba9728b59bd40",
+      "last_update": "2026-12-12T20:46:24+08:00"
     },
     {
       "id": "ps5-payload-manager",
@@ -1148,15 +1148,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.31.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.31/ps5upload-13.1.31.elf",
+      "filename": "ps5upload-13.1.34.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.34/ps5upload-13.1.34.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v13.1.31",
+      "version": "v13.1.34",
       "category": "Networking & Servers",
-      "checksum": "e6f69abd9a870e3eb87b2e1dd0925215c28c9b30658f6ce8cea4b1cad54c9388",
-      "last_update": "2026-12-12T15:43:35+08:00"
+      "checksum": "4a135341d8efdc33d80302c858c7807a349aec0431aa7452895673af597e2a1c",
+      "last_update": "2026-12-13T09:45:47+08:00"
     },
     {
       "id": "pswloader",
