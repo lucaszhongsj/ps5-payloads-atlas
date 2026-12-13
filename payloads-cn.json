@@ -265,14 +265,14 @@
       "id": "haul",
       "name": "Haul",
       "filename": "haul.elf",
-      "url": "https://gh-proxy.com/https://github.com/Dang3rZone/Haul/releases/download/v0.8.0/haul.elf",
+      "url": "https://gh-proxy.com/https://github.com/Dang3rZone/Haul/releases/download/v1.0.0/haul.elf",
       "source": "https://github.com/dang3rzone/haul",
       "author": "dang3rzone",
       "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
-      "version": "v0.8.0",
+      "version": "v1.0.0",
       "category": "Utilities & Tools",
-      "checksum": "d8656cd3885f0876d910ebf7dc25529d22c0a514bf0e7ef09cd050bf0f83e7f3",
-      "last_update": "2026-12-12T22:56:55+08:00"
+      "checksum": "469ab124400c1ddc713aba8fc077233c41e705451bf1c9fb4a1817b74a65d0ac",
+      "last_update": "2026-12-14T03:51:35+08:00"
     },
     {
       "id": "hearbridge-ps5",
@@ -343,14 +343,14 @@
       "id": "kraken-mount",
       "name": "kraken-mount",
       "filename": "kraken-mount.elf",
-      "url": "https://gh-proxy.com/https://github.com/quer3q/kraken-mount/releases/download/v0.4.5/kraken-mount.elf",
+      "url": "https://gh-proxy.com/https://github.com/quer3q/kraken-mount/releases/download/v0.5.0/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount",
       "author": "quer3q",
-      "description": "Minimalist PS5 game mounter",
-      "version": "v0.4.5",
+      "description": "Minimalist PS5/PS4 game mounter and Library manager",
+      "version": "v0.5.0",
       "category": "Utilities & Tools",
-      "checksum": "aa60afbca183c9f3636a5a381e570af0feab6bb6d371f9acddd1220e8640460f",
-      "last_update": "2026-12-10T22:09:02+08:00"
+      "checksum": "bc01e55c2f4dc7c65a3a2f4a1abadce2fb2695db836348766af551e2d1409482",
+      "last_update": "2026-12-13T19:42:21+08:00"
     },
     {
       "id": "kstuff-lite-drakmor-fpkg-optimized",
@@ -473,14 +473,14 @@
       "id": "nexhen",
       "name": "nexHEN",
       "filename": "nexhen-ps5.elf",
-      "url": "https://gh-proxy.com/https://github.com/ItsJokerZz/nexHEN/releases/download/v1.05/nexHEN-PS5.elf",
+      "url": "https://gh-proxy.com/https://github.com/ItsJokerZz/nexHEN/releases/download/v1.10/nexHEN-PS5.elf",
       "source": "https://github.com/itsjokerzz/nexhen",
       "author": "ItsJokerZz",
       "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
-      "version": "v1.05",
+      "version": "v1.10",
       "category": "Utilities & Tools",
-      "checksum": "d4e5c8bcd550c7a7c23605956150e5b265505a59e83fde33406493e01676e7d1",
-      "last_update": "2026-12-10T07:26:33+08:00"
+      "checksum": "7ca88ac3bb30e45476188df820c33b652bb245baf06f8c910ea5a714c26e131b",
+      "last_update": "2026-12-13T19:19:01+08:00"
     },
     {
       "id": "noupdate",
@@ -538,14 +538,14 @@
       "id": "onionhen",
       "name": "onionHEN",
       "filename": "onionhen.elf",
-      "url": "https://gh-proxy.com/https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta6/OnionHEN.elf",
+      "url": "https://gh-proxy.com/https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta7/OnionHEN.elf",
       "source": "https://github.com/aydencharles/onionhen",
       "author": "aydencharles",
       "description": "Yet another toolbox for jailbroken PS5",
-      "version": "v1.0.0-beta6",
+      "version": "v1.0.0-beta7",
       "category": "System & Jailbreak",
-      "checksum": "59df71ea09c878cd881c64ab727c57894ae02f50ca1dab1652df52c8dde0c4b8",
-      "last_update": "2026-12-11T20:51:20+08:00"
+      "checksum": "7a3dcbaef129e78a1bac3a5b7044ba8ff1fcb03a1e762a00ef32ab5a638e993b",
+      "last_update": "2026-12-13T20:19:33+08:00"
     },
     {
       "id": "orbit-play-ps5",
@@ -719,28 +719,28 @@
     {
       "id": "ps5-cleanup",
       "name": "PS5-Cleanup",
-      "filename": "ps5cleanup_v1.7.elf",
-      "url": "https://gh-proxy.com/https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.7/ps5cleanup_v1.7.elf",
+      "filename": "ps5cleanup_v1.8.elf",
+      "url": "https://gh-proxy.com/https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.8/ps5cleanup_v1.8.elf",
       "source": "https://github.com/xxbneutzernamexx/ps5-cleanup",
       "author": "xXBneutzerNameXx",
       "description": "Clean up a jailbroken PS5 like new, no reinstall.",
-      "version": "v1.7",
+      "version": "v1.8",
       "category": "Utilities & Tools",
-      "checksum": "95805443e3a1bd5e4187dcdd4b30d6edab26e865b7d05590b9d98e1759cb0a3e",
-      "last_update": "2026-12-09T08:41:14+08:00"
+      "checksum": "38d0424a4ca88fe922e97a3816e2fd07a57afe7e53b996df1fd88c8f484df0ad",
+      "last_update": "2026-12-13T23:24:13+08:00"
     },
     {
       "id": "ps5-control-hub",
       "name": "PS5-Control-Hub",
-      "filename": "ps5-control-hub-v021.elf",
-      "url": "https://gh-proxy.com/https://github.com/coru182/PS5-Control-Hub/releases/download/v0.21/ps5-control-hub-v021.elf",
+      "filename": "ps5-control-hub-v026.elf",
+      "url": "https://gh-proxy.com/https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/ps5-control-hub-v026.elf",
       "source": "https://github.com/coru182/ps5-control-hub",
       "author": "coru182",
       "description": "Mouse and keyboard support for unsupported PS5 games",
-      "version": "v0.21",
+      "version": "v0.26",
       "category": "Utilities & Tools",
-      "checksum": "4452070f4452f6fd5b8c7c91bf5132a2c5776515840915e35a0e5ea879ce55e2",
-      "last_update": "2026-12-09T08:54:56+08:00"
+      "checksum": "71020a48f5b58fd8d718db49d17549ac036fcf8f66a92107c8d61f3f521307a1",
+      "last_update": "2026-12-13T12:21:40+08:00"
     },
     {
       "id": "ps5-date-time-sync",
@@ -912,19 +912,6 @@
       "last_update": "2026-12-05T06:43:11+08:00"
     },
     {
-      "id": "ps5-mvfg-fsr4",
-      "name": "ps5-mvfg-fsr4",
-      "filename": "ps5-fg-f7c.elf",
-      "url": "https://gh-proxy.com/https://github.com/windystrife/ps5-mvfg-fsr4/releases/download/fsr4-f7c-20261213/ps5-fg-f7c.elf",
-      "source": "https://github.com/windystrife/ps5-mvfg-fsr4",
-      "author": "windystrife",
-      "description": "Private working copy of Swordpdf/ps5-mvfg (GPL-3.0) for FSR4-Lite upscaler research",
-      "version": "fsr4-f7c-20261213",
-      "category": "Utilities & Tools",
-      "checksum": "8c0d47904fc623d8fa53721719f6e84cbfbab01a60a7f8d4350f4a9ce7fb4c62",
-      "last_update": "2026-12-13T03:53:11+08:00"
-    },
-    {
       "id": "ps5-patchdl",
       "name": "ps5-patchdl",
       "filename": "patchdl_0.3.16.elf",
@@ -1042,6 +1029,19 @@
       "last_update": "2026-10-10T01:12:13+08:00"
     },
     {
+      "id": "ps5-vicefx",
+      "name": "ps5-vicefx",
+      "filename": "ps5-fg-f7c.elf",
+      "url": "https://gh-proxy.com/https://github.com/windystrife/ps5-vicefx/releases/download/fsr4-f7c-20261213/ps5-fg-f7c.elf",
+      "source": "https://github.com/windystrife/ps5-vicefx",
+      "author": "windystrife",
+      "description": "ViceFX: FSR4 upscaling and frame generation for GTA VI on PS5 (fork of Swordpdf/ps5-mvfg)",
+      "version": "fsr4-f7c-20261213",
+      "category": "Utilities & Tools",
+      "checksum": "8c0d47904fc623d8fa53721719f6e84cbfbab01a60a7f8d4350f4a9ce7fb4c62",
+      "last_update": "2026-12-13T03:53:11+08:00"
+    },
+    {
       "id": "ps5-web-browser-fullscreen",
       "name": "ps5-web-browser-fullscreen",
       "filename": "web-browser-fullscreen-v0.1b.elf",
@@ -1148,15 +1148,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.34.elf",
-      "url": "https://gh-proxy.com/https://github.com/phantomptr/ps5upload/releases/download/v13.1.34/ps5upload-13.1.34.elf",
+      "filename": "ps5upload-13.1.35.elf",
+      "url": "https://gh-proxy.com/https://github.com/phantomptr/ps5upload/releases/download/v13.1.35/ps5upload-13.1.35.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v13.1.34",
+      "version": "v13.1.35",
       "category": "Networking & Servers",
-      "checksum": "4a135341d8efdc33d80302c858c7807a349aec0431aa7452895673af597e2a1c",
-      "last_update": "2026-12-13T09:45:47+08:00"
+      "checksum": "768636f80de90a17d496cd41ad0af71a670cec03127b46718d4e841498d98976",
+      "last_update": "2026-12-13T14:50:29+08:00"
     },
     {
       "id": "pswloader",
@@ -1278,15 +1278,15 @@
     {
       "id": "vicetuner",
       "name": "ViceTuner",
-      "filename": "vicetuner_v2.3.0.elf",
-      "url": "https://gh-proxy.com/https://github.com/HSgod/ViceTuner/releases/download/v2.3.0/ViceTuner_v2.3.0.elf",
+      "filename": "vicetuner_v2.3.1.elf",
+      "url": "https://gh-proxy.com/https://github.com/HSgod/ViceTuner/releases/download/v2.3.1/ViceTuner_v2.3.1.elf",
       "source": "https://github.com/hsgod/vicetuner",
       "author": "HSgod",
       "description": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
-      "version": "v2.3.0",
+      "version": "v2.3.1",
       "category": "Utilities & Tools",
-      "checksum": "61e41f3c9a4f1509611fc8e367fc96123b9d77dabb429dfbd9eb797cefe7ac63",
-      "last_update": "2026-12-11T20:57:45+08:00"
+      "checksum": "3d420197ae7cfdf60c49d12a2f5cd4dc2b1d72d5d42f8cc8d4b0e70d86f78c3f",
+      "last_update": "2026-12-13T21:13:36+08:00"
     },
     {
       "id": "websrv",
@@ -1357,14 +1357,14 @@
       "id": "ytps5-sponsorblock",
       "name": "ytps5-sponsorblock",
       "filename": "ytps5.elf",
-      "url": "https://gh-proxy.com/https://github.com/MasterShivnath007/ytps5-sponsorblock/releases/download/v1.2.0/ytps5.elf",
+      "url": "https://gh-proxy.com/https://github.com/MasterShivnath007/ytps5-sponsorblock/releases/download/v1.3.0/ytps5.elf",
       "source": "https://github.com/mastershivnath007/ytps5-sponsorblock",
       "author": "MasterShivnath007",
       "description": "YouTube ad blocker + SponsorBlock for the official PS5 video app (jailbroken FW 8.20). One ELF via Payload Manager, native settings, no app packages, keys, or DRM tools. Research/educational. Tested with PPSA01652.",
-      "version": "v1.2.0",
+      "version": "v1.3.0",
       "category": "Utilities & Tools",
-      "checksum": "bbbf486e1e5c632916a22f86381e2948cbefd8d8bbd3ffa33978b954499b1036",
-      "last_update": "2026-11-05T15:29:27+08:00"
+      "checksum": "522327b90f73e28b1ae047fcdd7fb0b994087d32e312adaeda1c64f125ef89ac",
+      "last_update": "2026-12-13T14:22:51+08:00"
     },
     {
       "id": "zftpd",
