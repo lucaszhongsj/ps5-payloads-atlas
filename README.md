@@ -41,7 +41,7 @@ A CI job rebuilds the catalogue from upstream releases every 6 hours.
 The full catalogue as of the last scheduled build:
 
 <!-- STATS_START -->
-**107 records** — Categories: Utilities & Tools 80, Networking & Servers 15, System & Jailbreak 7, Loaders 5.
+**108 records** — Categories: Utilities & Tools 81, Networking & Servers 15, System & Jailbreak 7, Loaders 5.
 <!-- STATS_END -->
 <!-- PAYLOADS_START -->
 | Source | Version | Category | Description | Updated |
@@ -66,13 +66,13 @@ The full catalogue as of the last scheduled build:
 | [earthonion/garlic-savemgr](https://github.com/earthonion/garlic-savemgr) | `v2.0.4` | Utilities & Tools | A Local Save Manager for your PS5 | `2026-12-04` |
 | [earthonion/garlic-worker](https://github.com/earthonion/garlic-worker) | `v1.7.9` | Utilities & Tools | Help decrypt, encrypt, and resign PS4/PS5 saves | `2026-12-09` |
 | [ps5-payload-dev/gdbsrv](https://github.com/ps5-payload-dev/gdbsrv) | `v0.9` | Networking & Servers | A simple GDB server for jailbroken PS4s and PS5s | `2026-08-03` |
-| [dang3rzone/haul](https://github.com/dang3rzone/haul) | `v1.0.0` | Utilities & Tools | PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely be… | `2026-12-14` |
+| [dang3rzone/haul](https://github.com/dang3rzone/haul) | `v1.1.0` | Utilities & Tools | PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely be… | `2026-12-15` |
 | [x-f1reball-x/hearbridge-ps5](https://github.com/x-f1reball-x/hearbridge-ps5) | `v1.5.0` | Utilities & Tools | Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5 | `2026-12-12` |
 | [disco-trooper/hush](https://github.com/disco-trooper/hush) | `v1.1.1` | Utilities & Tools | Turns off the PlayStation 5's continuous recent-gameplay recording. With nothing encoded, there is nothing fo… | `2026-11-04` |
 | [stupiditytries/kabuki-ps5](https://github.com/stupiditytries/kabuki-ps5) | `v0.2.0-rc.1` | Utilities & Tools | Kabuki: a native ShellUI control-centre overlay for the PS5 that homebrew can add tiles to | `2026-10-17` |
 | [mortyzip/keepawake](https://github.com/mortyzip/keepawake) | `v1.5.0` | Utilities & Tools | — | `2026-10-10` |
 | [ps5-payload-dev/klogsrv](https://github.com/ps5-payload-dev/klogsrv) | `v0.9` | Networking & Servers | A socket server for jailbroken PS4s and PS5s that redirects /dev/klog to sockets connected on port 3232 | `2026-08-03` |
-| [quer3q/kraken-mount](https://github.com/quer3q/kraken-mount) | `v0.5.0` | Utilities & Tools | Minimalist PS5/PS4 game mounter and Library manager | `2026-12-13` |
+| [quer3q/kraken-mount](https://github.com/quer3q/kraken-mount) | `v0.5.1` | Utilities & Tools | Minimalist PS5/PS4 game mounter and Library manager | `2026-12-14` |
 | [drakmor/kstuff-lite](https://github.com/drakmor/kstuff-lite) | `1.2-dr-test1` | System & Jailbreak | — | `2026-05-31` |
 | [echostretch/kstuff-lite](https://github.com/echostretch/kstuff-lite) | `v1.11` | System & Jailbreak | — | `2026-09-21` |
 | [echostretch/kstuff-ng](https://github.com/echostretch/kstuff-ng) | `v1.04` | System & Jailbreak | — | `2026-12-05` |
@@ -135,6 +135,7 @@ The full catalogue as of the last scheduled build:
 | [tojala1998/ps5diag](https://github.com/tojala1998/ps5diag) | `v1.0.1` | Utilities & Tools | Read-only PlayStation 5 hardware diagnostics, live system monitoring, and DxDiag-style reporting for jailbrok… | `2026-10-25` |
 | [heni0xyz/ps5save](https://github.com/heni0xyz/ps5save) | `v4` | Utilities & Tools | USB save backup utility for jailbroken PS5’s | `2026-11-29` |
 | [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | `v13.1.38` | Networking & Servers | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browse… | `2026-12-14` |
+| [chongchonghaoman/psstats](https://github.com/chongchonghaoman/psstats) | `v0.2.0` | Utilities & Tools | PSStats — Sync PS5 playtime, 4-grade trophies & library covers via TV QR pairing to a Light/Dark/PlayStation… | `2026-12-05` |
 | [mr-native/pswloader](https://github.com/mr-native/pswloader) | `v1.3.31` | Loaders | Native Windows 11 on PS5 | `2026-12-07` |
 | [armanate/rdr2-60fps-runtime-patcher](https://github.com/armanate/rdr2-60fps-runtime-patcher) | `v2.0` | Utilities & Tools | Unlocks 60 FPS in Red Dead Redemption 2 (PS4, v1.32) on a jailbroken PS5. | `2026-10-11` |
 | [elripalda/recompstore](https://github.com/elripalda/recompstore) | `v3.0.0` | Utilities & Tools | RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emul… | `2026-12-01` |

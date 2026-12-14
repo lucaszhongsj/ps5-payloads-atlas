@@ -265,14 +265,14 @@
       "id": "haul",
       "name": "Haul",
       "filename": "haul.elf",
-      "url": "https://gh-proxy.com/https://github.com/Dang3rZone/Haul/releases/download/v1.0.0/haul.elf",
+      "url": "https://gh-proxy.com/https://github.com/Dang3rZone/Haul/releases/download/v1.1.0/haul.elf",
       "source": "https://github.com/dang3rzone/haul",
       "author": "dang3rzone",
       "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "category": "Utilities & Tools",
-      "checksum": "469ab124400c1ddc713aba8fc077233c41e705451bf1c9fb4a1817b74a65d0ac",
-      "last_update": "2026-12-14T03:51:35+08:00"
+      "checksum": "34cca10ea2c1471d0b7c8da2bf77cb53e80d659f686f2a90fec5c15897ca90f3",
+      "last_update": "2026-12-15T01:40:45+08:00"
     },
     {
       "id": "hearbridge-ps5",
@@ -343,14 +343,14 @@
       "id": "kraken-mount",
       "name": "kraken-mount",
       "filename": "kraken-mount.elf",
-      "url": "https://gh-proxy.com/https://github.com/quer3q/kraken-mount/releases/download/v0.5.0/kraken-mount.elf",
+      "url": "https://gh-proxy.com/https://github.com/quer3q/kraken-mount/releases/download/v0.5.1/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount",
       "author": "quer3q",
       "description": "Minimalist PS5/PS4 game mounter and Library manager",
-      "version": "v0.5.0",
+      "version": "v0.5.1",
       "category": "Utilities & Tools",
-      "checksum": "bc01e55c2f4dc7c65a3a2f4a1abadce2fb2695db836348766af551e2d1409482",
-      "last_update": "2026-12-13T19:42:21+08:00"
+      "checksum": "7afb715058e9dbf4c82b1d5523bac1a7a2d624812a85339c3375677ae79de642",
+      "last_update": "2026-12-14T23:24:34+08:00"
     },
     {
       "id": "kstuff-lite-drakmor-fpkg-optimized",
@@ -1157,6 +1157,19 @@
       "category": "Networking & Servers",
       "checksum": "5db9d90a1a1e9fdcd681dc5aee755ccd72cca87ca2e36a8818b7727f078b0720",
       "last_update": "2026-12-14T20:35:12+08:00"
+    },
+    {
+      "id": "psstats",
+      "name": "psstats",
+      "filename": "psstats-connect.elf",
+      "url": "https://gh-proxy.com/https://github.com/chongchonghaoman/psstats/releases/download/v0.2.0/psstats-connect.elf",
+      "source": "https://github.com/chongchonghaoman/psstats",
+      "author": "chongchonghaoman",
+      "description": "PSStats — Sync PS5 playtime, 4-grade trophies & library covers via TV QR pairing to a Light/Dark/PlayStation App themed PWA.",
+      "version": "v0.2.0",
+      "category": "Utilities & Tools",
+      "checksum": "59082331214a482dd672dda2b56e2036378732d5856465176aafdeadda314276",
+      "last_update": "2026-12-05T00:02:30+08:00"
     },
     {
       "id": "pswloader",
