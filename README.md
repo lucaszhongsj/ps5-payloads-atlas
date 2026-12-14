@@ -41,7 +41,7 @@ A CI job rebuilds the catalogue from upstream releases every 6 hours.
 The full catalogue as of the last scheduled build:
 
 <!-- STATS_START -->
-**108 records** — Categories: Utilities & Tools 81, Networking & Servers 15, System & Jailbreak 7, Loaders 5.
+**109 records** — Categories: Utilities & Tools 81, Networking & Servers 15, System & Jailbreak 7, Loaders 6.
 <!-- STATS_END -->
 <!-- PAYLOADS_START -->
 | Source | Version | Category | Description | Updated |
@@ -66,6 +66,7 @@ The full catalogue as of the last scheduled build:
 | [earthonion/garlic-savemgr](https://github.com/earthonion/garlic-savemgr) | `v2.0.4` | Utilities & Tools | A Local Save Manager for your PS5 | `2026-12-04` |
 | [earthonion/garlic-worker](https://github.com/earthonion/garlic-worker) | `v1.7.9` | Utilities & Tools | Help decrypt, encrypt, and resign PS4/PS5 saves | `2026-12-09` |
 | [ps5-payload-dev/gdbsrv](https://github.com/ps5-payload-dev/gdbsrv) | `v0.9` | Networking & Servers | A simple GDB server for jailbroken PS4s and PS5s | `2026-08-03` |
+| [mixiaodiao/gta6-voice-loader](https://github.com/mixiaodiao/gta6-voice-loader) | `v0.9.26.1214.2` | Loaders | PS5 中文语音加载器 v0.9.26.1214.2：支持警讯/主角/其他语音独立开关，含源码、ELF、构建与 pack 工具。4.00–13.60 指定固件实验适配，详见兼容性说明。不含游戏或配音素材。 | `2026-12-14` |
 | [dang3rzone/haul](https://github.com/dang3rzone/haul) | `v1.1.0` | Utilities & Tools | PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely be… | `2026-12-15` |
 | [x-f1reball-x/hearbridge-ps5](https://github.com/x-f1reball-x/hearbridge-ps5) | `v1.5.0` | Utilities & Tools | Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5 | `2026-12-12` |
 | [disco-trooper/hush](https://github.com/disco-trooper/hush) | `v1.1.1` | Utilities & Tools | Turns off the PlayStation 5's continuous recent-gameplay recording. With nothing encoded, there is nothing fo… | `2026-11-04` |

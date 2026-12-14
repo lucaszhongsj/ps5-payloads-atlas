@@ -262,6 +262,19 @@
       "last_update": "2026-08-03T00:50:41+08:00"
     },
     {
+      "id": "gta6-voice-loader",
+      "name": "gta6-voice-loader",
+      "filename": "gta6-voice-0.9.26.1214.2.elf",
+      "url": "https://github.com/mixiaodiao/gta6-voice-loader/releases/download/v0.9.26.1214.2/gta6-voice-0.9.26.1214.2.elf",
+      "source": "https://github.com/mixiaodiao/gta6-voice-loader",
+      "author": "mixiaodiao",
+      "description": "PS5 中文语音加载器 v0.9.26.1214.2：支持警讯/主角/其他语音独立开关，含源码、ELF、构建与 pack 工具。4.00–13.60 指定固件实验适配，详见兼容性说明。不含游戏或配音素材。",
+      "version": "v0.9.26.1214.2",
+      "category": "Loaders",
+      "checksum": "ac1ed5ef7ceaa51ce70c9d74a3228a1bbc65c4a4197745718fc9633f8b5b5d12",
+      "last_update": "2026-12-14T21:35:48+08:00"
+    },
+    {
       "id": "haul",
       "name": "Haul",
       "filename": "haul.elf",
