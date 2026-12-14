@@ -538,14 +538,14 @@
       "id": "onionhen",
       "name": "onionHEN",
       "filename": "onionhen.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta7/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta8/OnionHEN.elf",
       "source": "https://github.com/aydencharles/onionhen",
       "author": "aydencharles",
       "description": "Yet another toolbox for jailbroken PS5",
-      "version": "v1.0.0-beta7",
+      "version": "v1.0.0-beta8",
       "category": "System & Jailbreak",
-      "checksum": "7a3dcbaef129e78a1bac3a5b7044ba8ff1fcb03a1e762a00ef32ab5a638e993b",
-      "last_update": "2026-12-13T20:19:33+08:00"
+      "checksum": "599f722ddceb07c9d7f926d9676f3bbddb8846c17adf51969d36e97f2cce8705",
+      "last_update": "2026-12-14T21:14:07+08:00"
     },
     {
       "id": "orbit-play-ps5",
@@ -1038,7 +1038,7 @@
       "description": "ViceFX: FSR4 upscaling and frame generation for GTA VI on PS5 (fork of Swordpdf/ps5-mvfg)",
       "version": "fsr4-f7c-20261213",
       "category": "Utilities & Tools",
-      "checksum": "8c0d47904fc623d8fa53721719f6e84cbfbab01a60a7f8d4350f4a9ce7fb4c62",
+      "checksum": "91feaf6f6b4e79e63dd6322d3dc819aa92a6db5be421717fce4f7e0b7de26d14",
       "last_update": "2026-12-13T03:53:11+08:00"
     },
     {
@@ -1148,15 +1148,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.35.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.35/ps5upload-13.1.35.elf",
+      "filename": "ps5upload-13.1.38.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.38/ps5upload-13.1.38.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v13.1.35",
+      "version": "v13.1.38",
       "category": "Networking & Servers",
-      "checksum": "768636f80de90a17d496cd41ad0af71a670cec03127b46718d4e841498d98976",
-      "last_update": "2026-12-13T14:50:29+08:00"
+      "checksum": "5db9d90a1a1e9fdcd681dc5aee755ccd72cca87ca2e36a8818b7727f078b0720",
+      "last_update": "2026-12-14T20:35:12+08:00"
     },
     {
       "id": "pswloader",
@@ -1278,15 +1278,15 @@
     {
       "id": "vicetuner",
       "name": "ViceTuner",
-      "filename": "vicetuner_v2.3.1.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.1/ViceTuner_v2.3.1.elf",
+      "filename": "vicetuner_v2.3.2.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.2/ViceTuner_v2.3.2.elf",
       "source": "https://github.com/hsgod/vicetuner",
       "author": "HSgod",
       "description": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
-      "version": "v2.3.1",
+      "version": "v2.3.2",
       "category": "Utilities & Tools",
-      "checksum": "3d420197ae7cfdf60c49d12a2f5cd4dc2b1d72d5d42f8cc8d4b0e70d86f78c3f",
-      "last_update": "2026-12-13T21:13:36+08:00"
+      "checksum": "530488763e8f0dcc3c4013d84cacf8d1ddac845cfe45d3b687cf53b81fb53fb4",
+      "last_update": "2026-12-14T17:02:05+08:00"
     },
     {
       "id": "websrv",
@@ -1357,14 +1357,14 @@
       "id": "ytps5-sponsorblock",
       "name": "ytps5-sponsorblock",
       "filename": "ytps5.elf",
-      "url": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases/download/v1.3.0/ytps5.elf",
+      "url": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases/download/v1.4.0/ytps5.elf",
       "source": "https://github.com/mastershivnath007/ytps5-sponsorblock",
       "author": "MasterShivnath007",
       "description": "YouTube ad blocker + SponsorBlock for the official PS5 video app (jailbroken FW 8.20). One ELF via Payload Manager, native settings, no app packages, keys, or DRM tools. Research/educational. Tested with PPSA01652.",
-      "version": "v1.3.0",
+      "version": "v1.4.0",
       "category": "Utilities & Tools",
-      "checksum": "522327b90f73e28b1ae047fcdd7fb0b994087d32e312adaeda1c64f125ef89ac",
-      "last_update": "2026-12-13T14:22:51+08:00"
+      "checksum": "b8b663587daa186e5978f724abe1f8bb3120bcedfd76b61c417c1fd59dbf990e",
+      "last_update": "2026-12-14T14:58:48+08:00"
     },
     {
       "id": "zftpd",
