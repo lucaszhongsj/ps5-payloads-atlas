@@ -41,7 +41,7 @@ A CI job rebuilds the catalogue from upstream releases every 6 hours.
 The full catalogue as of the last scheduled build:
 
 <!-- STATS_START -->
-**109 records** — Categories: Utilities & Tools 81, Networking & Servers 15, System & Jailbreak 7, Loaders 6.
+**110 records** — Categories: Utilities & Tools 82, Networking & Servers 15, System & Jailbreak 7, Loaders 6.
 <!-- STATS_END -->
 <!-- PAYLOADS_START -->
 | Source | Version | Category | Description | Updated |
@@ -95,6 +95,7 @@ The full catalogue as of the last scheduled build:
 | [itsblurf/poords4](https://github.com/itsblurf/poords4) | `v0.2.0` | Utilities & Tools | Use a wireless DualShock 4 in native PS5 games on jailbroken consoles. | `2026-10-21` |
 | [x1nons/prefbar](https://github.com/x1nons/prefbar) | `v0.3.1` | Utilities & Tools | Standalone PS5 Performance Overlay | `2026-11-24` |
 | [notmaj0r/prosperomgr](https://github.com/notmaj0r/prosperomgr) | `v1.2.1` | Utilities & Tools | All-In-One manager for your PS5! | `2026-11-15` |
+| [darkatek7/prosperosunshine](https://github.com/darkatek7/prosperosunshine) | `v0.9.4` | Utilities & Tools | Native Sunshine-compatible Moonlight game-stream host for the PS5 | `2026-12-13` |
 | [illusionyy/ps-patch-system](https://github.com/illusionyy/ps-patch-system) | `48007192576` | Utilities & Tools | App patching system for PS4/PS5 | `2026-12-08` |
 | [mounirhero/ps-play](https://github.com/mounirhero/ps-play) | `2.1` | Utilities & Tools | — | `2026-08-15` |
 | [gasb07/ps4mount](https://github.com/gasb07/ps4mount) | `v0.8.0` | Utilities & Tools | Allows for PKG games on USB external devices to mount on jailbroken PS5s without installing on internal stora… | `2026-11-14` |

@@ -639,6 +639,19 @@
       "last_update": "2026-11-15T15:24:29+08:00"
     },
     {
+      "id": "prosperosunshine",
+      "name": "ProsperoSunshine",
+      "filename": "prospero_sunshine.elf",
+      "url": "https://gh-proxy.com/https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.9.4/prospero_sunshine.elf",
+      "source": "https://github.com/darkatek7/prosperosunshine",
+      "author": "Darkatek7",
+      "description": "Native Sunshine-compatible Moonlight game-stream host for the PS5",
+      "version": "v0.9.4",
+      "category": "Utilities & Tools",
+      "checksum": "03e2de13b59fb7f845e3344e90757a96df6dc851b7261eb952dfcb0166807bfa",
+      "last_update": "2026-12-13T04:25:43+08:00"
+    },
+    {
       "id": "ps-patch-system",
       "name": "ps-patch-system",
       "filename": "patch-bundle-loader-prospero.elf",
