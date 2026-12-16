@@ -200,14 +200,14 @@
       "id": "ftpsrv",
       "name": "ftpsrv",
       "filename": "ftpsrv.elf",
-      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps5.elf",
+      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5.elf",
       "source": "https://github.com/ps5-payload-dev/ftpsrv",
       "author": "ps5-payload-dev",
       "description": "An FTP server for jailbroken PS4s and PS5s",
-      "version": "v0.22",
+      "version": "v0.23",
       "category": "Networking & Servers",
-      "checksum": "41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757",
-      "last_update": "2026-11-09T05:40:53+08:00"
+      "checksum": "93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9",
+      "last_update": "2026-12-17T04:57:02+08:00"
     },
     {
       "id": "ftpsrv-streamextract",
@@ -278,14 +278,14 @@
       "id": "haul",
       "name": "Haul",
       "filename": "haul.elf",
-      "url": "https://github.com/Dang3rZone/Haul/releases/download/v1.2.0/haul.elf",
+      "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.0.0/haul.elf",
       "source": "https://github.com/dang3rzone/haul",
       "author": "dang3rzone",
       "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
-      "version": "v1.2.0",
+      "version": "v2.0.0",
       "category": "Utilities & Tools",
-      "checksum": "e28d9714edcf8c05fd822d043f2c26d9f251784547256ec4c65c49e1c9834299",
-      "last_update": "2026-12-15T23:48:44+08:00"
+      "checksum": "267a0c7a05d2f7ceb59ba20c4604e3cbe18250b430dfce3d0bbf9b69e480260d",
+      "last_update": "2026-12-16T23:22:36+08:00"
     },
     {
       "id": "hearbridge-ps5",
@@ -615,15 +615,15 @@
     {
       "id": "perfbar",
       "name": "PrefBar",
-      "filename": "prefbar_v0.3.1.elf",
-      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf",
+      "filename": "prefbar_v0.4.0.elf",
+      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.0/Prefbar_V0.4.0.elf",
       "source": "https://github.com/x1nons/prefbar",
       "author": "x1nons",
       "description": "Standalone PS5 Performance Overlay",
-      "version": "v0.3.1",
+      "version": "v0.4.0",
       "category": "Utilities & Tools",
-      "checksum": "b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134",
-      "last_update": "2026-11-24T23:02:32+08:00"
+      "checksum": "908113b94f2411b258e691b66094ab8e5678021f998f459a5f24498285a4efd4",
+      "last_update": "2026-12-16T17:29:40+08:00"
     },
     {
       "id": "prosperomgr",
@@ -915,14 +915,14 @@
       "id": "lz4-compression-for-ps5",
       "name": "PS5-LZ4-Compression",
       "filename": "lz4-compression.elf",
-      "url": "https://theghostonline.dev/theghostonline/PS5-LZ4-Compression/releases/download/v1.6.4/lz4-compression.elf",
+      "url": "https://theghostonline.dev/theghostonline/PS5-LZ4-Compression/releases/download/v1.6.5/lz4-compression.elf",
       "source": "https://theghostonline.dev/theghostonline/ps5-lz4-compression",
       "author": "theghostonline",
       "description": "Shrink PS5 games on the console itself with LZ4 asset packs and .ffpfsc compression.",
-      "version": "v1.6.4",
+      "version": "v1.6.5",
       "category": "Utilities & Tools",
-      "checksum": "a7c1a956ebddfc92851822b7d0e71e22fa98fd69758bc17b77043b338bd495a4",
-      "last_update": "2026-10-26T10:34:12+08:00"
+      "checksum": "cf7966e243469ab345bf883802f3774ddbfd343ddf652e92c142f47a0e324b0a",
+      "last_update": "2026-12-17T04:19:38+08:00"
     },
     {
       "id": "ps5-mvfg",
@@ -1057,15 +1057,15 @@
     {
       "id": "ps5-vicefx",
       "name": "ps5-vicefx",
-      "filename": "ps5-fg-f7c.elf",
-      "url": "https://github.com/windystrife/ps5-vicefx/releases/download/fsr4-f7c-20261213/ps5-fg-f7c.elf",
+      "filename": "ps5-fg-f8.elf",
+      "url": "https://github.com/windystrife/ps5-vicefx/releases/download/fsr4-f8-20261217/ps5-fg-f8.elf",
       "source": "https://github.com/windystrife/ps5-vicefx",
       "author": "windystrife",
       "description": "ViceFX: FSR4 upscaling and frame generation for GTA VI on PS5 (fork of Swordpdf/ps5-mvfg)",
-      "version": "fsr4-f7c-20261213",
+      "version": "fsr4-f8-20261217",
       "category": "Utilities & Tools",
-      "checksum": "91feaf6f6b4e79e63dd6322d3dc819aa92a6db5be421717fce4f7e0b7de26d14",
-      "last_update": "2026-12-13T03:53:11+08:00"
+      "checksum": "3c50786993299be1409e5507c9954109f98de59befc7f0ba9227be2c792af385",
+      "last_update": "2026-12-17T02:24:55+08:00"
     },
     {
       "id": "ps5-web-browser-fullscreen",
@@ -1083,15 +1083,15 @@
     {
       "id": "ps5-web-file-manager",
       "name": "ps5-web-file-manager",
-      "filename": "web-file-mgr-v1.16.elf",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.16/web-file-mgr-v1.16.elf",
+      "filename": "web-file-mgr-v1.17.elf",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/web-file-mgr-v1.17.elf",
       "source": "https://github.com/owendswang/ps5-web-file-manager",
       "author": "owendswang",
       "description": "A file manager for PS5 with a web UI.",
-      "version": "v1.16",
+      "version": "v1.17",
       "category": "Utilities & Tools",
-      "checksum": "ffbcb33767ff746a6a756b2b2835b27b08e58678b054cab6f46fcb0769f15471",
-      "last_update": "2026-12-10T00:32:21+08:00"
+      "checksum": "0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06",
+      "last_update": "2026-12-17T02:42:26+08:00"
     },
     {
       "id": "ps5-webkit-autoloader",
@@ -1317,15 +1317,15 @@
     {
       "id": "vicetuner",
       "name": "ViceTuner",
-      "filename": "vicetuner_v2.3.2.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.2/ViceTuner_v2.3.2.elf",
+      "filename": "vicetuner_v2.4.0.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.0/ViceTuner_v2.4.0.elf",
       "source": "https://github.com/hsgod/vicetuner",
       "author": "HSgod",
       "description": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
-      "version": "v2.3.2",
+      "version": "v2.4.0",
       "category": "Utilities & Tools",
-      "checksum": "530488763e8f0dcc3c4013d84cacf8d1ddac845cfe45d3b687cf53b81fb53fb4",
-      "last_update": "2026-12-14T17:02:05+08:00"
+      "checksum": "4968bdd65278db03db7699e10f77ea6de38fb7e1fc90ddac34fae17d60ab0a98",
+      "last_update": "2026-12-16T18:12:09+08:00"
     },
     {
       "id": "websrv",
