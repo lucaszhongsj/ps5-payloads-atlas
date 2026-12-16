@@ -278,14 +278,14 @@
       "id": "haul",
       "name": "Haul",
       "filename": "haul.elf",
-      "url": "https://github.com/Dang3rZone/Haul/releases/download/v1.1.0/haul.elf",
+      "url": "https://github.com/Dang3rZone/Haul/releases/download/v1.2.0/haul.elf",
       "source": "https://github.com/dang3rzone/haul",
       "author": "dang3rzone",
       "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
-      "version": "v1.1.0",
+      "version": "v1.2.0",
       "category": "Utilities & Tools",
-      "checksum": "34cca10ea2c1471d0b7c8da2bf77cb53e80d659f686f2a90fec5c15897ca90f3",
-      "last_update": "2026-12-15T01:40:45+08:00"
+      "checksum": "e28d9714edcf8c05fd822d043f2c26d9f251784547256ec4c65c49e1c9834299",
+      "last_update": "2026-12-15T23:48:44+08:00"
     },
     {
       "id": "hearbridge-ps5",
@@ -395,14 +395,14 @@
       "id": "kstuff-ng",
       "name": "kstuff-ng",
       "filename": "kstuff-ng.elf",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
       "source": "https://github.com/echostretch/kstuff-ng",
       "author": "echostretch",
       "description": "",
-      "version": "v1.04",
+      "version": "v1.05",
       "category": "System & Jailbreak",
-      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
-      "last_update": "2026-12-05T07:19:32+08:00"
+      "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
+      "last_update": "2026-12-16T15:09:44+08:00"
     },
     {
       "id": "kylin-core",
@@ -434,14 +434,14 @@
       "id": "lpz-framegen",
       "name": "LPZ-Framegen",
       "filename": "lpz_framegen.elf",
-      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.6/lpz_framegen.elf",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v2.0/lpz_framegen.elf",
       "source": "https://github.com/lilpez/lpz-framegen",
       "author": "Lilpez",
       "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!",
-      "version": "v1.3.6",
+      "version": "v2.0",
       "category": "Utilities & Tools",
-      "checksum": "87f1f738122a23fc37b543da516c816c67ddd1788959be7d8dcc67bf00b6e0fa",
-      "last_update": "2026-12-08T09:35:21+08:00"
+      "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
+      "last_update": "2026-12-16T10:20:56+08:00"
     },
     {
       "id": "memdbg",
@@ -940,15 +940,15 @@
     {
       "id": "ps5-patchdl",
       "name": "ps5-patchdl",
-      "filename": "patchdl_0.3.16.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.16/patchdl_0.3.16.elf",
+      "filename": "patchdl_0.3.17.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.17/patchdl_0.3.17.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl",
       "author": "knutwurst",
       "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
-      "version": "v0.3.16",
+      "version": "v0.3.17",
       "category": "Utilities & Tools",
-      "checksum": "2a8396ee08da771d6dca41a26d4a2242e12737ac2d37844b2f9ba9728b59bd40",
-      "last_update": "2026-12-12T20:46:24+08:00"
+      "checksum": "d231fe2efc0564de7ecc75c0da55c7354ae609b78f862ae1c4d875606b103106",
+      "last_update": "2026-12-16T02:48:24+08:00"
     },
     {
       "id": "ps5-payload-manager",
@@ -1005,15 +1005,15 @@
     {
       "id": "ps5-syslang",
       "name": "ps5-syslang",
-      "filename": "syslang-zh-hans-v0.4.elf",
-      "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.4/syslang-zh-Hans-v0.4.elf",
+      "filename": "syslang-zh-hans-v0.3.elf",
+      "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-zh-Hans-v0.3.elf",
       "source": "https://github.com/owendswang/ps5-syslang",
       "author": "owendswang",
       "description": "PS5 payload for switching the ShellUI system language.",
-      "version": "v0.4",
+      "version": "v0.3",
       "category": "Utilities & Tools",
-      "checksum": "21a76d605cc8637b4d7f12e4cbccd3b1e5a0edbdc3e10be0579819d6f5fdc19d",
-      "last_update": "2026-12-10T22:31:26+08:00"
+      "checksum": "9a5c270219aae9e3df64f03f487da2c3f1c5613026fb04ee6077cf75881874ba",
+      "last_update": "2026-10-19T00:22:59+08:00"
     },
     {
       "id": "ps5-tabshifter",
