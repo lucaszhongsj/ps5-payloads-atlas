@@ -291,14 +291,14 @@
       "id": "haul",
       "name": "Haul",
       "filename": "haul.elf",
-      "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.0.0/haul.elf",
+      "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.1.0/haul.elf",
       "source": "https://github.com/dang3rzone/haul",
       "author": "dang3rzone",
       "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
-      "version": "v2.0.0",
+      "version": "v2.1.0",
       "category": "Utilities & Tools",
-      "checksum": "267a0c7a05d2f7ceb59ba20c4604e3cbe18250b430dfce3d0bbf9b69e480260d",
-      "last_update": "2026-12-16T23:22:36+08:00"
+      "checksum": "ff4b93f62d4c9110a1ee638eae973f05a7ecf6cdc3a97a78809573577c815ad1",
+      "last_update": "2026-12-17T16:40:24+08:00"
     },
     {
       "id": "hearbridge-ps5",
@@ -1201,14 +1201,14 @@
       "id": "psstats",
       "name": "psstats",
       "filename": "psstats-connect.elf",
-      "url": "https://github.com/chongchonghaoman/psstats/releases/download/v0.2.0/psstats-connect.elf",
+      "url": "https://github.com/chongchonghaoman/psstats/releases/download/v0.3.1-rc8/psstats-connect.elf",
       "source": "https://github.com/chongchonghaoman/psstats",
       "author": "chongchonghaoman",
       "description": "PSStats — Sync PS5 playtime, 4-grade trophies & library covers via TV QR pairing to a Light/Dark/PlayStation App themed PWA.",
-      "version": "v0.2.0",
+      "version": "v0.3.1-rc8",
       "category": "Utilities & Tools",
-      "checksum": "59082331214a482dd672dda2b56e2036378732d5856465176aafdeadda314276",
-      "last_update": "2026-12-05T00:02:30+08:00"
+      "checksum": "f0c523f0dc19882fa5b3d730dd3daeb51d823401621fb9569ccfcfd3b60b70c8",
+      "last_update": "2026-12-17T02:45:49+08:00"
     },
     {
       "id": "pswloader",
