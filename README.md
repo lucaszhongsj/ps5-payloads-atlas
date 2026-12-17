@@ -41,7 +41,7 @@ A CI job rebuilds the catalogue from upstream releases every 6 hours.
 The full catalogue as of the last scheduled build:
 
 <!-- STATS_START -->
-**110 records** — Categories: Utilities & Tools 82, Networking & Servers 15, System & Jailbreak 7, Loaders 6.
+**111 records** — Categories: Utilities & Tools 83, Networking & Servers 15, System & Jailbreak 7, Loaders 6.
 <!-- STATS_END -->
 <!-- PAYLOADS_START -->
 | Source | Version | Category | Description | Updated |
@@ -55,6 +55,7 @@ The full catalogue as of the last scheduled build:
 | [xxd3v3l0p3rxx/blackwiresmb](https://github.com/xxd3v3l0p3rxx/blackwiresmb) | `v0.3.0-beta.3` | Utilities & Tools | PS5 - PC SMB share. | `2026-10-29` |
 | [miladrtx/breeze](https://github.com/miladrtx/breeze) | `v1.9.1` | Utilities & Tools | Custom fan curve for the PS5: a payload with a web panel and a home screen app. Live CPU and GPU temps, 24-ho… | `2026-10-27` |
 | [ramalhoboss/browserps5](https://github.com/ramalhoboss/browserps5) | `v1.0.0-rc17` | Utilities & Tools | A real, full web browser for the PS5: a port of current WebKit with the JavaScript JIT, drawn on the console'… | `2026-11-19` |
+| [grimmtroll2285-dot/callione](https://github.com/grimmtroll2285-dot/callione) | `v2.0.5` | Utilities & Tools | 🎮 One PS5. One dashboard. System FPKGs, Kraken & ShadowMount — together in CALLiONE. By SirenaGoloviy. | `2026-12-16` |
 | [notmaj0r/cheatrunner](https://github.com/notmaj0r/cheatrunner) | `v0.18.1` | Utilities & Tools | A web-based Cheats & Patches for PS5! | `2026-11-04` |
 | [stonedmodder/chronicloader-ps5-payload](https://github.com/stonedmodder/chronicloader-ps5-payload) | `0.1` | Loaders | Payload Updater & autoload.txt manager | `2026-04-08` |
 | [b4ckd0orl/davinci-core](https://github.com/b4ckd0orl/davinci-core) | `v1.0.1` | Utilities & Tools | DAVVINCI-CORE-PS5-payload | `2026-11-30` |
@@ -88,7 +89,7 @@ The full catalogue as of the last scheduled build:
 | [earthonion/np-fake-signin](https://git.etawen.dev/earthonion/np-fake-signin) | `v1.4` | Utilities & Tools | — | `2026-10-02` |
 | [theghostonline/nuvio-ps5](https://theghostonline.dev/theghostonline/nuvio-ps5) | `v1.9.1` | Utilities & Tools | Nuvio as a PS5 app, with a native 4K HDR player built for the console's own video hardware. | `2026-10-20` |
 | [diegobarbosaa/omnipad-ps5](https://github.com/diegobarbosaa/omnipad-ps5) | `v1.0.4-hotfix1` | Utilities & Tools | Universal controller engine & Web Dashboard for PlayStation 5 (FW 7.00 - 13.60) | `2026-10-06` |
-| [aydencharles/onionhen](https://github.com/aydencharles/onionhen) | `v1.0.0-beta8` | System & Jailbreak | Yet another toolbox for jailbroken PS5 | `2026-12-14` |
+| [aydencharles/onionhen](https://github.com/aydencharles/onionhen) | `v1.0.0-beta9` | System & Jailbreak | Yet another toolbox for jailbroken PS5 | `2026-12-17` |
 | [saawant12/orbit-play-ps5](https://github.com/saawant12/orbit-play-ps5) | `v0.8.1` | Utilities & Tools | Remote Play for jailbroken PS5s on Mac, Windows and Linux. Play at home without PSN sign-in, or away from hom… | `2026-11-15` |
 | [michele-m-media/pizza-hen](https://github.com/michele-m-media/pizza-hen) | `v2.00` | System & Jailbreak | — | `2026-08-25` |
 | [plabs5/plinux5-ng](https://github.com/plabs5/plinux5-ng) | `v0.1.0` | Utilities & Tools | PS5 Linux for high FW's (8.xx, 9.xx, 10.xx, 11.xx, 12.xx, 13.xx) | `2026-10-14` |
@@ -136,7 +137,7 @@ The full catalogue as of the last scheduled build:
 | [pharaoh2k/ps5debug-ng](https://github.com/pharaoh2k/ps5debug-ng) | `1.3.3` | Utilities & Tools | PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore. GPL-3. | `2026-11-30` |
 | [tojala1998/ps5diag](https://github.com/tojala1998/ps5diag) | `v1.0.1` | Utilities & Tools | Read-only PlayStation 5 hardware diagnostics, live system monitoring, and DxDiag-style reporting for jailbrok… | `2026-10-25` |
 | [heni0xyz/ps5save](https://github.com/heni0xyz/ps5save) | `v4` | Utilities & Tools | USB save backup utility for jailbroken PS5’s | `2026-11-29` |
-| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | `v13.1.38` | Networking & Servers | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browse… | `2026-12-14` |
+| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | `v13.1.39` | Networking & Servers | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browse… | `2026-12-17` |
 | [chongchonghaoman/psstats](https://github.com/chongchonghaoman/psstats) | `v0.2.0` | Utilities & Tools | PSStats — Sync PS5 playtime, 4-grade trophies & library covers via TV QR pairing to a Light/Dark/PlayStation… | `2026-12-05` |
 | [mr-native/pswloader](https://github.com/mr-native/pswloader) | `v1.3.31` | Loaders | Native Windows 11 on PS5 | `2026-12-07` |
 | [armanate/rdr2-60fps-runtime-patcher](https://github.com/armanate/rdr2-60fps-runtime-patcher) | `v2.0` | Utilities & Tools | Unlocks 60 FPS in Red Dead Redemption 2 (PS4, v1.32) on a jailbroken PS5. | `2026-10-11` |
