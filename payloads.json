@@ -291,14 +291,14 @@
       "id": "haul",
       "name": "Haul",
       "filename": "haul.elf",
-      "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.1.0/haul.elf",
+      "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.2.0/haul.elf",
       "source": "https://github.com/dang3rzone/haul",
       "author": "dang3rzone",
       "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
-      "version": "v2.1.0",
+      "version": "v2.2.0",
       "category": "Utilities & Tools",
-      "checksum": "ff4b93f62d4c9110a1ee638eae973f05a7ecf6cdc3a97a78809573577c815ad1",
-      "last_update": "2026-12-17T16:40:24+08:00"
+      "checksum": "aa837ed8d858195e9b332586112d519e167bea6f9d93d467ab6f9e96556dfe09",
+      "last_update": "2026-12-18T18:33:12+08:00"
     },
     {
       "id": "hearbridge-ps5",
@@ -1187,15 +1187,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.40.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.40/ps5upload-13.1.40.elf",
+      "filename": "ps5upload-13.1.41.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.41/ps5upload-13.1.41.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v13.1.40",
+      "version": "v13.1.41",
       "category": "Networking & Servers",
-      "checksum": "58f0f9e0da149c8b5da06101ad02e4eb885811a1ce27f6f5d87b85bd303118a6",
-      "last_update": "2026-12-18T04:17:45+08:00"
+      "checksum": "e668e3c27509ed3d42d0434c9d88089ece54c20a22ebc6e70079f79ae0d68c4c",
+      "last_update": "2026-12-18T17:29:01+08:00"
     },
     {
       "id": "psstats",
