@@ -239,14 +239,14 @@
       "id": "garlic-savemgr",
       "name": "garlic-savemgr",
       "filename": "garlic-savemgr.elf",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.6/garlic-savemgr.elf",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8/garlic-savemgr.elf",
       "source": "https://github.com/earthonion/garlic-savemgr",
       "author": "earthonion",
       "description": "A Local Save Manager for your PS5",
-      "version": "v2.0.6",
+      "version": "v2.0.8",
       "category": "Utilities & Tools",
-      "checksum": "1b1ecbace7762c0e5b11ff0b9bd6160c13bb62cea2dd2962c40d25d35fe8b647",
-      "last_update": "2026-12-17T21:38:19+08:00"
+      "checksum": "136da378b5660e8c5a5a6702e45234adb386a88827a6911c43d77bdc5e981ded",
+      "last_update": "2026-12-19T20:36:54+08:00"
     },
     {
       "id": "garlic-worker",
@@ -369,14 +369,14 @@
       "id": "kraken-mount",
       "name": "kraken-mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.1/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.0/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount",
       "author": "quer3q",
       "description": "Minimalist PS5/PS4 game mounter and Library manager",
-      "version": "v0.5.1",
+      "version": "v0.6.0",
       "category": "Utilities & Tools",
-      "checksum": "7afb715058e9dbf4c82b1d5523bac1a7a2d624812a85339c3375677ae79de642",
-      "last_update": "2026-12-14T23:24:34+08:00"
+      "checksum": "a537692f940034c70371f72fada42314cddecc1500140fe1cf9df60b4f77bf83",
+      "last_update": "2026-12-19T22:10:41+08:00"
     },
     {
       "id": "kstuff-lite-drakmor-fpkg-optimized",
