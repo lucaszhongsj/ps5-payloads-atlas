@@ -717,6 +717,19 @@
       "last_update": "2026-10-16T13:37:57+08:00"
     },
     {
+      "id": "ps5-account-tools",
+      "name": "ps5-account-tools",
+      "filename": "ps5-account-tools-v1.3.elf",
+      "url": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.3/ps5-account-tools-v1.3.elf",
+      "source": "https://github.com/mangoscango/ps5-account-tools",
+      "author": "mangoscango",
+      "description": "",
+      "version": "v1.3",
+      "category": "Utilities & Tools",
+      "checksum": "1fab0ad19b8cea680935417b35d7263a62979a85dab6b5e8e20fd99ff3d9d91e",
+      "last_update": "2026-12-19T23:20:19+08:00"
+    },
+    {
       "id": "ps5-airplay",
       "name": "ps5-airplay",
       "filename": "airplay-installer.elf",
@@ -847,6 +860,19 @@
       "last_update": "2026-08-09T00:39:00+08:00"
     },
     {
+      "id": "ps5-fgng",
+      "name": "ps5-fgng",
+      "filename": "ps5-fg-ng-1.0.0.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
+      "source": "https://github.com/swordpdf/ps5-fgng",
+      "author": "Swordpdf",
+      "description": "FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game's own menu or your phone.",
+      "version": "v1.0.0",
+      "category": "Utilities & Tools",
+      "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
+      "last_update": "2026-12-20T03:50:48+08:00"
+    },
+    {
       "id": "ps5-file-explorer",
       "name": "PS5-File-Explorer",
       "filename": "file-explorer.elf",
@@ -936,19 +962,6 @@
       "category": "Utilities & Tools",
       "checksum": "cf7966e243469ab345bf883802f3774ddbfd343ddf652e92c142f47a0e324b0a",
       "last_update": "2026-12-17T04:19:38+08:00"
-    },
-    {
-      "id": "ps5-mvfg",
-      "name": "ps5-mvfg",
-      "filename": "auto-mvfg120.elf",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
-      "source": "https://github.com/swordpdf/ps5-mvfg",
-      "author": "Swordpdf",
-      "description": "Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu",
-      "version": "v0.9",
-      "category": "Utilities & Tools",
-      "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
-      "last_update": "2026-12-05T06:43:11+08:00"
     },
     {
       "id": "ps5-patchdl",
