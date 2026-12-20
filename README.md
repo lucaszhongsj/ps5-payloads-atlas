@@ -60,7 +60,7 @@ The full catalogue as of the last scheduled build:
 | [stonedmodder/chronicloader-ps5-payload](https://github.com/stonedmodder/chronicloader-ps5-payload) | `0.1` | Loaders | Payload Updater & autoload.txt manager | `2026-04-08` |
 | [b4ckd0orl/davinci-core](https://github.com/b4ckd0orl/davinci-core) | `v1.0.1` | Utilities & Tools | DAVVINCI-CORE-PS5-payload | `2026-11-30` |
 | [ps5-payload-dev/elfldr](https://github.com/ps5-payload-dev/elfldr) | `v0.28` | Loaders | An ELF loader for jailbroken PS5s that accepts payloads on port 9021 | `2026-11-20` |
-| [gronedwaffel/etahen-11.00-13.60](https://github.com/gronedwaffel/etahen-11.00-13.60) | `v2.5B-unified.1` | System & Jailbreak | Unofficial etaHEN 2.5B unified PS5 11.00-13.60 port: Toolbox, plugins and PS4/PS5 FPS. Original etaHEN by Lig… | `2026-10-06` |
+| [gronedwaffel/etahen-11.00-13.60](https://github.com/gronedwaffel/etahen-11.00-13.60) | `v2.5B-14x-experimental.1` | System & Jailbreak | Unofficial etaHEN 2.5B unified PS5 11.00-13.60 port: Toolbox, plugins and PS4/PS5 FPS. Original etaHEN by Lig… | `2026-12-21` |
 | [drakmor/ftpsrv](https://github.com/drakmor/ftpsrv) | `1.16-ng-stable` | Networking & Servers | A simple FTP server for jailbroken PS4s and PS5s | `2026-09-21` |
 | [ps5-payload-dev/ftpsrv](https://github.com/ps5-payload-dev/ftpsrv) | `v0.23` | Networking & Servers | An FTP server for jailbroken PS4s and PS5s | `2026-12-17` |
 | [ruinelson/ftpsrv-streamextract](https://github.com/ruinelson/ftpsrv-streamextract) | `1.0.1` | Networking & Servers | A simple FTP server for jailbroken PS4s and PS5s | `2026-10-21` |

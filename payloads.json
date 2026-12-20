@@ -186,15 +186,15 @@
     {
       "id": "etahen-2",
       "name": "etahen-11.00-13.60",
-      "filename": "etahen-11.00-13.60.elf",
-      "url": "https://github.com/GronedWaffel/etahen-11.00-13.60/releases/download/v2.5B-unified.1/etaHEN-11.00-13.60.elf",
+      "filename": "etahen-14.00-14.10-experimental.elf",
+      "url": "https://github.com/GronedWaffel/etahen-11.00-13.60/releases/download/v2.5B-14x-experimental.1/etaHEN-14.00-14.10-experimental.elf",
       "source": "https://github.com/gronedwaffel/etahen-11.00-13.60",
       "author": "GronedWaffel",
       "description": "Unofficial etaHEN 2.5B unified PS5 11.00-13.60 port: Toolbox, plugins and PS4/PS5 FPS. Original etaHEN by LightningMods and contributors.",
-      "version": "v2.5B-unified.1",
+      "version": "v2.5B-14x-experimental.1",
       "category": "System & Jailbreak",
-      "checksum": "46c161473b27d12f1fa5e2d1d10466ce587db841ed9e8d71a219424d8fcf637f",
-      "last_update": "2026-10-06T00:00:19+08:00"
+      "checksum": "dabe95f9c0fa91871bfbbafadc018eb7ce9ec049d612f4e9cb697c4fd2d122bb",
+      "last_update": "2026-12-21T05:09:20+08:00"
     },
     {
       "id": "ftpsrv-drakmor",
@@ -1090,7 +1090,7 @@
       "description": "ViceFX: FSR4 upscaling and frame generation for GTA VI on PS5 (fork of Swordpdf/ps5-mvfg)",
       "version": "v1.0.0",
       "category": "Utilities & Tools",
-      "checksum": "2287ae1d8083eb4032a92723076e0c54ba4a6d40ac35bd7f8eab928c781e2e0d",
+      "checksum": "9f2f118c01ebe27ff1a759c3122684d59df95ff0707fae3f041250a9cb457fe3",
       "last_update": "2026-12-20T23:35:39+08:00"
     },
     {
