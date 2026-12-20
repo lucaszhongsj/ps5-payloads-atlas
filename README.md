@@ -129,7 +129,7 @@ The full catalogue as of the last scheduled build:
 | [xvvulcanvx/ps5-tabshifter](https://github.com/xvvulcanvx/ps5-tabshifter) | `v1.4.0` | Utilities & Tools | Standalone PS5 on-console payload to move apps between Games/Media tabs and hide offline PSN bloatware (Unive… | `2026-11-13` |
 | [holdmysocks/ps5-tailscale](https://github.com/holdmysocks/ps5-tailscale) | `v0.7.6` | Networking & Servers | Tailscale for jailbroken PS5: reach the console over your tailnet for Remote Play and stream to it with Moonl… | `2026-12-03` |
 | [neokuze/ps5-tailscale](https://github.com/neokuze/ps5-tailscale) | `1.0.0` | Networking & Servers | Tailscale for jailbroken PS5: reach the console over your tailnet for Remote Play | `2026-10-10` |
-| [windystrife/ps5-vicefx](https://github.com/windystrife/ps5-vicefx) | `fsr4-f8-20261217` | Utilities & Tools | ViceFX: FSR4 upscaling and frame generation for GTA VI on PS5 (fork of Swordpdf/ps5-mvfg) | `2026-12-17` |
+| [windystrife/ps5-vicefx](https://github.com/windystrife/ps5-vicefx) | `v1.0.0` | Utilities & Tools | ViceFX: FSR4 upscaling and frame generation for GTA VI on PS5 (fork of Swordpdf/ps5-mvfg) | `2026-12-20` |
 | [owendswang/ps5-web-browser-fullscreen](https://github.com/owendswang/ps5-web-browser-fullscreen) | `v0.1b` | Utilities & Tools | Make PS5 web browser opens in fullscreen mode. | `2026-11-10` |
 | [owendswang/ps5-web-file-manager](https://github.com/owendswang/ps5-web-file-manager) | `v1.17` | Utilities & Tools | A file manager for PS5 with a web UI. | `2026-12-17` |
 | [itsplk/ps5-webkit-autoloader](https://github.com/itsplk/ps5-webkit-autoloader) | `v0.9.0` | Loaders | An automated payload loader for exploited PS5 consoles | `2026-12-08` |

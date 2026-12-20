@@ -1083,15 +1083,15 @@
     {
       "id": "ps5-vicefx",
       "name": "ps5-vicefx",
-      "filename": "ps5-fg-f8.elf",
-      "url": "https://gh-proxy.com/https://github.com/windystrife/ps5-vicefx/releases/download/fsr4-f8-20261217/ps5-fg-f8.elf",
+      "filename": "ps5-vicefx-1.0.0.elf",
+      "url": "https://gh-proxy.com/https://github.com/windystrife/ps5-vicefx/releases/download/v1.0.0/ps5-vicefx-1.0.0.elf",
       "source": "https://github.com/windystrife/ps5-vicefx",
       "author": "windystrife",
       "description": "ViceFX: FSR4 upscaling and frame generation for GTA VI on PS5 (fork of Swordpdf/ps5-mvfg)",
-      "version": "fsr4-f8-20261217",
+      "version": "v1.0.0",
       "category": "Utilities & Tools",
-      "checksum": "3e247b93269c85fe9347b82049575d93b82fa4799f617c3f3b57b10cb0dc5a76",
-      "last_update": "2026-12-17T02:24:55+08:00"
+      "checksum": "2287ae1d8083eb4032a92723076e0c54ba4a6d40ac35bd7f8eab928c781e2e0d",
+      "last_update": "2026-12-20T23:35:39+08:00"
     },
     {
       "id": "ps5-web-browser-fullscreen",
