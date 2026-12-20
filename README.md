@@ -50,7 +50,7 @@ The full catalogue as of the last scheduled build:
 | [elmonomalva0/any-pad-ps5](https://codeberg.org/elmonomalva0/any-pad-ps5) | `v0.9.5-beta` | Utilities & Tools | Free your PS5 from the DualSense | `2026-10-15` |
 | [tsuramatsu1/apr-emu-updater](https://github.com/tsuramatsu1/apr-emu-updater) | `v2.0.6` | Utilities & Tools | PS5 payload that keeps APR Emu up to date on installed titles, from a web interface on the console. | `2026-08-29` |
 | [bestpig/backpork](https://github.com/bestpig/backpork) | `0.1` | Utilities & Tools | Lets you sideload system libraries into PS5 games | `2026-05-01` |
-| [itsblurf/bfpilot](https://github.com/itsblurf/bfpilot) | `v0.4.4` | Utilities & Tools | Lightweight PS5 file manager \| browser based | `2026-08-12` |
+| [itsblurf/bfpilot](https://github.com/itsblurf/bfpilot) | `v0.5.0` | Utilities & Tools | Lightweight PS5 file manager \| browser based | `2026-12-20` |
 | [itsblurf/bfplayer](https://github.com/itsblurf/bfplayer) | `v0.1.0-alpha.44` | Utilities & Tools | A PS5 media and video player that also functions as a complete media library, with support for subtitles, mul… | `2026-07-31` |
 | [xxd3v3l0p3rxx/blackwiresmb](https://github.com/xxd3v3l0p3rxx/blackwiresmb) | `v0.3.0-beta.3` | Utilities & Tools | PS5 - PC SMB share. | `2026-10-29` |
 | [miladrtx/breeze](https://github.com/miladrtx/breeze) | `v1.9.1` | Utilities & Tools | Custom fan curve for the PS5: a payload with a web panel and a home screen app. Live CPU and GPU temps, 24-ho… | `2026-10-27` |
@@ -93,7 +93,7 @@ The full catalogue as of the last scheduled build:
 | [saawant12/orbit-play-ps5](https://github.com/saawant12/orbit-play-ps5) | `v0.8.1` | Utilities & Tools | Remote Play for jailbroken PS5s on Mac, Windows and Linux. Play at home without PSN sign-in, or away from hom… | `2026-11-15` |
 | [michele-m-media/pizza-hen](https://github.com/michele-m-media/pizza-hen) | `v2.00` | System & Jailbreak | — | `2026-08-25` |
 | [plabs5/plinux5-ng](https://github.com/plabs5/plinux5-ng) | `v0.1.0` | Utilities & Tools | PS5 Linux for high FW's (8.xx, 9.xx, 10.xx, 11.xx, 12.xx, 13.xx) | `2026-10-14` |
-| [itsblurf/poords4](https://github.com/itsblurf/poords4) | `v0.2.0` | Utilities & Tools | Use a wireless DualShock 4 in native PS5 games on jailbroken consoles. | `2026-10-21` |
+| [itsblurf/poords4](https://github.com/itsblurf/poords4) | `v0.3.0` | Utilities & Tools | Use a wireless DualShock 4 in native PS5 games on jailbroken consoles. | `2026-12-20` |
 | [x1nons/prefbar](https://github.com/x1nons/prefbar) | `v0.4.0` | Utilities & Tools | Standalone PS5 Performance Overlay | `2026-12-16` |
 | [notmaj0r/prosperomgr](https://github.com/notmaj0r/prosperomgr) | `v1.2.1` | Utilities & Tools | All-In-One manager for your PS5! | `2026-11-15` |
 | [darkatek7/prosperosunshine](https://github.com/darkatek7/prosperosunshine) | `v0.9.4` | Utilities & Tools | Native Sunshine-compatible Moonlight game-stream host for the PS5 | `2026-12-13` |
@@ -138,7 +138,7 @@ The full catalogue as of the last scheduled build:
 | [pharaoh2k/ps5debug-ng](https://github.com/pharaoh2k/ps5debug-ng) | `1.3.3` | Utilities & Tools | PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore. GPL-3. | `2026-11-30` |
 | [tojala1998/ps5diag](https://github.com/tojala1998/ps5diag) | `v1.0.1` | Utilities & Tools | Read-only PlayStation 5 hardware diagnostics, live system monitoring, and DxDiag-style reporting for jailbrok… | `2026-10-25` |
 | [heni0xyz/ps5save](https://github.com/heni0xyz/ps5save) | `v4` | Utilities & Tools | USB save backup utility for jailbroken PS5’s | `2026-11-29` |
-| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | `v13.1.45` | Networking & Servers | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browse… | `2026-12-19` |
+| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | `v13.1.47` | Networking & Servers | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browse… | `2026-12-20` |
 | [chongchonghaoman/psstats](https://github.com/chongchonghaoman/psstats) | `v0.3.1-rc8` | Utilities & Tools | PSStats — Sync PS5 playtime, 4-grade trophies & library covers via TV QR pairing to a Light/Dark/PlayStation… | `2026-12-17` |
 | [mr-native/pswloader](https://github.com/mr-native/pswloader) | `v1.3.31` | Loaders | Native Windows 11 on PS5 | `2026-12-07` |
 | [armanate/rdr2-60fps-runtime-patcher](https://github.com/armanate/rdr2-60fps-runtime-patcher) | `v2.0` | Utilities & Tools | Unlocks 60 FPS in Red Dead Redemption 2 (PS4, v1.32) on a jailbroken PS5. | `2026-10-11` |

@@ -57,14 +57,14 @@
       "id": "bfpilot",
       "name": "BFpilot",
       "filename": "bfpilot.elf",
-      "url": "https://gh-proxy.com/https://github.com/ItsBlurf/BFpilot/releases/download/v0.4.4/bfpilot.elf",
+      "url": "https://gh-proxy.com/https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0/bfpilot.elf",
       "source": "https://github.com/itsblurf/bfpilot",
       "author": "itsblurf",
       "description": "Lightweight PS5 file manager | browser based",
-      "version": "v0.4.4",
+      "version": "v0.5.0",
       "category": "Utilities & Tools",
-      "checksum": "5a8237630260026ad054d71fbbe661e433ac9ffa2cb4eea2785769c1eb7ee1c1",
-      "last_update": "2026-08-12T02:08:09+08:00"
+      "checksum": "a27b950bc3465f998bc83ab63770be5441327a19f2c4f9b0e93188f3a7920bfd",
+      "last_update": "2026-12-20T06:53:39+08:00"
     },
     {
       "id": "bfplayer",
@@ -616,14 +616,14 @@
       "id": "poords4",
       "name": "PoorDS4",
       "filename": "poords4.elf",
-      "url": "https://gh-proxy.com/https://github.com/ItsBlurf/PoorDS4/releases/download/v0.2.0/PoorDS4.elf",
+      "url": "https://gh-proxy.com/https://github.com/ItsBlurf/PoorDS4/releases/download/v0.3.0/PoorDS4.elf",
       "source": "https://github.com/itsblurf/poords4",
       "author": "itsblurf",
       "description": "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
-      "version": "v0.2.0",
+      "version": "v0.3.0",
       "category": "Utilities & Tools",
-      "checksum": "c5f257ca2bf2f95949d09f95dd6feb3353b2ad37e24c972d09fccc3beb11301c",
-      "last_update": "2026-10-21T10:59:15+08:00"
+      "checksum": "713ccc43852b30c9b4022b82cad0c13a1abf0802c8b8079f0df9687392a2c194",
+      "last_update": "2026-12-20T08:09:56+08:00"
     },
     {
       "id": "perfbar",
@@ -1200,15 +1200,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.45.elf",
-      "url": "https://gh-proxy.com/https://github.com/phantomptr/ps5upload/releases/download/v13.1.45/ps5upload-13.1.45.elf",
+      "filename": "ps5upload-13.1.47.elf",
+      "url": "https://gh-proxy.com/https://github.com/phantomptr/ps5upload/releases/download/v13.1.47/ps5upload-13.1.47.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v13.1.45",
+      "version": "v13.1.47",
       "category": "Networking & Servers",
-      "checksum": "4d97df6fd17574ffb8fc233d68a2e8d05b510b2cf4a2664be535dba6b6c80a0d",
-      "last_update": "2026-12-19T16:23:50+08:00"
+      "checksum": "4fbe7a1003aa3ab14192e77e98a607c8eb273365be7b12283be9dc4d59c85b31",
+      "last_update": "2026-12-20T11:18:26+08:00"
     },
     {
       "id": "psstats",
