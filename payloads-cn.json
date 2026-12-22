@@ -294,7 +294,7 @@
       "url": "https://gh-proxy.com/https://github.com/Dang3rZone/Haul/releases/download/v2.4.2/haul.elf",
       "source": "https://github.com/dang3rzone/haul",
       "author": "dang3rzone",
-      "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
+      "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use. brewology forum: dang3rzone",
       "version": "v2.4.2",
       "category": "Utilities & Tools",
       "checksum": "8967258fd0b5dccecc8c16126179a649dfe43e7bca6ebc948f5978b6bc7b7b61",
@@ -369,14 +369,14 @@
       "id": "kraken-mount",
       "name": "kraken-mount",
       "filename": "kraken-mount.elf",
-      "url": "https://gh-proxy.com/https://github.com/quer3q/kraken-mount/releases/download/v0.6.0/kraken-mount.elf",
+      "url": "https://gh-proxy.com/https://github.com/quer3q/kraken-mount/releases/download/v0.6.1/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount",
       "author": "quer3q",
       "description": "Minimalist PS5/PS4 game mounter and Library manager",
-      "version": "v0.6.0",
+      "version": "v0.6.1",
       "category": "Utilities & Tools",
-      "checksum": "a537692f940034c70371f72fada42314cddecc1500140fe1cf9df60b4f77bf83",
-      "last_update": "2026-12-19T22:10:41+08:00"
+      "checksum": "7fcc34278ff285a813abdcd068cf5b2e15a1fd6a97e9c808561ee6be7d0a640c",
+      "last_update": "2026-12-22T23:35:56+08:00"
     },
     {
       "id": "kstuff-lite-drakmor-fpkg-optimized",
@@ -479,7 +479,7 @@
       "description": "Playstation 4/5 DNS proxy server",
       "version": "0.4",
       "category": "Networking & Servers",
-      "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
+      "checksum": "fea649cea7546eab716b571226fb3f7038f60087cf1fca24c33aa843c4761ab1",
       "last_update": "2026-08-05T02:27:26+08:00"
     },
     {
@@ -823,15 +823,15 @@
     {
       "id": "ps5-dump-forge",
       "name": "ps5-dump-forge",
-      "filename": "ps5-dump-forge-0.7.0-ps5.elf",
-      "url": "https://gh-proxy.com/https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.0/ps5-dump-forge-0.7.0-ps5.elf",
+      "filename": "ps5-dump-forge-0.7.1-ps5.elf",
+      "url": "https://gh-proxy.com/https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.1/ps5-dump-forge-0.7.1-ps5.elf",
       "source": "https://github.com/quer3q/ps5-dump-forge",
       "author": "quer3q",
       "description": "A toolkit for working with PS5/PS4 game dumps. Cross-platform - including the PS5 itself.",
-      "version": "v0.7.0",
+      "version": "v0.7.1",
       "category": "Utilities & Tools",
-      "checksum": "f7d33b34ae368b5b9b5d4ab778d300d9230d6e62fcf9ae53e2c76bac6f547824",
-      "last_update": "2026-12-19T16:14:02+08:00"
+      "checksum": "c9147264f53b60c573c457e646c23573969280680a481a0cb7dfce1ef904a632",
+      "last_update": "2026-12-22T23:15:32+08:00"
     },
     {
       "id": "ps5-exporter",
@@ -1109,15 +1109,15 @@
     {
       "id": "ps5-web-file-manager",
       "name": "ps5-web-file-manager",
-      "filename": "web-file-mgr-v1.17.elf",
-      "url": "https://gh-proxy.com/https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/web-file-mgr-v1.17.elf",
+      "filename": "web-file-mgr-v1.18.elf",
+      "url": "https://gh-proxy.com/https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/web-file-mgr-v1.18.elf",
       "source": "https://github.com/owendswang/ps5-web-file-manager",
       "author": "owendswang",
       "description": "A file manager for PS5 with a web UI.",
-      "version": "v1.17",
+      "version": "v1.18",
       "category": "Utilities & Tools",
-      "checksum": "0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06",
-      "last_update": "2026-12-17T02:42:26+08:00"
+      "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
+      "last_update": "2026-12-23T01:27:12+08:00"
     },
     {
       "id": "ps5-webkit-autoloader",
@@ -1136,14 +1136,14 @@
       "id": "ps5_appcache_remove",
       "name": "ps5_appcache_remove",
       "filename": "browser_appcache_remove.elf",
-      "url": "https://gh-proxy.com/https://github.com/Techsociology/ps5_appcache_remove/releases/download/v1.0.0/Browser_appCache_remove.elf",
+      "url": "https://gh-proxy.com/https://github.com/Techsociology/ps5_appcache_remove/releases/download/v1.0.1/Browser_appCache_remove.elf",
       "source": "https://github.com/techsociology/ps5_appcache_remove",
       "author": "Techsociology",
       "description": "A PS5 payload that wipes WebKit browser cache, cookies, appcache, localstorage, and resource-load-statistics for every user account on the console.",
-      "version": "v1.0.0",
+      "version": "v1.0.1",
       "category": "Utilities & Tools",
-      "checksum": "c2c499d7c20da17043a77a1a74f7c57e551aea3b97189dacc55417af26eee12d",
-      "last_update": "2026-10-20T03:45:01+08:00"
+      "checksum": "f0bd183b7bc92000c64562915c29dd297641f85226aa2da5cad70608652ac6fa",
+      "last_update": "2026-12-23T05:59:34+08:00"
     },
     {
       "id": "ps5-console",
@@ -1395,15 +1395,15 @@
     {
       "id": "wfm-7-zip-helper",
       "name": "wfm-7zip-helper",
-      "filename": "wfm-7zip-helper-v26.06-0.elf",
-      "url": "https://gh-proxy.com/https://github.com/owendswang/wfm-7zip-helper/releases/download/v26.06-0/wfm-7zip-helper-v26.06-0.elf",
+      "filename": "wfm-7zip-helper-v26.06-1.elf",
+      "url": "https://gh-proxy.com/https://github.com/owendswang/wfm-7zip-helper/releases/download/v26.06-1/wfm-7zip-helper-v26.06-1.elf",
       "source": "https://github.com/owendswang/wfm-7zip-helper",
       "author": "owendswang",
       "description": "A separate extraction helper based on 7zip for PS5 Web File Manager.",
-      "version": "v26.06-0",
+      "version": "v26.06-1",
       "category": "Utilities & Tools",
-      "checksum": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
-      "last_update": "2026-12-07T02:19:50+08:00"
+      "checksum": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e",
+      "last_update": "2026-12-23T01:38:27+08:00"
     },
     {
       "id": "y2jb-update-blocker",

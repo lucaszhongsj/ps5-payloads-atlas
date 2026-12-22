@@ -74,7 +74,7 @@ The full catalogue as of the last scheduled build:
 | [stupiditytries/kabuki-ps5](https://github.com/stupiditytries/kabuki-ps5) | `v0.2.0-rc.1` | Utilities & Tools | Kabuki: a native ShellUI control-centre overlay for the PS5 that homebrew can add tiles to | `2026-10-17` |
 | [mortyzip/keepawake](https://github.com/mortyzip/keepawake) | `v1.5.0` | Utilities & Tools | — | `2026-10-10` |
 | [ps5-payload-dev/klogsrv](https://github.com/ps5-payload-dev/klogsrv) | `v0.9` | Networking & Servers | A socket server for jailbroken PS4s and PS5s that redirects /dev/klog to sockets connected on port 3232 | `2026-08-03` |
-| [quer3q/kraken-mount](https://github.com/quer3q/kraken-mount) | `v0.6.0` | Utilities & Tools | Minimalist PS5/PS4 game mounter and Library manager | `2026-12-19` |
+| [quer3q/kraken-mount](https://github.com/quer3q/kraken-mount) | `v0.6.1` | Utilities & Tools | Minimalist PS5/PS4 game mounter and Library manager | `2026-12-22` |
 | [drakmor/kstuff-lite](https://github.com/drakmor/kstuff-lite) | `1.2-dr-test1` | System & Jailbreak | — | `2026-05-31` |
 | [echostretch/kstuff-lite](https://github.com/echostretch/kstuff-lite) | `v1.11` | System & Jailbreak | — | `2026-09-21` |
 | [echostretch/kstuff-ng](https://github.com/echostretch/kstuff-ng) | `v1.05` | System & Jailbreak | — | `2026-12-16` |
@@ -109,7 +109,7 @@ The full catalogue as of the last scheduled build:
 | [coru182/ps5-control-hub](https://github.com/coru182/ps5-control-hub) | `v0.26` | Utilities & Tools | Mouse and keyboard support for unsupported PS5 games | `2026-12-13` |
 | [kerrdec97/ps5-date-time-sync](https://github.com/kerrdec97/ps5-date-time-sync) | `v1.0.0` | Utilities & Tools | Standalone PS5 payload that automatically restores the system date and time using public NTP servers. | `2026-08-24` |
 | [igorwojda/ps5-disk-space-analyzer](https://github.com/igorwojda/ps5-disk-space-analyzer) | `v1.6.2` | Utilities & Tools | Disk Space Analyzer for PS5 | `2026-12-04` |
-| [quer3q/ps5-dump-forge](https://github.com/quer3q/ps5-dump-forge) | `v0.7.0` | Utilities & Tools | A toolkit for working with PS5/PS4 game dumps. Cross-platform - including the PS5 itself. | `2026-12-19` |
+| [quer3q/ps5-dump-forge](https://github.com/quer3q/ps5-dump-forge) | `v0.7.1` | Utilities & Tools | A toolkit for working with PS5/PS4 game dumps. Cross-platform - including the PS5 itself. | `2026-12-22` |
 | [marice/ps5-exporter](https://github.com/marice/ps5-exporter) | `v0.3.2` | Utilities & Tools | Prometheus exporter payload for a jailbroken PS5: temperatures, uptime, storage and ShadowMountPlus game stat… | `2026-12-09` |
 | [owendswang/ps5-fan-control](https://github.com/owendswang/ps5-fan-control) | `v0.3` | Utilities & Tools | Small PS5 daemon keeps applying fan temperature threshold. | `2026-08-09` |
 | [swordpdf/ps5-fgng](https://github.com/swordpdf/ps5-fgng) | `v1.0.0` | Utilities & Tools | FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set fro… | `2026-12-20` |
@@ -131,9 +131,9 @@ The full catalogue as of the last scheduled build:
 | [neokuze/ps5-tailscale](https://github.com/neokuze/ps5-tailscale) | `1.0.0` | Networking & Servers | Tailscale for jailbroken PS5: reach the console over your tailnet for Remote Play | `2026-10-10` |
 | [windystrife/ps5-vicefx](https://github.com/windystrife/ps5-vicefx) | `v1.0.0` | Utilities & Tools | ViceFX: FSR4 upscaling and frame generation for GTA VI on PS5 (fork of Swordpdf/ps5-mvfg) | `2026-12-20` |
 | [owendswang/ps5-web-browser-fullscreen](https://github.com/owendswang/ps5-web-browser-fullscreen) | `v0.1b` | Utilities & Tools | Make PS5 web browser opens in fullscreen mode. | `2026-11-10` |
-| [owendswang/ps5-web-file-manager](https://github.com/owendswang/ps5-web-file-manager) | `v1.17` | Utilities & Tools | A file manager for PS5 with a web UI. | `2026-12-17` |
+| [owendswang/ps5-web-file-manager](https://github.com/owendswang/ps5-web-file-manager) | `v1.18` | Utilities & Tools | A file manager for PS5 with a web UI. | `2026-12-23` |
 | [itsplk/ps5-webkit-autoloader](https://github.com/itsplk/ps5-webkit-autoloader) | `v0.9.0` | Loaders | An automated payload loader for exploited PS5 consoles | `2026-12-08` |
-| [techsociology/ps5_appcache_remove](https://github.com/techsociology/ps5_appcache_remove) | `v1.0.0` | Utilities & Tools | A PS5 payload that wipes WebKit browser cache, cookies, appcache, localstorage, and resource-load-statistics… | `2026-10-20` |
+| [techsociology/ps5_appcache_remove](https://github.com/techsociology/ps5_appcache_remove) | `v1.0.1` | Utilities & Tools | A PS5 payload that wipes WebKit browser cache, cookies, appcache, localstorage, and resource-load-statistics… | `2026-12-23` |
 | [junleb/ps5console](https://github.com/junleb/ps5console) | `6.5.1` | Networking & Servers | PS5 Console 一体化 PS5 本地控制中心，将游戏挂载、存档管理、USB 手柄兼容、FTP、风扇温控和 ELF 管理整合到一个 Payload 与 Web UI 中。 当前项目用于已具备 Payload 运行… | `2026-08-31` |
 | [pharaoh2k/ps5debug-ng](https://github.com/pharaoh2k/ps5debug-ng) | `1.3.3` | Utilities & Tools | PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore. GPL-3. | `2026-11-30` |
 | [tojala1998/ps5diag](https://github.com/tojala1998/ps5diag) | `v1.0.1` | Utilities & Tools | Read-only PlayStation 5 hardware diagnostics, live system monitoring, and DxDiag-style reporting for jailbrok… | `2026-10-25` |
@@ -153,7 +153,7 @@ The full catalogue as of the last scheduled build:
 | [ps5-payload-dev/websrv](https://github.com/ps5-payload-dev/websrv) | `v0.34` | Networking & Servers | A web server for jailbroken PS5s that accepts connections on port 8080 | `2026-08-03` |
 | [hsgod/welcomehub](https://github.com/hsgod/welcomehub) | `v2.0.3` | Utilities & Tools | Enable Welcome Hub [10.00-13.60] on jailbroken PS5 [.elf] | `2026-12-16` |
 | [ghost1372/welcomehubactivator](https://github.com/ghost1372/welcomehubactivator) | `v1.2.0` | Utilities & Tools | A PS5 ELF payload that enables the Welcome Hub. | `2026-10-24` |
-| [owendswang/wfm-7zip-helper](https://github.com/owendswang/wfm-7zip-helper) | `v26.06-0` | Utilities & Tools | A separate extraction helper based on 7zip for PS5 Web File Manager. | `2026-12-07` |
+| [owendswang/wfm-7zip-helper](https://github.com/owendswang/wfm-7zip-helper) | `v26.06-1` | Utilities & Tools | A separate extraction helper based on 7zip for PS5 Web File Manager. | `2026-12-23` |
 | [epinorr/y2jb-update-blocker](https://github.com/epinorr/y2jb-update-blocker) | `v1.0.2` | Utilities & Tools | A PlayStation 5 payload for blocking YouTube update metadata | `2026-10-18` |
 | [megacadedev/yetanothercontrollerenabler](https://github.com/megacadedev/yetanothercontrollerenabler) | `v0.0.1` | Utilities & Tools | YetAnotherControllerEnabler is a homebrew payload for a PS5. It lets a controller from another console play o… | `2026-10-04` |
 | [mastershivnath007/ytps5-sponsorblock](https://github.com/mastershivnath007/ytps5-sponsorblock) | `v1.4.0` | Utilities & Tools | YouTube ad blocker + SponsorBlock for the official PS5 video app (jailbroken FW 8.20). One ELF via Payload Ma… | `2026-12-14` |
