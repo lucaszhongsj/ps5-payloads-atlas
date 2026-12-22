@@ -57,14 +57,14 @@
       "id": "bfpilot",
       "name": "BFpilot",
       "filename": "bfpilot.elf",
-      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0/bfpilot.elf",
+      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.1/bfpilot.elf",
       "source": "https://github.com/itsblurf/bfpilot",
       "author": "itsblurf",
       "description": "Lightweight PS5 file manager | browser based",
-      "version": "v0.5.0",
+      "version": "v0.5.1",
       "category": "Utilities & Tools",
-      "checksum": "a27b950bc3465f998bc83ab63770be5441327a19f2c4f9b0e93188f3a7920bfd",
-      "last_update": "2026-12-20T06:53:39+08:00"
+      "checksum": "5056adf7ee1a1d3b8d46aefec8ba660e63616b2ce6d9cae8fb5dceaca40a3b56",
+      "last_update": "2026-12-22T04:58:41+08:00"
     },
     {
       "id": "bfplayer",
@@ -1343,15 +1343,15 @@
     {
       "id": "vicetuner",
       "name": "ViceTuner",
-      "filename": "vicetuner_v2.4.0.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.0/ViceTuner_v2.4.0.elf",
+      "filename": "vicetuner_v2.4.1.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.1/ViceTuner_v2.4.1.elf",
       "source": "https://github.com/hsgod/vicetuner",
       "author": "HSgod",
       "description": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
-      "version": "v2.4.0",
+      "version": "v2.4.1",
       "category": "Utilities & Tools",
-      "checksum": "4968bdd65278db03db7699e10f77ea6de38fb7e1fc90ddac34fae17d60ab0a98",
-      "last_update": "2026-12-16T18:12:09+08:00"
+      "checksum": "18abbee9eb4b72bae6858fa64c327fb18b18f4cfc11ab6a722990c23c3c506f6",
+      "last_update": "2026-12-22T08:04:41+08:00"
     },
     {
       "id": "websrv",

@@ -50,7 +50,7 @@ The full catalogue as of the last scheduled build:
 | [elmonomalva0/any-pad-ps5](https://codeberg.org/elmonomalva0/any-pad-ps5) | `v0.9.5-beta` | Utilities & Tools | Free your PS5 from the DualSense | `2026-10-15` |
 | [tsuramatsu1/apr-emu-updater](https://github.com/tsuramatsu1/apr-emu-updater) | `v2.0.6` | Utilities & Tools | PS5 payload that keeps APR Emu up to date on installed titles, from a web interface on the console. | `2026-08-29` |
 | [bestpig/backpork](https://github.com/bestpig/backpork) | `0.1` | Utilities & Tools | Lets you sideload system libraries into PS5 games | `2026-05-01` |
-| [itsblurf/bfpilot](https://github.com/itsblurf/bfpilot) | `v0.5.0` | Utilities & Tools | Lightweight PS5 file manager \| browser based | `2026-12-20` |
+| [itsblurf/bfpilot](https://github.com/itsblurf/bfpilot) | `v0.5.1` | Utilities & Tools | Lightweight PS5 file manager \| browser based | `2026-12-22` |
 | [itsblurf/bfplayer](https://github.com/itsblurf/bfplayer) | `v0.1.0-alpha.44` | Utilities & Tools | A PS5 media and video player that also functions as a complete media library, with support for subtitles, mul… | `2026-07-31` |
 | [xxd3v3l0p3rxx/blackwiresmb](https://github.com/xxd3v3l0p3rxx/blackwiresmb) | `v0.3.0-beta.3` | Utilities & Tools | PS5 - PC SMB share. | `2026-10-29` |
 | [miladrtx/breeze](https://github.com/miladrtx/breeze) | `v1.9.1` | Utilities & Tools | Custom fan curve for the PS5: a payload with a web panel and a home screen app. Live CPU and GPU temps, 24-ho… | `2026-10-27` |
@@ -149,7 +149,7 @@ The full catalogue as of the last scheduled build:
 | [ps5-payload-dev/shsrv](https://github.com/ps5-payload-dev/shsrv) | `v0.20` | Networking & Servers | A simple telnet-like shell server for jailbroken PS5s that accepts connections on port 2323 | `2026-08-03` |
 | [abhi245y/spotless](https://github.com/abhi245y/spotless) | `v0.2.0-beta` | Utilities & Tools | Your music. Your console. No PSN required. Independent Spotify integration research for PS5. | `2026-10-20` |
 | [bizkut/unrar-ps5](https://github.com/bizkut/unrar-ps5) | `v1.4.0` | Utilities & Tools | PS5 UnRAR payload for extracting homebrew archives | `2026-06-18` |
-| [hsgod/vicetuner](https://github.com/hsgod/vicetuner) | `v2.4.0` | Utilities & Tools | Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever befo… | `2026-12-16` |
+| [hsgod/vicetuner](https://github.com/hsgod/vicetuner) | `v2.4.1` | Utilities & Tools | Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever befo… | `2026-12-22` |
 | [ps5-payload-dev/websrv](https://github.com/ps5-payload-dev/websrv) | `v0.34` | Networking & Servers | A web server for jailbroken PS5s that accepts connections on port 8080 | `2026-08-03` |
 | [ghost1372/welcomehubactivator](https://github.com/ghost1372/welcomehubactivator) | `v1.2.0` | Utilities & Tools | A PS5 ELF payload that enables the Welcome Hub. | `2026-10-24` |
 | [owendswang/wfm-7zip-helper](https://github.com/owendswang/wfm-7zip-helper) | `v26.06-0` | Utilities & Tools | A separate extraction helper based on 7zip for PS5 Web File Manager. | `2026-12-07` |
