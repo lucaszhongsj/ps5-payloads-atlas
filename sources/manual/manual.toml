@@ -143,8 +143,8 @@ skip = true
 
 # ships a payload plus a one-shot launch build and a fwprobe diagnostics probe;
 # the auto-launcher is the recommended file
-["https://github.com/Swordpdf/ps5-mvfg"]
-asset_pattern = '^auto-mvfg'
+["https://github.com/Swordpdf/ps5-fgng"]
+asset_pattern = '^ps5-fg-ng-[0-9.]+\.elf$'
 
 # repo deleted (GitHub 404)
 ["https://github.com/Techsociology/PS5-Game-Compressor"]
