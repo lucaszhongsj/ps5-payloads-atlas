@@ -291,14 +291,14 @@
       "id": "haul",
       "name": "Haul",
       "filename": "haul.elf",
-      "url": "https://gh-proxy.com/https://github.com/Dang3rZone/Haul/releases/download/v2.4.0/haul.elf",
+      "url": "https://gh-proxy.com/https://github.com/Dang3rZone/Haul/releases/download/v2.4.2/haul.elf",
       "source": "https://github.com/dang3rzone/haul",
       "author": "dang3rzone",
       "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use.",
-      "version": "v2.4.0",
+      "version": "v2.4.2",
       "category": "Utilities & Tools",
-      "checksum": "ab07b58b766e08d22fe6d8c7bf6204e4f7de33207bb80889934643c09013de2d",
-      "last_update": "2026-12-22T18:03:12+08:00"
+      "checksum": "8967258fd0b5dccecc8c16126179a649dfe43e7bca6ebc948f5978b6bc7b7b61",
+      "last_update": "2026-12-22T20:45:18+08:00"
     },
     {
       "id": "hearbridge-ps5",
@@ -1365,6 +1365,19 @@
       "category": "Networking & Servers",
       "checksum": "54730c867c6e1148536fdcb370e63a7762d989ea87b62488ad4caff64d43f263",
       "last_update": "2026-08-03T03:51:42+08:00"
+    },
+    {
+      "id": "welcomehub",
+      "name": "WelcomeHub",
+      "filename": "welcomehub.elf",
+      "url": "https://gh-proxy.com/https://github.com/HSgod/WelcomeHub/releases/download/v2.0.3/WelcomeHub.elf",
+      "source": "https://github.com/hsgod/welcomehub",
+      "author": "hsgod",
+      "description": "Enable Welcome Hub [10.00-13.60] on jailbroken PS5 [.elf]",
+      "version": "v2.0.3",
+      "category": "Utilities & Tools",
+      "checksum": "97120eb0268d72562a0ee33b3a59cb4d9b92199b77667223d8111f9f83d30ed6",
+      "last_update": "2026-12-16T03:24:40+08:00"
     },
     {
       "id": "welcomehubactivator",
