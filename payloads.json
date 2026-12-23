@@ -369,14 +369,14 @@
       "id": "kraken-mount",
       "name": "kraken-mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.1/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.2/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount",
       "author": "quer3q",
       "description": "Minimalist PS5/PS4 game mounter and Library manager",
-      "version": "v0.6.1",
+      "version": "v0.6.2",
       "category": "Utilities & Tools",
-      "checksum": "7fcc34278ff285a813abdcd068cf5b2e15a1fd6a97e9c808561ee6be7d0a640c",
-      "last_update": "2026-12-22T23:35:56+08:00"
+      "checksum": "ddad543c9ca071ec084b12cb677dc0f10804bccf965c09330f6bc3b9a203df84",
+      "last_update": "2026-12-23T17:34:36+08:00"
     },
     {
       "id": "kstuff-lite-drakmor-fpkg-optimized",
@@ -823,15 +823,15 @@
     {
       "id": "ps5-dump-forge",
       "name": "ps5-dump-forge",
-      "filename": "ps5-dump-forge-0.7.1-ps5.elf",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.1/ps5-dump-forge-0.7.1-ps5.elf",
+      "filename": "ps5-dump-forge-0.7.2-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.2/ps5-dump-forge-0.7.2-ps5.elf",
       "source": "https://github.com/quer3q/ps5-dump-forge",
       "author": "quer3q",
       "description": "A toolkit for working with PS5/PS4 game dumps. Cross-platform - including the PS5 itself.",
-      "version": "v0.7.1",
+      "version": "v0.7.2",
       "category": "Utilities & Tools",
-      "checksum": "c9147264f53b60c573c457e646c23573969280680a481a0cb7dfce1ef904a632",
-      "last_update": "2026-12-22T23:15:32+08:00"
+      "checksum": "43a309b0bd4494b31333f827d0f9442b49ad756e2beb5dede4d25400394bff14",
+      "last_update": "2026-12-23T18:30:33+08:00"
     },
     {
       "id": "ps5-exporter",
@@ -1382,15 +1382,15 @@
     {
       "id": "welcomehubactivator",
       "name": "WelcomeHubActivator",
-      "filename": "welcomehubactivator-v1.2.0.elf",
-      "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.2.0/WelcomeHubActivator-v1.2.0.elf",
+      "filename": "welcomehubactivator-v1.3.0.elf",
+      "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.3.0/WelcomeHubActivator-v1.3.0.elf",
       "source": "https://github.com/ghost1372/welcomehubactivator",
       "author": "ghost1372",
       "description": "A PS5 ELF payload that enables the Welcome Hub.",
-      "version": "v1.2.0",
+      "version": "v1.3.0",
       "category": "Utilities & Tools",
-      "checksum": "f989cc412ef782a01f394fe80cf8fc237970884ba90ce4fe4baac165c0b5a2a6",
-      "last_update": "2026-10-24T04:08:05+08:00"
+      "checksum": "fbceae7042add89f3432dccf1a715fd03dd0cda89fd9c7fb838b8cb6b6d62107",
+      "last_update": "2026-12-23T20:00:25+08:00"
     },
     {
       "id": "wfm-7-zip-helper",
