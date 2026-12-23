@@ -174,8 +174,9 @@ The full catalogue as of the last scheduled build:
   never resolved waits outside the catalogue and returns by itself once it resolves.
 - **Checksums.** Copied from the upstream release: the API digest when present, or
   the release's own `SHA256SUMS` / `.sha256` file. Never computed here.
-- **Prereleases count.** The newest release wins, `-rc` / `-beta` included: a fresh
-  pre-release updates the catalogue without waiting for a stable tag. Drafts never ship.
+- **Prereleases.** The newest stable release wins; releases marked pre-release are
+  skipped unless a repo opts in with `track_prerelease = true` in `manual.toml`.
+  Drafts never ship.
 
 ## Maintaining
 
@@ -198,9 +199,9 @@ dictionary order (case-insensitive); the build refuses an unsorted file.
 - **Correct a repo.** Add a table keyed by the repo url to `manual.toml`.
   `asset_pattern = '^that-one\.elf$'` picks the asset (`re.search`, case-insensitive).
   `skip = true` removes it from every source, with the reason in a comment above the
-  table. `skip_prerelease = true` follows the newest stable release, for a repo whose
-  pre-releases are test builds. An empty table is rejected, and a correction nothing
-  else lists is warned about and skipped.
+  table. `track_prerelease = true` lets a newer pre-release win, for a repo whose
+  meaningful releases are pre-releases. An empty table is rejected, and a
+  correction nothing else lists is warned about and skipped.
 - **Mirror another list.** Add a table keyed by their repository to `mirror.toml`,
   with `url` pointing at its list, then run `collect`. The snapshot lands as
   `<repo>.json`, named after the key's repo segment in lowercase. `collect` never
