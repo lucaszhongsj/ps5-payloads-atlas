@@ -252,14 +252,14 @@
       "id": "garlic-worker",
       "name": "garlic-worker",
       "filename": "garlic-worker-ps5.elf",
-      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.10/garlic-worker-ps5.elf",
+      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.11/garlic-worker-ps5.elf",
       "source": "https://github.com/earthonion/garlic-worker",
       "author": "earthonion",
       "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
-      "version": "v1.7.10",
+      "version": "v1.7.11",
       "category": "Utilities & Tools",
-      "checksum": "53fcd1aa5ae7bb259ef6966fed5a33a9ededed0545471451c772d61ecb387b19",
-      "last_update": "2026-12-19T06:51:38+08:00"
+      "checksum": "b9bb5c393af4af7575a6291e9bf34745f04e83fc2c0c8fc9717beff8005d868f",
+      "last_update": "2026-12-23T09:13:25+08:00"
     },
     {
       "id": "gdbsrv-ps5",
@@ -1200,15 +1200,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.55.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.55/ps5upload-13.1.55.elf",
+      "filename": "ps5upload-13.1.56.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/ps5upload-13.1.56.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v13.1.55",
+      "version": "v13.1.56",
       "category": "Networking & Servers",
-      "checksum": "b82f1dd7fdf88e2e8c79b74491d6b28fd95c1a468814cdcf2f31c5aab57f95bc",
-      "last_update": "2026-12-22T19:43:47+08:00"
+      "checksum": "5ae0d798f855227233213d6eade4592f2c466d2173e7b0fcc07e877fd88255e7",
+      "last_update": "2026-12-23T10:21:45+08:00"
     },
     {
       "id": "psstats",
@@ -1253,14 +1253,14 @@
       "id": "recompstore",
       "name": "RecompStore",
       "filename": "recompstore-installer.elf",
-      "url": "https://github.com/elripalda/RecompStore/releases/download/v3.0.0/RecompStore-Installer.elf",
+      "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.0/RecompStore-Installer.elf",
       "source": "https://github.com/elripalda/recompstore",
       "author": "elripalda",
       "description": "RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.",
-      "version": "v3.0.0",
+      "version": "v4.0.0",
       "category": "Utilities & Tools",
-      "checksum": "daa791f5cec0db4f259f30f5d8f951619deaf029acf5a656c1786d8427b35345",
-      "last_update": "2026-12-01T00:20:41+08:00"
+      "checksum": "303147da8ba5483538c870b206cfe0bf4cb0c82974a5afc88e630f614cd42745",
+      "last_update": "2026-12-23T13:37:09+08:00"
     },
     {
       "id": "remoteplay_unlock",
