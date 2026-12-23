@@ -771,15 +771,15 @@
     {
       "id": "ps5-cleanup",
       "name": "PS5-Cleanup",
-      "filename": "ps5cleanup_v1.8.elf",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.8/ps5cleanup_v1.8.elf",
+      "filename": "ps5cleanup_v1.9.elf",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/ps5cleanup_v1.9.elf",
       "source": "https://github.com/xxbneutzernamexx/ps5-cleanup",
       "author": "xXBneutzerNameXx",
       "description": "Clean up a jailbroken PS5 like new, no reinstall.",
-      "version": "v1.8",
+      "version": "v1.9",
       "category": "Utilities & Tools",
-      "checksum": "38d0424a4ca88fe922e97a3816e2fd07a57afe7e53b996df1fd88c8f484df0ad",
-      "last_update": "2026-12-13T23:24:13+08:00"
+      "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
+      "last_update": "2026-12-24T01:23:52+08:00"
     },
     {
       "id": "ps5-control-hub",
@@ -1083,15 +1083,15 @@
     {
       "id": "ps5-vicefx",
       "name": "ps5-vicefx",
-      "filename": "ps5-vicefx-1.0.0.elf",
-      "url": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.0.0/ps5-vicefx-1.0.0.elf",
+      "filename": "ps5-vicefx-1.1.1.elf",
+      "url": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.1.1/ps5-vicefx-1.1.1.elf",
       "source": "https://github.com/windystrife/ps5-vicefx",
       "author": "windystrife",
       "description": "ViceFX: FSR4 upscaling and frame generation for GTA VI on PS5 (fork of Swordpdf/ps5-mvfg)",
-      "version": "v1.0.0",
+      "version": "v1.1.1",
       "category": "Utilities & Tools",
-      "checksum": "a1f9216ba68a06be6af0c0767852184b9716e31ec3f2fef65e054606dc7a879f",
-      "last_update": "2026-12-20T23:35:39+08:00"
+      "checksum": "07734e8a01cb8efa04409abaf1ca3e3e709056989782c87aecd25b3b5dbc5fae",
+      "last_update": "2026-12-24T01:03:02+08:00"
     },
     {
       "id": "ps5-web-browser-fullscreen",
@@ -1200,15 +1200,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.56.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/ps5upload-13.1.56.elf",
+      "filename": "ps5upload-13.1.57.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/ps5upload-13.1.57.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v13.1.56",
+      "version": "v13.1.57",
       "category": "Networking & Servers",
-      "checksum": "5ae0d798f855227233213d6eade4592f2c466d2173e7b0fcc07e877fd88255e7",
-      "last_update": "2026-12-23T10:21:45+08:00"
+      "checksum": "3ff70cc14447542f430a250957e1c77ab31db2363c101b401a54271ad8801784",
+      "last_update": "2026-12-24T03:25:46+08:00"
     },
     {
       "id": "psstats",
@@ -1227,14 +1227,14 @@
       "id": "pswloader",
       "name": "PSWloader",
       "filename": "pswloader.elf",
-      "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.3.31/PSWloader.elf",
+      "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4/PSWloader.elf",
       "source": "https://github.com/mr-native/pswloader",
       "author": "mr-native",
       "description": "Native Windows 11 on PS5",
-      "version": "v1.3.31",
+      "version": "v1.4",
       "category": "Loaders",
-      "checksum": "60490f9822c626b1446deb38777fa032e4654d30b7043c27a87bdf2bc5b3636f",
-      "last_update": "2026-12-07T11:27:30+08:00"
+      "checksum": "e3e1b4ac7df8cb3f662b3b00bc4c05bd7e56d86e61be6cbaf0ce3514210ebd44",
+      "last_update": "2026-12-24T03:35:01+08:00"
     },
     {
       "id": "rdr2-60fps-ps5-runtime-patcher",
@@ -1279,14 +1279,14 @@
       "id": "shadowmount",
       "name": "ShadowMountPlus",
       "filename": "shadowmountplus.elf",
-      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
+      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/shadowmountplus.elf",
       "source": "https://github.com/drakmor/shadowmountplus",
       "author": "drakmor",
       "description": "Automated background auto-mounter payload for jailbroken PS5 consoles. Detects, mounts, and installs game backups from internal or external storage, with support for UFS, exFAT, PFS, and nested compressed PFS containers.",
-      "version": "1.7beta12",
+      "version": "1.17beta13b",
       "category": "Utilities & Tools",
-      "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
-      "last_update": "2026-11-09T04:02:14+08:00"
+      "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
+      "last_update": "2026-12-24T01:28:46+08:00"
     },
     {
       "id": "shadowripper",
