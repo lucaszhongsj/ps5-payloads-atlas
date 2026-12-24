@@ -200,14 +200,14 @@
       "id": "ftpsrv-drakmor",
       "name": "ftpsrv",
       "filename": "ftpsrv-ps5.elf",
-      "url": "https://github.com/drakmor/ftpsrv/releases/download/1.16-ng-stable/ftpsrv-ps5.elf",
+      "url": "https://github.com/drakmor/ftpsrv/releases/download/1.16.1-ng/ftpsrv-ps5.elf",
       "source": "https://github.com/drakmor/ftpsrv",
       "author": "drakmor",
       "description": "A simple FTP server for jailbroken PS4s and PS5s",
-      "version": "1.16-ng-stable",
+      "version": "1.16.1-ng",
       "category": "Networking & Servers",
-      "checksum": "f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32",
-      "last_update": "2026-09-21T04:48:47+08:00"
+      "checksum": "e3763a66c5a91bb90a7a90d00bed7e701aa94828fb42451eb1beb8c0dc4ee0f4",
+      "last_update": "2026-12-23T00:47:50+08:00"
     },
     {
       "id": "ftpsrv",
@@ -473,14 +473,14 @@
       "id": "nanodns",
       "name": "nanoDNS",
       "filename": "nanodns.elf",
-      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
+      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf",
       "source": "https://github.com/drakmor/nanodns",
       "author": "drakmor",
       "description": "Playstation 4/5 DNS proxy server",
-      "version": "0.4",
+      "version": "0.4a",
       "category": "Networking & Servers",
-      "checksum": "fea649cea7546eab716b571226fb3f7038f60087cf1fca24c33aa843c4761ab1",
-      "last_update": "2026-08-05T02:27:26+08:00"
+      "checksum": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464",
+      "last_update": "2026-12-25T03:27:05+08:00"
     },
     {
       "id": "neoenabler",
@@ -628,15 +628,15 @@
     {
       "id": "perfbar",
       "name": "PrefBar",
-      "filename": "prefbar_v0.4.0.elf",
-      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.0/Prefbar_V0.4.0.elf",
+      "filename": "prefbar_v0.4.1.elf",
+      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.1/Prefbar_V0.4.1.elf",
       "source": "https://github.com/x1nons/prefbar",
       "author": "x1nons",
       "description": "Standalone PS5 Performance Overlay",
-      "version": "v0.4.0",
+      "version": "v0.4.1",
       "category": "Utilities & Tools",
-      "checksum": "908113b94f2411b258e691b66094ab8e5678021f998f459a5f24498285a4efd4",
-      "last_update": "2026-12-16T17:29:40+08:00"
+      "checksum": "a6e53f7d6143bb22941ef72d3e808058bf42e5e9f10b48f4f6d78526f9fa4fcf",
+      "last_update": "2026-12-25T05:44:40+08:00"
     },
     {
       "id": "prosperomgr",
@@ -1213,15 +1213,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.1.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.1/ps5upload-14.0.1.elf",
+      "filename": "ps5upload-14.0.2.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/ps5upload-14.0.2.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v14.0.1",
+      "version": "v14.0.2",
       "category": "Networking & Servers",
-      "checksum": "25f2c252198eebcd713c2d23c0a9b4ae771e9567c79091ff0fa9872d0fdb5a28",
-      "last_update": "2026-12-24T21:26:37+08:00"
+      "checksum": "4af4aea29b8d954b2c0244ba437ecb967dddf89c42184b4bae6b94ebe74a6ef2",
+      "last_update": "2026-12-25T03:48:32+08:00"
     },
     {
       "id": "psstats",
@@ -1240,14 +1240,14 @@
       "id": "pswloader",
       "name": "PSWloader",
       "filename": "pswloader.elf",
-      "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.11/PSWloader.elf",
+      "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.12/PSWloader.elf",
       "source": "https://github.com/mr-native/pswloader",
       "author": "mr-native",
       "description": "Native Windows 11 on PS5",
-      "version": "v1.4.11",
+      "version": "v1.4.12",
       "category": "Loaders",
-      "checksum": "dff41a6b5b1873e7ca89ae40be20ca084e3d6114f05398aa8ea9d6e8cd5c02d1",
-      "last_update": "2026-12-24T21:42:56+08:00"
+      "checksum": "23633381f01b6bcca6b9493757f0948291e87db83e9fd3dadf516d655d86b927",
+      "last_update": "2026-12-25T06:36:31+08:00"
     },
     {
       "id": "rdr2-60fps-ps5-runtime-patcher",
@@ -1473,15 +1473,15 @@
     {
       "id": "zftpd",
       "name": "zftpd",
-      "filename": "zftpd-ps5-zhttp-v1.7.1.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.7.1/zftpd-ps5-zhttp-v1.7.1.elf",
+      "filename": "zftpd-ps5-zhttp-v1.7.2.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf",
       "source": "https://github.com/seregonwar/zftpd",
       "author": "seregonwar",
       "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
-      "version": "v1.7.1",
+      "version": "1.7.2",
       "category": "Networking & Servers",
-      "checksum": "833adfc1f2274c63a0a1f60a274427ef6f1bc97d2077d13cbc8b91e62f0da6bf",
-      "last_update": "2026-11-27T20:15:25+08:00"
+      "checksum": "caf533bcb114d9ac6f9f8e80704d1574fc47b1860ba4c9be2febce7b13531bfb",
+      "last_update": "2026-12-25T05:18:15+08:00"
     },
     {
       "id": "zsshd",
