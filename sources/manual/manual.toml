@@ -81,10 +81,6 @@ asset_pattern = '^ps5-signal\.elf$'
 ["https://github.com/n0llptr/playstation-5-save-mounter"]
 skip = true
 
-# ships one ELF per language; list the Simplified Chinese build
-["https://github.com/opensourcerer-dev/ps5debug-ng"]
-skip = true
-
 # ships web-file-mgr-*.elf and a wfm-7zip-helper.elf companion; list the payload only
 ["https://github.com/owendswang/ps5-syslang"]
 asset_pattern = '^syslang-zh-Hans'
