@@ -303,15 +303,15 @@
     {
       "id": "hearbridge-ps5",
       "name": "HearBridge-PS5",
-      "filename": "hearbridge-1.5.1.elf",
-      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.1/HearBridge-1.5.1.elf",
+      "filename": "hearbridge-1.5.2.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.2/HearBridge-1.5.2.elf",
       "source": "https://github.com/x-f1reball-x/hearbridge-ps5",
       "author": "x-f1reball-x",
       "description": "Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5",
-      "version": "v1.5.1",
+      "version": "v1.5.2",
       "category": "Utilities & Tools",
-      "checksum": "ca6255a7c1efbc36faa25841959ed057fa87307df8528357a2862e894b7bdb3d",
-      "last_update": "2026-12-21T22:48:11+08:00"
+      "checksum": "bd7f28fd5338e79529e4af6367b894a827794ea8005a8cd2be9876f518dcd340",
+      "last_update": "2026-12-24T23:21:51+08:00"
     },
     {
       "id": "hush",
@@ -1185,6 +1185,19 @@
       "last_update": "2026-10-25T04:25:14+08:00"
     },
     {
+      "id": "ps5homescreenmanager",
+      "name": "PS5HomeScreenManager",
+      "filename": "homescreenmanager.elf",
+      "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.5/HomeScreenManager.elf",
+      "source": "https://github.com/lazyboy6791/ps5homescreenmanager",
+      "author": "lazyboy6791",
+      "description": "It only does everything on your PS5 home screen. Create Folders; Custom Fonts, Themes, Music, Avatars, Tile Icons, Still & Live Wallpapers; Rearrange, Rename & Hide any Tile and much more...",
+      "version": "v2.5",
+      "category": "Utilities & Tools",
+      "checksum": "d181ee545d858c277e49df56b4fc52fd3e9b7b2f9efafc034c6453292b10fc54",
+      "last_update": "2026-12-24T18:09:46+08:00"
+    },
+    {
       "id": "ps5save",
       "name": "PS5Save",
       "filename": "backup.elf",
@@ -1339,6 +1352,19 @@
       "category": "Utilities & Tools",
       "checksum": "2ef04b0bc8fc1932b29da1a53336c40ed0a3f6a945a0746bef2e5dde52149701",
       "last_update": "2026-06-18T22:24:15+08:00"
+    },
+    {
+      "id": "vicehud-native",
+      "name": "ViceHUD-Native",
+      "filename": "vicehud-native_v1.1.42.elf",
+      "url": "https://github.com/a872617/ViceHUD-Native/releases/download/v1.1.42/ViceHUD-Native_v1.1.42.elf",
+      "source": "https://github.com/a872617/vicehud-native",
+      "author": "a872617",
+      "description": "PS5 GTA VI 字幕与 HUD 增强插件（业务本体 vyouweiyou，优化修改 鱼加面）",
+      "version": "v1.1.42",
+      "category": "Utilities & Tools",
+      "checksum": "a53c6b90c7ec7ec57cb2dafa00437aa0f0c63331fb95424591534f9506b948bf",
+      "last_update": "2026-12-24T13:03:31+08:00"
     },
     {
       "id": "vicetuner",
