@@ -1161,15 +1161,15 @@
     {
       "id": "ps5debug-ng",
       "name": "ps5debug-NG",
-      "filename": "ps5debug-ng_v1.3.3.elf",
-      "url": "https://gh-proxy.com/https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.3/ps5debug-NG_v1.3.3.elf",
+      "filename": "ps5debug-ng_v1.3.4.elf",
+      "url": "https://gh-proxy.com/https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.4/ps5debug-NG_v1.3.4.elf",
       "source": "https://github.com/pharaoh2k/ps5debug-ng",
       "author": "pharaoh2k",
       "description": "PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore. GPL-3.",
-      "version": "1.3.3",
+      "version": "1.3.4",
       "category": "Utilities & Tools",
-      "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
-      "last_update": "2026-11-30T03:50:21+08:00"
+      "checksum": "befc55b6209ebb3b51b820fe251a6ac6f7fb60f93ec20b3bda9c63a2b37cdc9d",
+      "last_update": "2026-12-25T22:40:23+08:00"
     },
     {
       "id": "ps5diag",
@@ -1213,15 +1213,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.3.elf",
-      "url": "https://gh-proxy.com/https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/ps5upload-14.0.3.elf",
+      "filename": "ps5upload-14.0.5.elf",
+      "url": "https://gh-proxy.com/https://github.com/phantomptr/ps5upload/releases/download/v14.0.5/ps5upload-14.0.5.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v14.0.3",
+      "version": "v14.0.5",
       "category": "Networking & Servers",
-      "checksum": "1f6d1dfd397e630b9cd92cd0bccad23bac290b509482651b93f513bf435871ee",
-      "last_update": "2026-12-25T18:24:10+08:00"
+      "checksum": "6cd1948e22776f1eae39939cefc58c217b996e236a5920b43f3dd1a6c2576af2",
+      "last_update": "2026-12-26T06:42:38+08:00"
     },
     {
       "id": "psstats",
@@ -1240,14 +1240,14 @@
       "id": "pswloader",
       "name": "PSWloader",
       "filename": "pswloader.elf",
-      "url": "https://gh-proxy.com/https://github.com/mr-Native/PSWloader/releases/download/v1.4.13/PSWloader.elf",
+      "url": "https://gh-proxy.com/https://github.com/mr-Native/PSWloader/releases/download/v1.4.15/PSWloader.elf",
       "source": "https://github.com/mr-native/pswloader",
       "author": "mr-native",
       "description": "Native Windows 11 on PS5",
-      "version": "v1.4.13",
+      "version": "v1.4.15",
       "category": "Loaders",
-      "checksum": "6e3d384c953fafff71cdf75c38e0a8e88e4abebbef40a6a26ec493be83abdc3e",
-      "last_update": "2026-12-25T18:58:41+08:00"
+      "checksum": "68b81c7c3dbf4a71c230c5e6c270533e037fec9b459d3aa99e9926c43ab8f5f6",
+      "last_update": "2026-12-26T00:50:44+08:00"
     },
     {
       "id": "rdr2-60fps-ps5-runtime-patcher",
@@ -1369,15 +1369,15 @@
     {
       "id": "vicetuner",
       "name": "ViceTuner",
-      "filename": "vicetuner_v2.4.3.elf",
-      "url": "https://gh-proxy.com/https://github.com/HSgod/ViceTuner/releases/download/v2.4.3/ViceTuner_v2.4.3.elf",
+      "filename": "vicetuner_v2.4.3b.elf",
+      "url": "https://gh-proxy.com/https://github.com/HSgod/ViceTuner/releases/download/v2.4.3b/ViceTuner_v2.4.3b.elf",
       "source": "https://github.com/hsgod/vicetuner",
       "author": "HSgod",
       "description": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
-      "version": "v2.4.3",
+      "version": "v2.4.3b",
       "category": "Utilities & Tools",
-      "checksum": "e7cfd703ef79a46252d6184a931cb7ea09fa65ca4f03d6ea2d1c8a5301a9057c",
-      "last_update": "2026-12-25T18:27:42+08:00"
+      "checksum": "43dc89cad9bed2ff37c02ca76dd924e907d68ba37cc96a91944883f1437354f8",
+      "last_update": "2026-12-26T00:11:05+08:00"
     },
     {
       "id": "websrv",
@@ -1473,15 +1473,15 @@
     {
       "id": "zftpd",
       "name": "zftpd",
-      "filename": "zftpd-ps5-zhttp-v1.7.2.elf",
-      "url": "https://gh-proxy.com/https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-zhttp-v1.7.2.elf",
+      "filename": "zftpd-ps5-zhttp-v1.7.3.elf",
+      "url": "https://gh-proxy.com/https://github.com/seregonwar/zftpd/releases/download/v1.7.3/zftpd-ps5-zhttp-v1.7.3.elf",
       "source": "https://github.com/seregonwar/zftpd",
       "author": "seregonwar",
       "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
-      "version": "1.7.2",
+      "version": "v1.7.3",
       "category": "Networking & Servers",
-      "checksum": "caf533bcb114d9ac6f9f8e80704d1574fc47b1860ba4c9be2febce7b13531bfb",
-      "last_update": "2026-12-25T05:18:15+08:00"
+      "checksum": "11e12fe75e072d0d9d4b4bd81e5e07b6b7c613ffda4d4e5bae708e15113a3be4",
+      "last_update": "2026-12-26T05:59:11+08:00"
     },
     {
       "id": "zsshd",
