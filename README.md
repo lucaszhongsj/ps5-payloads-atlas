@@ -64,8 +64,8 @@ The full catalogue as of the last scheduled build:
 | [drakmor/ftpsrv](https://github.com/drakmor/ftpsrv) | `1.16.1-ng` | Networking & Servers | A simple FTP server for jailbroken PS4s and PS5s | `2026-12-23` |
 | [ps5-payload-dev/ftpsrv](https://github.com/ps5-payload-dev/ftpsrv) | `v0.23` | Networking & Servers | An FTP server for jailbroken PS4s and PS5s | `2026-12-17` |
 | [ruinelson/ftpsrv-streamextract](https://github.com/ruinelson/ftpsrv-streamextract) | `1.0.1` | Networking & Servers | A simple FTP server for jailbroken PS4s and PS5s | `2026-10-21` |
-| [earthonion/garlic-savemgr](https://github.com/earthonion/garlic-savemgr) | `v2.0.8` | Utilities & Tools | A Local Save Manager for your PS5 | `2026-12-19` |
-| [earthonion/garlic-worker](https://github.com/earthonion/garlic-worker) | `v1.7.11` | Utilities & Tools | Help decrypt, encrypt, and resign PS4/PS5 saves | `2026-12-23` |
+| [earthonion/garlic-savemgr](https://github.com/earthonion/garlic-savemgr) | `v2.0.8-sdk-src` | Utilities & Tools | A Local Save Manager for your PS5 | `2026-12-25` |
+| [earthonion/garlic-worker](https://github.com/earthonion/garlic-worker) | `v1.7.13` | Utilities & Tools | Help decrypt, encrypt, and resign PS4/PS5 saves | `2026-12-25` |
 | [ps5-payload-dev/gdbsrv](https://github.com/ps5-payload-dev/gdbsrv) | `v0.9` | Networking & Servers | A simple GDB server for jailbroken PS4s and PS5s | `2026-08-03` |
 | [mixiaodiao/gta6-voice-loader](https://github.com/mixiaodiao/gta6-voice-loader) | `v0.9.26.1214.2` | Loaders | PS5 中文语音加载器 v0.9.26.1214.2：支持警讯/主角/其他语音独立开关，含源码、ELF、构建与 pack 工具。4.00–13.60 指定固件实验适配，详见兼容性说明。不含游戏或配音素材。 | `2026-12-14` |
 | [dang3rzone/haul](https://github.com/dang3rzone/haul) | `v2.4.2` | Utilities & Tools | PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely be… | `2026-12-22` |
@@ -84,7 +84,7 @@ The full catalogue as of the last scheduled build:
 | [seregonwar/memdbg](https://github.com/seregonwar/memdbg) | `nightly-20261112-g6e31144` | Utilities & Tools | MemDBG is a high-performance memory debugging and inspection suite designed for PlayStation 4 and PlayStation… | `2026-11-13` |
 | [drakmor/nanodns](https://github.com/drakmor/nanodns) | `0.4a` | Networking & Servers | Playstation 4/5 DNS proxy server | `2026-12-25` |
 | [gasb07/neoenabler](https://github.com/gasb07/neoenabler) | `v0.8.0` | Utilities & Tools | Allows PS4 games with no PS4 Pro Support to receive patches via illusionyy's ps-patch-system that can unlock… | `2026-12-08` |
-| [itsjokerzz/nexhen](https://github.com/itsjokerzz/nexhen) | `v1.10` | Utilities & Tools | A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source proje… | `2026-12-13` |
+| [itsjokerzz/nexhen](https://github.com/itsjokerzz/nexhen) | `v1.50` | Utilities & Tools | A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source proje… | `2026-12-25` |
 | [zerodayofficial/noupdate](https://github.com/zerodayofficial/noupdate) | `v1.0.0` | Utilities & Tools | — | `2026-11-21` |
 | [earthonion/np-fake-signin](https://git.etawen.dev/earthonion/np-fake-signin) | `v1.4` | Utilities & Tools | — | `2026-10-02` |
 | [theghostonline/nuvio-ps5](https://theghostonline.dev/theghostonline/nuvio-ps5) | `v1.9.1` | Utilities & Tools | Nuvio as a PS5 app, with a native 4K HDR player built for the console's own video hardware. | `2026-10-20` |

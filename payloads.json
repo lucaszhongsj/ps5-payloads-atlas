@@ -239,27 +239,27 @@
       "id": "garlic-savemgr",
       "name": "garlic-savemgr",
       "filename": "garlic-savemgr.elf",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8/garlic-savemgr.elf",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk-src/garlic-savemgr.elf",
       "source": "https://github.com/earthonion/garlic-savemgr",
       "author": "earthonion",
       "description": "A Local Save Manager for your PS5",
-      "version": "v2.0.8",
+      "version": "v2.0.8-sdk-src",
       "category": "Utilities & Tools",
-      "checksum": "136da378b5660e8c5a5a6702e45234adb386a88827a6911c43d77bdc5e981ded",
-      "last_update": "2026-12-19T20:36:54+08:00"
+      "checksum": "40fc6f798d6d0bd40901ddf65e000d697b3955082b5b9258abf38fc5b93e65f2",
+      "last_update": "2026-12-25T10:31:53+08:00"
     },
     {
       "id": "garlic-worker",
       "name": "garlic-worker",
       "filename": "garlic-worker-ps5.elf",
-      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.11/garlic-worker-ps5.elf",
+      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.13/garlic-worker-ps5.elf",
       "source": "https://github.com/earthonion/garlic-worker",
       "author": "earthonion",
       "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
-      "version": "v1.7.11",
+      "version": "v1.7.13",
       "category": "Utilities & Tools",
-      "checksum": "b9bb5c393af4af7575a6291e9bf34745f04e83fc2c0c8fc9717beff8005d868f",
-      "last_update": "2026-12-23T09:13:25+08:00"
+      "checksum": "c3f4c3f4a29ddfa9dbb93cd6e925becfa2ee9d69ab606f790e673e7424c928a1",
+      "last_update": "2026-12-25T10:31:16+08:00"
     },
     {
       "id": "gdbsrv-ps5",
@@ -499,14 +499,14 @@
       "id": "nexhen",
       "name": "nexHEN",
       "filename": "nexhen-ps5.elf",
-      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.10/nexHEN-PS5.elf",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
       "source": "https://github.com/itsjokerzz/nexhen",
       "author": "ItsJokerZz",
       "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
-      "version": "v1.10",
+      "version": "v1.50",
       "category": "Utilities & Tools",
-      "checksum": "7ca88ac3bb30e45476188df820c33b652bb245baf06f8c910ea5a714c26e131b",
-      "last_update": "2026-12-13T19:19:01+08:00"
+      "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
+      "last_update": "2026-12-25T08:31:52+08:00"
     },
     {
       "id": "noupdate",
