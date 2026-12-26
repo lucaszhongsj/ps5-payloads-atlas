@@ -951,6 +951,19 @@
       "last_update": "2026-09-05T16:40:09+08:00"
     },
     {
+      "id": "ps5-litejb",
+      "name": "PS5-LiteJB",
+      "filename": "ps5_litejb_v1.0.3.elf",
+      "url": "https://gh-proxy.com/https://github.com/Edigax/PS5-LiteJB/releases/download/v1.0.3/PS5_LiteJB_v1.0.3.elf",
+      "source": "https://github.com/edigax/ps5-litejb",
+      "author": "edigax",
+      "description": "100% Offline PS5 homescreen WebKit autoloader (3.00–13.60) with Wobkot Relapse, Poops fallback & Payload Manager",
+      "version": "v1.0.3",
+      "category": "Utilities & Tools",
+      "checksum": "b58684ee7e72b81f8da25c0c2ed80276c3f07bfab84722df306085463e48b302",
+      "last_update": "2026-12-10T22:34:18+08:00"
+    },
+    {
       "id": "lz4-compression-for-ps5",
       "name": "PS5-LZ4-Compression",
       "filename": "lz4-compression.elf",
@@ -1213,15 +1226,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.5.elf",
-      "url": "https://gh-proxy.com/https://github.com/phantomptr/ps5upload/releases/download/v14.0.5/ps5upload-14.0.5.elf",
+      "filename": "ps5upload-14.0.6.elf",
+      "url": "https://gh-proxy.com/https://github.com/phantomptr/ps5upload/releases/download/v14.0.6/ps5upload-14.0.6.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v14.0.5",
+      "version": "v14.0.6",
       "category": "Networking & Servers",
-      "checksum": "6cd1948e22776f1eae39939cefc58c217b996e236a5920b43f3dd1a6c2576af2",
-      "last_update": "2026-12-26T06:42:38+08:00"
+      "checksum": "972e0ab14e104f0af567368d742df1a92beefc56b9f6c97e782603f1c9c94683",
+      "last_update": "2026-12-26T09:40:39+08:00"
     },
     {
       "id": "psstats",
@@ -1240,14 +1253,14 @@
       "id": "pswloader",
       "name": "PSWloader",
       "filename": "pswloader.elf",
-      "url": "https://gh-proxy.com/https://github.com/mr-Native/PSWloader/releases/download/v1.4.15/PSWloader.elf",
+      "url": "https://gh-proxy.com/https://github.com/mr-Native/PSWloader/releases/download/v1.4.2/PSWloader.elf",
       "source": "https://github.com/mr-native/pswloader",
       "author": "mr-native",
       "description": "Native Windows 11 on PS5",
-      "version": "v1.4.15",
+      "version": "v1.4.2",
       "category": "Loaders",
-      "checksum": "68b81c7c3dbf4a71c230c5e6c270533e037fec9b459d3aa99e9926c43ab8f5f6",
-      "last_update": "2026-12-26T00:50:44+08:00"
+      "checksum": "2769ffdbc174538449909019febe6882cabbcd72880028e797659a0ada123ae6",
+      "last_update": "2026-12-26T09:30:30+08:00"
     },
     {
       "id": "rdr2-60fps-ps5-runtime-patcher",
@@ -1473,15 +1486,15 @@
     {
       "id": "zftpd",
       "name": "zftpd",
-      "filename": "zftpd-ps5-zhttp-v1.7.3.elf",
-      "url": "https://gh-proxy.com/https://github.com/seregonwar/zftpd/releases/download/v1.7.3/zftpd-ps5-zhttp-v1.7.3.elf",
+      "filename": "zftpd-ps5-zhttp-v1.8.0.elf",
+      "url": "https://gh-proxy.com/https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-zhttp-v1.8.0.elf",
       "source": "https://github.com/seregonwar/zftpd",
       "author": "seregonwar",
       "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
-      "version": "v1.7.3",
+      "version": "v1.8.0",
       "category": "Networking & Servers",
-      "checksum": "11e12fe75e072d0d9d4b4bd81e5e07b6b7c613ffda4d4e5bae708e15113a3be4",
-      "last_update": "2026-12-26T05:59:11+08:00"
+      "checksum": "591838df244f3797540897f342cce932667cbfa76407d2cd35be5918320de1a3",
+      "last_update": "2026-12-26T08:03:02+08:00"
     },
     {
       "id": "zsshd",
