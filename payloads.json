@@ -57,14 +57,14 @@
       "id": "bfpilot",
       "name": "BFpilot",
       "filename": "bfpilot.elf",
-      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.1/bfpilot.elf",
+      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.2/bfpilot.elf",
       "source": "https://github.com/itsblurf/bfpilot",
       "author": "itsblurf",
       "description": "Lightweight PS5 file manager | browser based",
-      "version": "v0.5.1",
+      "version": "v0.5.2",
       "category": "Utilities & Tools",
-      "checksum": "5056adf7ee1a1d3b8d46aefec8ba660e63616b2ce6d9cae8fb5dceaca40a3b56",
-      "last_update": "2026-12-22T04:58:41+08:00"
+      "checksum": "de742a41ce2ead97e3648345e77fcffe9860aeb9b28e6cd1102eabd5513058cf",
+      "last_update": "2026-12-27T00:33:54+08:00"
     },
     {
       "id": "bfplayer",
@@ -291,14 +291,14 @@
       "id": "haul",
       "name": "Haul",
       "filename": "haul.elf",
-      "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.4.2/haul.elf",
+      "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.4.3/haul.elf",
       "source": "https://github.com/dang3rzone/haul",
       "author": "dang3rzone",
       "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use. brewology forum: dang3rzone",
-      "version": "v2.4.2",
+      "version": "v2.4.3",
       "category": "Utilities & Tools",
-      "checksum": "8967258fd0b5dccecc8c16126179a649dfe43e7bca6ebc948f5978b6bc7b7b61",
-      "last_update": "2026-12-22T20:45:18+08:00"
+      "checksum": "d3664dd79c0c3e074773dc01134643a77c9242068b7a01e8d1cd4b0813125bea",
+      "last_update": "2026-12-27T03:08:37+08:00"
     },
     {
       "id": "hearbridge-ps5",
@@ -834,6 +834,19 @@
       "last_update": "2026-12-04T09:44:33+08:00"
     },
     {
+      "id": "ps5-dualsense-overlay",
+      "name": "ps5-dualsense-overlay",
+      "filename": "ps5-dualsense-overlay-v1.0.1.elf",
+      "url": "https://github.com/erickdavestech/ps5-dualsense-overlay/releases/download/v1.0.1/ps5-dualsense-overlay-v1.0.1.elf",
+      "source": "https://github.com/erickdavestech/ps5-dualsense-overlay",
+      "author": "erickdavestech",
+      "description": "On-screen DualSense controller overlay for a PS5 running homebrew. GPL-3.0 derivative of Common FPS for PS5.",
+      "version": "v1.0.1",
+      "category": "Utilities & Tools",
+      "checksum": "3790c590088b275a8d803c7c46394af6c7e0d8ede2546c0507a05a246fbf9747",
+      "last_update": "2026-10-04T22:53:02+08:00"
+    },
+    {
       "id": "ps5-dump-forge",
       "name": "ps5-dump-forge",
       "filename": "ps5-dump-forge-0.7.2-ps5.elf",
@@ -1239,15 +1252,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.8.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.8/ps5upload-14.0.8.elf",
+      "filename": "ps5upload-14.0.10.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/ps5upload-14.0.10.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v14.0.8",
+      "version": "v14.0.10",
       "category": "Networking & Servers",
-      "checksum": "352eb6e6d003a365ccead2773c7a8f71da9d47f72b91ff3a8ccbe300a7ca6a4d",
-      "last_update": "2026-12-26T17:37:06+08:00"
+      "checksum": "9d3048c8c164bdda3e18fc3e1d776f8ed5da17512f422fa9e91d1ab6f71ec08b",
+      "last_update": "2026-12-27T00:30:47+08:00"
     },
     {
       "id": "psstats",
@@ -1266,14 +1279,14 @@
       "id": "pswloader",
       "name": "PSWloader",
       "filename": "pswloader.elf",
-      "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.2/PSWloader.elf",
+      "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.22/PSWloader.elf",
       "source": "https://github.com/mr-native/pswloader",
       "author": "mr-native",
       "description": "Native Windows 11 on PS5",
-      "version": "v1.4.2",
+      "version": "v1.4.22",
       "category": "Loaders",
-      "checksum": "2769ffdbc174538449909019febe6882cabbcd72880028e797659a0ada123ae6",
-      "last_update": "2026-12-26T09:30:30+08:00"
+      "checksum": "c42aed850f0d9af3c0dfb6fd0c4dd814d8f2018b55a68548a18f6df4301e334f",
+      "last_update": "2026-12-27T03:26:56+08:00"
     },
     {
       "id": "rdr2-60fps-ps5-runtime-patcher",
@@ -1292,14 +1305,14 @@
       "id": "recompstore",
       "name": "RecompStore",
       "filename": "recompstore-installer.elf",
-      "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.1/RecompStore-Installer.elf",
+      "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.2/RecompStore-Installer.elf",
       "source": "https://github.com/elripalda/recompstore",
       "author": "elripalda",
       "description": "RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.",
-      "version": "v4.0.1",
+      "version": "v4.0.2",
       "category": "Utilities & Tools",
-      "checksum": "d08a3375eff2996525dc0ab89a21bee605d479c640d9a3780998a91d995c9a09",
-      "last_update": "2026-12-26T18:31:07+08:00"
+      "checksum": "51e4b18cd0f1de0cb9466484c1254b73b4070dca1866a7e36338632ddf006756",
+      "last_update": "2026-12-27T02:57:12+08:00"
     },
     {
       "id": "remoteplay_unlock",
@@ -1383,14 +1396,14 @@
       "id": "vicehud-native",
       "name": "ViceHUD-Native",
       "filename": "vicehud-native.elf",
-      "url": "https://github.com/vyouweiyou/ViceHUD-Native/releases/download/v0.10.1/ViceHUD-Native.elf",
+      "url": "https://github.com/vyouweiyou/ViceHUD-Native/releases/download/v0.10.2/ViceHUD-Native.elf",
       "source": "https://github.com/vyouweiyou/vicehud-native",
       "author": "vyouweiyou",
       "description": "",
-      "version": "v0.10.1",
+      "version": "v0.10.2",
       "category": "Utilities & Tools",
-      "checksum": "a915c7846c54f8b2a30d18a9b2404e88c5a559e0abe5c33371939aaefb136904",
-      "last_update": "2026-12-26T16:46:01+08:00"
+      "checksum": "ca346b84bd9d5f490cb7e515d4b31972a08e6f2b0173ce22e5185c6ff378cd6f",
+      "last_update": "2026-12-26T21:25:24+08:00"
     },
     {
       "id": "vicetuner",
@@ -1499,15 +1512,15 @@
     {
       "id": "zftpd",
       "name": "zftpd",
-      "filename": "zftpd-ps5-zhttp-v1.8.1.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
+      "filename": "zftpd-ps5-zhttp-v1.9.0-beta.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps5-zhttp-v1.9.0-beta.elf",
       "source": "https://github.com/seregonwar/zftpd",
       "author": "seregonwar",
       "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
-      "version": "v1.8.1",
+      "version": "v1.9.0-beta",
       "category": "Networking & Servers",
-      "checksum": "8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269",
-      "last_update": "2026-12-26T19:22:28+08:00"
+      "checksum": "902f46a9593dcd3ed3b2531ef192dc03b1d2aef8d810b68f424ba43104742382",
+      "last_update": "2026-12-26T20:17:37+08:00"
     },
     {
       "id": "zsshd",
