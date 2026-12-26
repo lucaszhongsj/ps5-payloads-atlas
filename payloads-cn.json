@@ -979,15 +979,15 @@
     {
       "id": "ps5-patchdl",
       "name": "ps5-patchdl",
-      "filename": "patchdl_0.3.18.elf",
-      "url": "https://gh-proxy.com/https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.18/patchdl_0.3.18.elf",
+      "filename": "patchdl_0.3.19.elf",
+      "url": "https://gh-proxy.com/https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.19/patchdl_0.3.19.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl",
       "author": "knutwurst",
       "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
-      "version": "v0.3.18",
+      "version": "v0.3.19",
       "category": "Utilities & Tools",
-      "checksum": "e991d715f24ea23949d9684c8de7f08157b9addfe65fdf2725341f41f69eb560",
-      "last_update": "2026-12-21T16:52:09+08:00"
+      "checksum": "66b894fadfc2a9c29827b03a1121c2c552c60827f9dd2eaa6ede8a1af27d8c17",
+      "last_update": "2026-12-26T16:32:30+08:00"
     },
     {
       "id": "ps5-payload-manager",
@@ -1226,15 +1226,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.6.elf",
-      "url": "https://gh-proxy.com/https://github.com/phantomptr/ps5upload/releases/download/v14.0.6/ps5upload-14.0.6.elf",
+      "filename": "ps5upload-14.0.8.elf",
+      "url": "https://gh-proxy.com/https://github.com/phantomptr/ps5upload/releases/download/v14.0.8/ps5upload-14.0.8.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v14.0.6",
+      "version": "v14.0.8",
       "category": "Networking & Servers",
-      "checksum": "972e0ab14e104f0af567368d742df1a92beefc56b9f6c97e782603f1c9c94683",
-      "last_update": "2026-12-26T09:40:39+08:00"
+      "checksum": "352eb6e6d003a365ccead2773c7a8f71da9d47f72b91ff3a8ccbe300a7ca6a4d",
+      "last_update": "2026-12-26T17:37:06+08:00"
     },
     {
       "id": "psstats",
@@ -1279,14 +1279,14 @@
       "id": "recompstore",
       "name": "RecompStore",
       "filename": "recompstore-installer.elf",
-      "url": "https://gh-proxy.com/https://github.com/elripalda/RecompStore/releases/download/v4.0.0/RecompStore-Installer.elf",
+      "url": "https://gh-proxy.com/https://github.com/elripalda/RecompStore/releases/download/v4.0.1/RecompStore-Installer.elf",
       "source": "https://github.com/elripalda/recompstore",
       "author": "elripalda",
       "description": "RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.",
-      "version": "v4.0.0",
+      "version": "v4.0.1",
       "category": "Utilities & Tools",
-      "checksum": "303147da8ba5483538c870b206cfe0bf4cb0c82974a5afc88e630f614cd42745",
-      "last_update": "2026-12-23T13:37:09+08:00"
+      "checksum": "d08a3375eff2996525dc0ab89a21bee605d479c640d9a3780998a91d995c9a09",
+      "last_update": "2026-12-26T18:31:07+08:00"
     },
     {
       "id": "remoteplay_unlock",
@@ -1367,19 +1367,6 @@
       "last_update": "2026-06-18T22:24:15+08:00"
     },
     {
-      "id": "vicehud-native",
-      "name": "ViceHUD-Native",
-      "filename": "vicehud-native_v1.1.42.elf",
-      "url": "https://gh-proxy.com/https://github.com/a872617/ViceHUD-Native/releases/download/v1.1.42/ViceHUD-Native_v1.1.42.elf",
-      "source": "https://github.com/a872617/vicehud-native",
-      "author": "a872617",
-      "description": "PS5 GTA VI 字幕与 HUD 增强插件（业务本体 vyouweiyou，优化修改 鱼加面）",
-      "version": "v1.1.42",
-      "category": "Utilities & Tools",
-      "checksum": "a53c6b90c7ec7ec57cb2dafa00437aa0f0c63331fb95424591534f9506b948bf",
-      "last_update": "2026-12-24T13:03:31+08:00"
-    },
-    {
       "id": "vicetuner",
       "name": "ViceTuner",
       "filename": "vicetuner_v2.4.3b.elf",
@@ -1421,15 +1408,15 @@
     {
       "id": "welcomehubactivator",
       "name": "WelcomeHubActivator",
-      "filename": "welcomehubactivator-v1.3.0.elf",
-      "url": "https://gh-proxy.com/https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.3.0/WelcomeHubActivator-v1.3.0.elf",
+      "filename": "welcomehubactivator-v1.4.0.elf",
+      "url": "https://gh-proxy.com/https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.4.0/WelcomeHubActivator-v1.4.0.elf",
       "source": "https://github.com/ghost1372/welcomehubactivator",
       "author": "ghost1372",
       "description": "A PS5 ELF payload that enables the Welcome Hub.",
-      "version": "v1.3.0",
+      "version": "v1.4.0",
       "category": "Utilities & Tools",
-      "checksum": "fbceae7042add89f3432dccf1a715fd03dd0cda89fd9c7fb838b8cb6b6d62107",
-      "last_update": "2026-12-23T20:00:25+08:00"
+      "checksum": "27424ca517d3fa3de37cb54a38e1df406198b0b2b39b5d4be4c23860cc7f6720",
+      "last_update": "2026-12-26T15:43:07+08:00"
     },
     {
       "id": "wfm-7-zip-helper",
