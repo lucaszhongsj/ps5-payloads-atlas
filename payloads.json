@@ -535,6 +535,19 @@
       "last_update": "2026-10-02T08:58:43+08:00"
     },
     {
+      "id": "np-fake-signin-2",
+      "name": "np-fake-signin",
+      "filename": "np-fake-signin-2.elf",
+      "url": "https://github.com/earthonion/np-fake-signin/releases/download/v1.5/np-fake-signin-ps5.elf",
+      "source": "https://github.com/earthonion/np-fake-signin",
+      "author": "earthonion",
+      "description": "Sets PSN state to \"signed in\" on PS4/PS5",
+      "version": "v1.5",
+      "category": "Utilities & Tools",
+      "checksum": "6033b233b5b8441f4a4271b20333e58251f8c58d8dc4fd4ec557cfc9ce0ba15b",
+      "last_update": "2026-12-25T10:41:53+08:00"
+    },
+    {
       "id": "nuvio-ps5",
       "name": "Nuvio-PS5",
       "filename": "nuvio-ps5.elf",
@@ -628,15 +641,15 @@
     {
       "id": "perfbar",
       "name": "PrefBar",
-      "filename": "prefbar_v0.4.1.elf",
-      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.1/Prefbar_V0.4.1.elf",
+      "filename": "prefbar_v0.4.2.elf",
+      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.2/Prefbar_V0.4.2.elf",
       "source": "https://github.com/x1nons/prefbar",
       "author": "x1nons",
       "description": "Standalone PS5 Performance Overlay",
-      "version": "v0.4.1",
+      "version": "v0.4.2",
       "category": "Utilities & Tools",
-      "checksum": "a6e53f7d6143bb22941ef72d3e808058bf42e5e9f10b48f4f6d78526f9fa4fcf",
-      "last_update": "2026-12-25T05:44:40+08:00"
+      "checksum": "14e47720dd657506027e1fc629c6e49107d18dfb5f28d94ee1238106ae6e8b53",
+      "last_update": "2026-12-26T19:17:06+08:00"
     },
     {
       "id": "prosperomgr",
@@ -1367,6 +1380,19 @@
       "last_update": "2026-06-18T22:24:15+08:00"
     },
     {
+      "id": "vicehud-native",
+      "name": "ViceHUD-Native",
+      "filename": "vicehud-native.elf",
+      "url": "https://github.com/vyouweiyou/ViceHUD-Native/releases/download/v0.10.1/ViceHUD-Native.elf",
+      "source": "https://github.com/vyouweiyou/vicehud-native",
+      "author": "vyouweiyou",
+      "description": "",
+      "version": "v0.10.1",
+      "category": "Utilities & Tools",
+      "checksum": "a915c7846c54f8b2a30d18a9b2404e88c5a559e0abe5c33371939aaefb136904",
+      "last_update": "2026-12-26T16:46:01+08:00"
+    },
+    {
       "id": "vicetuner",
       "name": "ViceTuner",
       "filename": "vicetuner_v2.4.3b.elf",
@@ -1473,15 +1499,15 @@
     {
       "id": "zftpd",
       "name": "zftpd",
-      "filename": "zftpd-ps5-zhttp-v1.8.0.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-zhttp-v1.8.0.elf",
+      "filename": "zftpd-ps5-zhttp-v1.8.1.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
       "source": "https://github.com/seregonwar/zftpd",
       "author": "seregonwar",
       "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
-      "version": "v1.8.0",
+      "version": "v1.8.1",
       "category": "Networking & Servers",
-      "checksum": "591838df244f3797540897f342cce932667cbfa76407d2cd35be5918320de1a3",
-      "last_update": "2026-12-26T08:03:02+08:00"
+      "checksum": "8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269",
+      "last_update": "2026-12-26T19:22:28+08:00"
     },
     {
       "id": "zsshd",
