@@ -5,14 +5,14 @@
       "id": "007-first-light-ps5",
       "name": "007-First-Light-PS5",
       "filename": "bond-server-0.4.1.elf",
-      "url": "https://theghostonline.dev/theghostonline/007-First-Light-PS5/releases/download/v0.4.1/bond-server-0.4.1.elf",
-      "source": "https://theghostonline.dev/theghostonline/007-first-light-ps5",
+      "url": "https://github.com/theghostonline1/007-First-Light-PS5/releases/download/v0.4.2/bond-server-0.4.1.elf",
+      "source": "https://github.com/theghostonline1/007-first-light-ps5",
       "author": "theghostonline",
       "description": "007 First Light online on a jailbroken PS5, with the whole backend inside the payload. No PC needed.",
-      "version": "v0.4.1",
+      "version": "v0.4.2",
       "category": "Utilities & Tools",
       "checksum": "0bc2ba558cc7adfb2d0bd69e268c12125bacb3d2cfe9c7722e01d54da5eca60a",
-      "last_update": "2026-11-16T15:56:43+08:00"
+      "last_update": "2026-12-28T01:00:18+08:00"
     },
     {
       "id": "anypad-ps5",
@@ -252,14 +252,14 @@
       "id": "garlic-worker",
       "name": "garlic-worker",
       "filename": "garlic-worker-ps5.elf",
-      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.13/garlic-worker-ps5.elf",
+      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.15/garlic-worker-ps5.elf",
       "source": "https://github.com/earthonion/garlic-worker",
       "author": "earthonion",
       "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
-      "version": "v1.7.13",
+      "version": "v1.7.15",
       "category": "Utilities & Tools",
-      "checksum": "c3f4c3f4a29ddfa9dbb93cd6e925becfa2ee9d69ab606f790e673e7424c928a1",
-      "last_update": "2026-12-25T10:31:16+08:00"
+      "checksum": "a59ec19b23f0812ff7b4b444e3206c2f1f9686ac8fb2766138f49cae4f32887a",
+      "last_update": "2026-12-28T02:17:08+08:00"
     },
     {
       "id": "gdbsrv-ps5",
@@ -382,14 +382,14 @@
       "id": "kraken-mount",
       "name": "kraken-mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.3/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.4/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount",
       "author": "quer3q",
       "description": "Minimalist PS5/PS4 game mounter and Library manager",
-      "version": "v0.6.3",
+      "version": "v0.6.4",
       "category": "Utilities & Tools",
-      "checksum": "8c2eb7eeb850a2893e7966996d696d2f6ed1e931a59f4bcee4d769a1efba6778",
-      "last_update": "2026-12-25T20:11:09+08:00"
+      "checksum": "8b9fa93dc980b2db3f26bb2b8c39aff7e817b48885d3c1ca77e4677ea793a7bc",
+      "last_update": "2026-12-27T21:34:40+08:00"
     },
     {
       "id": "kstuff-lite-drakmor-fpkg-optimized",
@@ -499,14 +499,14 @@
       "id": "neoenabler",
       "name": "NeoEnabler",
       "filename": "neo-manager.elf",
-      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.0/neo-manager.elf",
+      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.1/neo-manager.elf",
       "source": "https://github.com/gasb07/neoenabler",
       "author": "gasb07",
       "description": "Allows PS4 games with no PS4 Pro Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
-      "version": "v0.8.0",
+      "version": "v0.8.1",
       "category": "Utilities & Tools",
-      "checksum": "1004116f467bad96c75623f1992317cc55c6196db0cd72830a3a5369fa554852",
-      "last_update": "2026-12-08T13:39:14+08:00"
+      "checksum": "51d4f76f591fc20866bb400f94518cf1cb09ef2f4f95fb69c96ad864c021be3d",
+      "last_update": "2026-12-28T01:52:35+08:00"
     },
     {
       "id": "nexhen",
@@ -564,14 +564,14 @@
       "id": "nuvio-ps5",
       "name": "Nuvio-PS5",
       "filename": "nuvio-ps5.elf",
-      "url": "https://theghostonline.dev/theghostonline/Nuvio-PS5/releases/download/v1.9.1/nuvio-ps5.elf",
-      "source": "https://theghostonline.dev/theghostonline/nuvio-ps5",
+      "url": "https://github.com/theghostonline1/Nuvio-PS5/releases/download/v1.9.2/nuvio-ps5.elf",
+      "source": "https://github.com/theghostonline1/nuvio-ps5",
       "author": "theghostonline",
       "description": "Nuvio as a PS5 app, with a native 4K HDR player built for the console's own video hardware.",
-      "version": "v1.9.1",
+      "version": "v1.9.2",
       "category": "Utilities & Tools",
-      "checksum": "f79777c24c0105af008ea03333ed3090974715fe3cc89790eb1f51808e10d98d",
-      "last_update": "2026-10-20T08:17:18+08:00"
+      "checksum": "68303080b5054a6c3c4dd983c95a75ea99fac23864c76834fdcd6ad350b2f3d0",
+      "last_update": "2026-12-28T00:49:22+08:00"
     },
     {
       "id": "omnipad-ps5",
@@ -875,15 +875,15 @@
     {
       "id": "ps5-dump-forge",
       "name": "ps5-dump-forge",
-      "filename": "ps5-dump-forge-0.7.2-ps5.elf",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.2/ps5-dump-forge-0.7.2-ps5.elf",
+      "filename": "ps5-dump-forge-0.7.3-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.3/ps5-dump-forge-0.7.3-ps5.elf",
       "source": "https://github.com/quer3q/ps5-dump-forge",
       "author": "quer3q",
       "description": "A toolkit for working with PS5/PS4 game dumps. Cross-platform - including the PS5 itself.",
-      "version": "v0.7.2",
+      "version": "v0.7.3",
       "category": "Utilities & Tools",
-      "checksum": "43a309b0bd4494b31333f827d0f9442b49ad756e2beb5dede4d25400394bff14",
-      "last_update": "2026-12-23T18:30:33+08:00"
+      "checksum": "a68ceb3d5f9774c907e95bea5aff601c6c438669f9ebcdf4a7f7ddb1c1e914c8",
+      "last_update": "2026-12-27T23:38:16+08:00"
     },
     {
       "id": "ps5-exporter",
@@ -954,14 +954,14 @@
       "id": "ps5-game-updater",
       "name": "PS5-Game-Updater",
       "filename": "game-updater.elf",
-      "url": "https://theghostonline.dev/theghostonline/PS5-Game-Updater/releases/download/v1.1.2/game-updater.elf",
-      "source": "https://theghostonline.dev/theghostonline/ps5-game-updater",
+      "url": "https://github.com/theghostonline1/PS5-Game-Updater/releases/download/v1.1.2/game-updater.elf",
+      "source": "https://github.com/theghostonline1/ps5-game-updater",
       "author": "theghostonline",
       "description": "Update your installed PS5 games in a few taps, on the console. Finds the newest official update for each game and installs it, and applies a backport when an update needs a newer firmware than yours. No PC needed.",
       "version": "v1.1.2",
       "category": "Utilities & Tools",
       "checksum": "3a21c41c901c29536e3e1a303861f8d4000c76957f52ea482eff8220d125759c",
-      "last_update": "2026-10-28T08:13:46+08:00"
+      "last_update": "2026-12-12T16:47:41+08:00"
     },
     {
       "id": "ps5-homeassistant",
@@ -1016,17 +1016,17 @@
       "last_update": "2026-12-10T22:34:18+08:00"
     },
     {
-      "id": "lz4-compression-for-ps5",
+      "id": "ps5-lz4-compression",
       "name": "PS5-LZ4-Compression",
       "filename": "lz4-compression.elf",
-      "url": "https://theghostonline.dev/theghostonline/PS5-LZ4-Compression/releases/download/v1.6.5/lz4-compression.elf",
-      "source": "https://theghostonline.dev/theghostonline/ps5-lz4-compression",
+      "url": "https://github.com/theghostonline1/PS5-LZ4-Compression/releases/download/v1.6.6/lz4-compression.elf",
+      "source": "https://github.com/theghostonline1/ps5-lz4-compression",
       "author": "theghostonline",
       "description": "Shrink PS5 games on the console itself with LZ4 asset packs and .ffpfsc compression.",
-      "version": "v1.6.5",
+      "version": "v1.6.6",
       "category": "Utilities & Tools",
-      "checksum": "cf7966e243469ab345bf883802f3774ddbfd343ddf652e92c142f47a0e324b0a",
-      "last_update": "2026-12-17T04:19:38+08:00"
+      "checksum": "d4c19c5711b996d1901b72714b8026dbd57c3538e346655289cfb6fd7ddfca1e",
+      "last_update": "2026-12-28T00:43:48+08:00"
     },
     {
       "id": "ps5-patchdl",
@@ -1097,14 +1097,14 @@
       "id": "ps5-spotify-card",
       "name": "ps5-spotify-card",
       "filename": "spotify-card.elf",
-      "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.4.0/spotify-card.elf",
+      "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.5.0/spotify-card.elf",
       "source": "https://github.com/maksio2019/ps5-spotify-card",
       "author": "maksio2019",
       "description": "Spotify in the PS5's own music card on jailbroken consoles, no PSN needed",
-      "version": "v0.4.0",
+      "version": "v0.5.0",
       "category": "Utilities & Tools",
-      "checksum": "8f55bf3e5eda71441d3e4f150fad01ead0f256076b6a7d9a05b4f751af5814be",
-      "last_update": "2026-12-27T06:07:05+08:00"
+      "checksum": "d941d1b5a50a7594958a1d3a70c17276a8eac2951b58d54d6f2cd1a4b8b5ca7e",
+      "last_update": "2026-12-27T22:38:28+08:00"
     },
     {
       "id": "ps5-syslang",
@@ -1239,15 +1239,15 @@
     {
       "id": "ps5debug-ng",
       "name": "ps5debug-NG",
-      "filename": "ps5debug-ng_v1.3.4.elf",
-      "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.4/ps5debug-NG_v1.3.4.elf",
+      "filename": "ps5debug-ng_v1.3.5.elf",
+      "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.5/ps5debug-NG_v1.3.5.elf",
       "source": "https://github.com/pharaoh2k/ps5debug-ng",
       "author": "pharaoh2k",
       "description": "PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore. GPL-3.",
-      "version": "1.3.4",
+      "version": "1.3.5",
       "category": "Utilities & Tools",
-      "checksum": "befc55b6209ebb3b51b820fe251a6ac6f7fb60f93ec20b3bda9c63a2b37cdc9d",
-      "last_update": "2026-12-25T22:40:23+08:00"
+      "checksum": "a71392faca9a02439973f82daac72180f22a1bae1054b6f3d8dae81af22bddf1",
+      "last_update": "2026-12-28T00:12:48+08:00"
     },
     {
       "id": "ps5diag",
@@ -1291,15 +1291,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.11.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/ps5upload-14.0.11.elf",
+      "filename": "ps5upload-14.0.12.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.12/ps5upload-14.0.12.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v14.0.11",
+      "version": "v14.0.12",
       "category": "Networking & Servers",
-      "checksum": "f063c1cc27828f96709243bce369d3c1544353b52f1ad978627dd5fe48f42faa",
-      "last_update": "2026-12-27T20:55:43+08:00"
+      "checksum": "34c3b4b24d40cd1c860e084beec76d2823a8bd8798f58f95ce3eeb631661931b",
+      "last_update": "2026-12-28T01:25:14+08:00"
     },
     {
       "id": "psstats",
@@ -1552,14 +1552,14 @@
       "id": "ytune",
       "name": "YTune",
       "filename": "ytune-app.elf",
-      "url": "https://github.com/Tonitsu-oss/YTune/releases/download/v0.3.2/ytune-app.elf",
+      "url": "https://github.com/Tonitsu-oss/YTune/releases/download/v0.3.3/ytune-app.elf",
       "source": "https://github.com/tonitsu-oss/ytune",
       "author": "tonitsu-oss",
-      "description": "Best way to use youtube music almost natively on your Ps5",
-      "version": "v0.3.2",
+      "description": "Best way to use youtube music on your Ps5",
+      "version": "v0.3.3",
       "category": "Utilities & Tools",
       "checksum": "c901c58d0c9e8e3e403ce3439af546969589b1afb9e26a7dd0f351ec6a026064",
-      "last_update": "2026-12-27T20:37:18+08:00"
+      "last_update": "2026-12-27T23:21:15+08:00"
     },
     {
       "id": "zftpd",
