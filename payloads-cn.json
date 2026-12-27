@@ -135,14 +135,14 @@
       "id": "cheatrunner",
       "name": "CheatRunner",
       "filename": "cheatrunner.elf",
-      "url": "https://gh-proxy.com/https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.1/CheatRunner.elf",
+      "url": "https://gh-proxy.com/https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.2/CheatRunner.elf",
       "source": "https://github.com/notmaj0r/cheatrunner",
       "author": "notmaj0r",
       "description": "A web-based Cheats & Patches for PS5!",
-      "version": "v0.18.1",
+      "version": "v0.18.2",
       "category": "Utilities & Tools",
-      "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
-      "last_update": "2026-11-04T04:12:18+08:00"
+      "checksum": "48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3",
+      "last_update": "2026-12-27T10:07:54+08:00"
     },
     {
       "id": "chronicloader-ps5-payload",
@@ -408,14 +408,14 @@
       "id": "kstuff-ng",
       "name": "kstuff-ng",
       "filename": "kstuff-ng.elf",
-      "url": "https://gh-proxy.com/https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
+      "url": "https://gh-proxy.com/https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff.elf",
       "source": "https://github.com/echostretch/kstuff-ng",
       "author": "echostretch",
       "description": "",
-      "version": "v1.05",
+      "version": "v1.06",
       "category": "System & Jailbreak",
-      "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
-      "last_update": "2026-12-16T15:09:44+08:00"
+      "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
+      "last_update": "2026-12-27T06:21:05+08:00"
     },
     {
       "id": "kylin-core",
@@ -613,6 +613,19 @@
       "last_update": "2026-08-25T07:53:04+08:00"
     },
     {
+      "id": "playtime",
+      "name": "PlayTime",
+      "filename": "playtime-v1.0.0.elf",
+      "url": "https://gh-proxy.com/https://github.com/ghost1372/PlayTime/releases/download/v1.0.0/PlayTime-v1.0.0.elf",
+      "source": "https://github.com/ghost1372/playtime",
+      "author": "ghost1372",
+      "description": "A PS5 ELF payload that serves a web page listing every installed game, shows how long each one has been played, and lets you edit the play time.",
+      "version": "v1.0.0",
+      "category": "Utilities & Tools",
+      "checksum": "69cc6df2296c9a1fe5f9099700f362e99ca56c5da38496c0b27ceab2beb4d4d5",
+      "last_update": "2026-10-24T03:59:18+08:00"
+    },
+    {
       "id": "plinux5-ng",
       "name": "pLinux5-NG",
       "filename": "plinux5-ng.elf",
@@ -655,14 +668,14 @@
       "id": "prosperomgr",
       "name": "ProsperoMgr",
       "filename": "prosperomgr.elf",
-      "url": "https://gh-proxy.com/https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
+      "url": "https://gh-proxy.com/https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.2/ProsperoMgr.elf",
       "source": "https://github.com/notmaj0r/prosperomgr",
       "author": "notmaj0r",
       "description": "All-In-One manager for your PS5!",
-      "version": "v1.2.1",
+      "version": "v1.2.2",
       "category": "Utilities & Tools",
-      "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
-      "last_update": "2026-11-15T15:24:29+08:00"
+      "checksum": "642e132dbd4323a259a42278d32fd4f6ff8d3d74058b339ac689b5df998fb1b1",
+      "last_update": "2026-12-27T09:55:56+08:00"
     },
     {
       "id": "prosperosunshine",
@@ -1068,6 +1081,19 @@
       "last_update": "2026-11-01T03:42:13+08:00"
     },
     {
+      "id": "ps5-spotify-card",
+      "name": "ps5-spotify-card",
+      "filename": "spotify-card.elf",
+      "url": "https://gh-proxy.com/https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.4.0/spotify-card.elf",
+      "source": "https://github.com/maksio2019/ps5-spotify-card",
+      "author": "maksio2019",
+      "description": "Spotify in the PS5's own music card on jailbroken consoles, no PSN needed",
+      "version": "v0.4.0",
+      "category": "Utilities & Tools",
+      "checksum": "8f55bf3e5eda71441d3e4f150fad01ead0f256076b6a7d9a05b4f751af5814be",
+      "last_update": "2026-12-27T06:07:05+08:00"
+    },
+    {
       "id": "ps5-syslang",
       "name": "ps5-syslang",
       "filename": "syslang-zh-hans-v0.3.elf",
@@ -1408,15 +1434,15 @@
     {
       "id": "vicetuner",
       "name": "ViceTuner",
-      "filename": "vicetuner_v2.4.3b.elf",
-      "url": "https://gh-proxy.com/https://github.com/HSgod/ViceTuner/releases/download/v2.4.3b/ViceTuner_v2.4.3b.elf",
+      "filename": "vicetuner_v2.4.4.elf",
+      "url": "https://gh-proxy.com/https://github.com/HSgod/ViceTuner/releases/download/v2.4.4/ViceTuner_v2.4.4.elf",
       "source": "https://github.com/hsgod/vicetuner",
       "author": "HSgod",
       "description": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
-      "version": "v2.4.3b",
+      "version": "v2.4.4",
       "category": "Utilities & Tools",
-      "checksum": "43dc89cad9bed2ff37c02ca76dd924e907d68ba37cc96a91944883f1437354f8",
-      "last_update": "2026-12-26T00:11:05+08:00"
+      "checksum": "ec3637ce619dadb31b15e117c5bb8e8ac5e974dfebf4fa6d5f79ea151549447c",
+      "last_update": "2026-12-27T07:55:09+08:00"
     },
     {
       "id": "websrv",
@@ -1510,17 +1536,30 @@
       "last_update": "2026-12-14T14:58:48+08:00"
     },
     {
+      "id": "ytune",
+      "name": "YTune",
+      "filename": "ytune-app.elf",
+      "url": "https://gh-proxy.com/https://github.com/Tonitsu-oss/YTune/releases/download/v0.2.0/ytune-app.elf",
+      "source": "https://github.com/tonitsu-oss/ytune",
+      "author": "tonitsu-oss",
+      "description": "Best way to use youtube music almost natively on your Ps5",
+      "version": "v0.2.0",
+      "category": "Utilities & Tools",
+      "checksum": "9e895679b2d53d9f42d0d7d7cc449d2ed745bf6732964e17a442bdaf9a4ef958",
+      "last_update": "2026-12-26T22:54:37+08:00"
+    },
+    {
       "id": "zftpd",
       "name": "zftpd",
-      "filename": "zftpd-ps5-zhttp-v1.9.0-beta.elf",
-      "url": "https://gh-proxy.com/https://github.com/seregonwar/zftpd/releases/download/v1.9.0-beta/zftpd-ps5-zhttp-v1.9.0-beta.elf",
+      "filename": "zftpd-ps5-zhttp-v1.8.1.elf",
+      "url": "https://gh-proxy.com/https://github.com/seregonwar/zftpd/releases/download/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
       "source": "https://github.com/seregonwar/zftpd",
       "author": "seregonwar",
       "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
-      "version": "v1.9.0-beta",
+      "version": "v1.8.1",
       "category": "Networking & Servers",
-      "checksum": "902f46a9593dcd3ed3b2531ef192dc03b1d2aef8d810b68f424ba43104742382",
-      "last_update": "2026-12-26T20:17:37+08:00"
+      "checksum": "8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269",
+      "last_update": "2026-12-26T19:22:28+08:00"
     },
     {
       "id": "zsshd",

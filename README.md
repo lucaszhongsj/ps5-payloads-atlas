@@ -41,7 +41,7 @@ A CI job rebuilds the catalogue from upstream releases every 6 hours.
 The full catalogue as of the last scheduled build:
 
 <!-- STATS_START -->
-**118 records** — Categories: Utilities & Tools 90, Networking & Servers 15, System & Jailbreak 7, Loaders 6.
+**121 records** — Categories: Utilities & Tools 93, Networking & Servers 15, System & Jailbreak 7, Loaders 6.
 <!-- STATS_END -->
 <!-- PAYLOADS_START -->
 | Source | Version | Category | Description | Updated |
@@ -56,7 +56,7 @@ The full catalogue as of the last scheduled build:
 | [miladrtx/breeze](https://github.com/miladrtx/breeze) | `v1.9.2` | Utilities & Tools | Custom fan curve for the PS5: a payload with a web panel and a home screen app. Live CPU and GPU temps, 24-ho… | `2026-12-25` |
 | [ramalhoboss/browserps5](https://github.com/ramalhoboss/browserps5) | `v1.0.0-rc17` | Utilities & Tools | A real, full web browser for the PS5: a port of current WebKit with the JavaScript JIT, drawn on the console'… | `2026-11-19` |
 | [grimmtroll2285-dot/callione](https://github.com/grimmtroll2285-dot/callione) | `v2.0.5` | Utilities & Tools | 🎮 One PS5. One dashboard. System FPKGs, Kraken & ShadowMount — together in CALLiONE. By SirenaGoloviy. | `2026-12-16` |
-| [notmaj0r/cheatrunner](https://github.com/notmaj0r/cheatrunner) | `v0.18.1` | Utilities & Tools | A web-based Cheats & Patches for PS5! | `2026-11-04` |
+| [notmaj0r/cheatrunner](https://github.com/notmaj0r/cheatrunner) | `v0.18.2` | Utilities & Tools | A web-based Cheats & Patches for PS5! | `2026-12-27` |
 | [stonedmodder/chronicloader-ps5-payload](https://github.com/stonedmodder/chronicloader-ps5-payload) | `0.1` | Loaders | Payload Updater & autoload.txt manager | `2026-04-08` |
 | [b4ckd0orl/davinci-core](https://github.com/b4ckd0orl/davinci-core) | `v1.0.1` | Utilities & Tools | DAVVINCI-CORE-PS5-payload | `2026-11-30` |
 | [ps5-payload-dev/elfldr](https://github.com/ps5-payload-dev/elfldr) | `v0.28` | Loaders | An ELF loader for jailbroken PS5s that accepts payloads on port 9021 | `2026-11-20` |
@@ -77,7 +77,7 @@ The full catalogue as of the last scheduled build:
 | [quer3q/kraken-mount](https://github.com/quer3q/kraken-mount) | `v0.6.3` | Utilities & Tools | Minimalist PS5/PS4 game mounter and Library manager | `2026-12-25` |
 | [drakmor/kstuff-lite](https://github.com/drakmor/kstuff-lite) | `1.2-dr-test1` | System & Jailbreak | — | `2026-05-31` |
 | [echostretch/kstuff-lite](https://github.com/echostretch/kstuff-lite) | `v1.11` | System & Jailbreak | — | `2026-09-21` |
-| [echostretch/kstuff-ng](https://github.com/echostretch/kstuff-ng) | `v1.05` | System & Jailbreak | — | `2026-12-16` |
+| [echostretch/kstuff-ng](https://github.com/echostretch/kstuff-ng) | `v1.06` | System & Jailbreak | — | `2026-12-27` |
 | [aydencharles/kylin-core-release](https://github.com/aydencharles/kylin-core-release) | `v2.0.0-community-lite` | Utilities & Tools | kylin-core-release | `2026-10-01` |
 | [zizc3/liveshell](https://github.com/zizc3/liveshell) | `v1.7.0` | Utilities & Tools | Animated backgrounds for PS5 home screen. | `2026-11-11` |
 | [lilpez/lpz-framegen](https://github.com/lilpez/lpz-framegen) | `v2.0` | Utilities & Tools | Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling! | `2026-12-16` |
@@ -93,10 +93,11 @@ The full catalogue as of the last scheduled build:
 | [aydencharles/onionhen](https://github.com/aydencharles/onionhen) | `v1.0.0-beta9` | System & Jailbreak | Yet another toolbox for jailbroken PS5 | `2026-12-17` |
 | [saawant12/orbit-play-ps5](https://github.com/saawant12/orbit-play-ps5) | `v0.8.1` | Utilities & Tools | Remote Play for jailbroken PS5s on Mac, Windows and Linux. Play at home without PSN sign-in, or away from hom… | `2026-11-15` |
 | [michele-m-media/pizza-hen](https://github.com/michele-m-media/pizza-hen) | `v2.00` | System & Jailbreak | — | `2026-08-25` |
+| [ghost1372/playtime](https://github.com/ghost1372/playtime) | `v1.0.0` | Utilities & Tools | A PS5 ELF payload that serves a web page listing every installed game, shows how long each one has been playe… | `2026-10-24` |
 | [plabs5/plinux5-ng](https://github.com/plabs5/plinux5-ng) | `v0.1.0` | Utilities & Tools | PS5 Linux for high FW's (8.xx, 9.xx, 10.xx, 11.xx, 12.xx, 13.xx) | `2026-10-14` |
 | [itsblurf/poords4](https://github.com/itsblurf/poords4) | `v0.3.0` | Utilities & Tools | Use a wireless DualShock 4 in native PS5 games on jailbroken consoles. | `2026-12-20` |
 | [x1nons/prefbar](https://github.com/x1nons/prefbar) | `v0.4.2` | Utilities & Tools | Standalone PS5 Performance Overlay | `2026-12-26` |
-| [notmaj0r/prosperomgr](https://github.com/notmaj0r/prosperomgr) | `v1.2.1` | Utilities & Tools | All-In-One manager for your PS5! | `2026-11-15` |
+| [notmaj0r/prosperomgr](https://github.com/notmaj0r/prosperomgr) | `v1.2.2` | Utilities & Tools | All-In-One manager for your PS5! | `2026-12-27` |
 | [darkatek7/prosperosunshine](https://github.com/darkatek7/prosperosunshine) | `v0.9.4` | Utilities & Tools | Native Sunshine-compatible Moonlight game-stream host for the PS5 | `2026-12-13` |
 | [illusionyy/ps-patch-system](https://github.com/illusionyy/ps-patch-system) | `48007192576` | Utilities & Tools | App patching system for PS4/PS5 | `2026-12-08` |
 | [mounirhero/ps-play](https://github.com/mounirhero/ps-play) | `2.1` | Utilities & Tools | — | `2026-08-15` |
@@ -128,6 +129,7 @@ The full catalogue as of the last scheduled build:
 | [itsplk/ps5-pkg-manager](https://github.com/itsplk/ps5-pkg-manager) | `v1.5.1` | Utilities & Tools | A clean and intuitive package manager for PS5 | `2026-10-10` |
 | [marice/ps5-signal](https://github.com/marice/ps5-signal) | `v0.2.1` | Networking & Servers | PS5 background payload that plays beep tunes and LED colour patterns for homebrew, through a small HTTP API o… | `2026-10-20` |
 | [marice/ps5-smbd](https://github.com/marice/ps5-smbd) | `v0.3.0` | Utilities & Tools | The PS5's /data and /mnt as Windows shares (SMB2/3), from a payload | `2026-11-01` |
+| [maksio2019/ps5-spotify-card](https://github.com/maksio2019/ps5-spotify-card) | `v0.4.0` | Utilities & Tools | Spotify in the PS5's own music card on jailbroken consoles, no PSN needed | `2026-12-27` |
 | [owendswang/ps5-syslang](https://github.com/owendswang/ps5-syslang) | `v0.3` | Utilities & Tools | PS5 payload for switching the ShellUI system language. | `2026-10-19` |
 | [xvvulcanvx/ps5-tabshifter](https://github.com/xvvulcanvx/ps5-tabshifter) | `v1.4.0` | Utilities & Tools | Standalone PS5 on-console payload to move apps between Games/Media tabs and hide offline PSN bloatware (Unive… | `2026-11-13` |
 | [holdmysocks/ps5-tailscale](https://github.com/holdmysocks/ps5-tailscale) | `v0.7.6` | Networking & Servers | Tailscale for jailbroken PS5: reach the console over your tailnet for Remote Play and stream to it with Moonl… | `2026-12-03` |
@@ -154,7 +156,7 @@ The full catalogue as of the last scheduled build:
 | [abhi245y/spotless](https://github.com/abhi245y/spotless) | `v0.2.0-beta` | Utilities & Tools | Your music. Your console. No PSN required. Independent Spotify integration research for PS5. | `2026-10-20` |
 | [bizkut/unrar-ps5](https://github.com/bizkut/unrar-ps5) | `v1.4.0` | Utilities & Tools | PS5 UnRAR payload for extracting homebrew archives | `2026-06-18` |
 | [vyouweiyou/vicehud-native](https://github.com/vyouweiyou/vicehud-native) | `v0.10.2` | Utilities & Tools | — | `2026-12-26` |
-| [hsgod/vicetuner](https://github.com/hsgod/vicetuner) | `v2.4.3b` | Utilities & Tools | Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever befo… | `2026-12-26` |
+| [hsgod/vicetuner](https://github.com/hsgod/vicetuner) | `v2.4.4` | Utilities & Tools | Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever befo… | `2026-12-27` |
 | [ps5-payload-dev/websrv](https://github.com/ps5-payload-dev/websrv) | `v0.34` | Networking & Servers | A web server for jailbroken PS5s that accepts connections on port 8080 | `2026-08-03` |
 | [hsgod/welcomehub](https://github.com/hsgod/welcomehub) | `v2.0.3` | Utilities & Tools | Enable Welcome Hub [10.00-13.60] on jailbroken PS5 [.elf] | `2026-12-16` |
 | [ghost1372/welcomehubactivator](https://github.com/ghost1372/welcomehubactivator) | `v1.4.0` | Utilities & Tools | A PS5 ELF payload that enables the Welcome Hub. | `2026-12-26` |
@@ -162,7 +164,8 @@ The full catalogue as of the last scheduled build:
 | [epinorr/y2jb-update-blocker](https://github.com/epinorr/y2jb-update-blocker) | `v1.0.2` | Utilities & Tools | A PlayStation 5 payload for blocking YouTube update metadata | `2026-10-18` |
 | [megacadedev/yetanothercontrollerenabler](https://github.com/megacadedev/yetanothercontrollerenabler) | `v0.0.1` | Utilities & Tools | YetAnotherControllerEnabler is a homebrew payload for a PS5. It lets a controller from another console play o… | `2026-10-04` |
 | [mastershivnath007/ytps5-sponsorblock](https://github.com/mastershivnath007/ytps5-sponsorblock) | `v1.4.0` | Utilities & Tools | YouTube ad blocker + SponsorBlock for the official PS5 video app (jailbroken FW 8.20). One ELF via Payload Ma… | `2026-12-14` |
-| [seregonwar/zftpd](https://github.com/seregonwar/zftpd) | `v1.9.0-beta` | Networking & Servers | Zero-copy FTP/HTTP Daemon compatible with all POSIX systems | `2026-12-26` |
+| [tonitsu-oss/ytune](https://github.com/tonitsu-oss/ytune) | `v0.2.0` | Utilities & Tools | Best way to use youtube music almost natively on your Ps5 | `2026-12-26` |
+| [seregonwar/zftpd](https://github.com/seregonwar/zftpd) | `v1.8.1` | Networking & Servers | Zero-copy FTP/HTTP Daemon compatible with all POSIX systems | `2026-12-26` |
 | [jinxcase000/zsshd](https://github.com/jinxcase000/zsshd) | `v0.8.1` | Networking & Servers | Minimal PS5 SSH server payload: root shell, built-in commands, scripting/automation, post-quantum KEX | `2026-11-07` |
 <!-- PAYLOADS_END -->
 `Source` links to the upstream repository; `Updated` is that release's publish date.
