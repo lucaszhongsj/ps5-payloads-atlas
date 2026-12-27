@@ -41,7 +41,7 @@ A CI job rebuilds the catalogue from upstream releases every 6 hours.
 The full catalogue as of the last scheduled build:
 
 <!-- STATS_START -->
-**121 records** — Categories: Utilities & Tools 93, Networking & Servers 15, System & Jailbreak 7, Loaders 6.
+**122 records** — Categories: Utilities & Tools 94, Networking & Servers 15, System & Jailbreak 7, Loaders 6.
 <!-- STATS_END -->
 <!-- PAYLOADS_START -->
 | Source | Version | Category | Description | Updated |
@@ -72,6 +72,7 @@ The full catalogue as of the last scheduled build:
 | [x-f1reball-x/hearbridge-ps5](https://github.com/x-f1reball-x/hearbridge-ps5) | `v1.5.3` | Utilities & Tools | Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5 | `2026-12-25` |
 | [disco-trooper/hush](https://github.com/disco-trooper/hush) | `v1.1.1` | Utilities & Tools | Turns off the PlayStation 5's continuous recent-gameplay recording. With nothing encoded, there is nothing fo… | `2026-11-04` |
 | [stupiditytries/kabuki-ps5](https://github.com/stupiditytries/kabuki-ps5) | `v0.2.0-rc.1` | Utilities & Tools | Kabuki: a native ShellUI control-centre overlay for the PS5 that homebrew can add tiles to | `2026-10-17` |
+| [kacperfr/kacpers-ps5-account-activator](https://github.com/kacperfr/kacpers-ps5-account-activator) | `v2.1.2-14.23` | Utilities & Tools | All-in-one offline PS5 Account Activator & NP Fake Sign-in payload for firmware 14.00-14.42 (14.23 tested) | `2026-12-24` |
 | [mortyzip/keepawake](https://github.com/mortyzip/keepawake) | `v1.5.0` | Utilities & Tools | — | `2026-10-10` |
 | [ps5-payload-dev/klogsrv](https://github.com/ps5-payload-dev/klogsrv) | `v0.9` | Networking & Servers | A socket server for jailbroken PS4s and PS5s that redirects /dev/klog to sockets connected on port 3232 | `2026-08-03` |
 | [quer3q/kraken-mount](https://github.com/quer3q/kraken-mount) | `v0.6.3` | Utilities & Tools | Minimalist PS5/PS4 game mounter and Library manager | `2026-12-25` |
@@ -144,7 +145,7 @@ The full catalogue as of the last scheduled build:
 | [tojala1998/ps5diag](https://github.com/tojala1998/ps5diag) | `v1.0.1` | Utilities & Tools | Read-only PlayStation 5 hardware diagnostics, live system monitoring, and DxDiag-style reporting for jailbrok… | `2026-10-25` |
 | [lazyboy6791/ps5homescreenmanager](https://github.com/lazyboy6791/ps5homescreenmanager) | `v2.5` | Utilities & Tools | It only does everything on your PS5 home screen. Create Folders; Custom Fonts, Themes, Music, Avatars, Tile I… | `2026-12-24` |
 | [heni0xyz/ps5save](https://github.com/heni0xyz/ps5save) | `v4` | Utilities & Tools | USB save backup utility for jailbroken PS5’s | `2026-11-29` |
-| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | `v14.0.10` | Networking & Servers | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browse… | `2026-12-27` |
+| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | `v14.0.11` | Networking & Servers | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browse… | `2026-12-27` |
 | [chongchonghaoman/psstats](https://github.com/chongchonghaoman/psstats) | `v0.3.1-rc8` | Utilities & Tools | PSStats — Sync PS5 playtime, 4-grade trophies & library covers via TV QR pairing to a Light/Dark/PlayStation… | `2026-12-17` |
 | [mr-native/pswloader](https://github.com/mr-native/pswloader) | `v1.4.22` | Loaders | Native Windows 11 on PS5 | `2026-12-27` |
 | [armanate/rdr2-60fps-runtime-patcher](https://github.com/armanate/rdr2-60fps-runtime-patcher) | `v2.0` | Utilities & Tools | Unlocks 60 FPS in Red Dead Redemption 2 (PS4, v1.32) on a jailbroken PS5. | `2026-10-11` |
@@ -155,7 +156,7 @@ The full catalogue as of the last scheduled build:
 | [ps5-payload-dev/shsrv](https://github.com/ps5-payload-dev/shsrv) | `v0.20` | Networking & Servers | A simple telnet-like shell server for jailbroken PS5s that accepts connections on port 2323 | `2026-08-03` |
 | [abhi245y/spotless](https://github.com/abhi245y/spotless) | `v0.2.0-beta` | Utilities & Tools | Your music. Your console. No PSN required. Independent Spotify integration research for PS5. | `2026-10-20` |
 | [bizkut/unrar-ps5](https://github.com/bizkut/unrar-ps5) | `v1.4.0` | Utilities & Tools | PS5 UnRAR payload for extracting homebrew archives | `2026-06-18` |
-| [vyouweiyou/vicehud-native](https://github.com/vyouweiyou/vicehud-native) | `v0.10.2` | Utilities & Tools | — | `2026-12-26` |
+| [vyouweiyou/vicehud-native](https://github.com/vyouweiyou/vicehud-native) | `v0.11.0` | Utilities & Tools | — | `2026-12-27` |
 | [hsgod/vicetuner](https://github.com/hsgod/vicetuner) | `v2.4.4` | Utilities & Tools | Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever befo… | `2026-12-27` |
 | [ps5-payload-dev/websrv](https://github.com/ps5-payload-dev/websrv) | `v0.34` | Networking & Servers | A web server for jailbroken PS5s that accepts connections on port 8080 | `2026-08-03` |
 | [hsgod/welcomehub](https://github.com/hsgod/welcomehub) | `v2.0.3` | Utilities & Tools | Enable Welcome Hub [10.00-13.60] on jailbroken PS5 [.elf] | `2026-12-16` |
@@ -164,7 +165,7 @@ The full catalogue as of the last scheduled build:
 | [epinorr/y2jb-update-blocker](https://github.com/epinorr/y2jb-update-blocker) | `v1.0.2` | Utilities & Tools | A PlayStation 5 payload for blocking YouTube update metadata | `2026-10-18` |
 | [megacadedev/yetanothercontrollerenabler](https://github.com/megacadedev/yetanothercontrollerenabler) | `v0.0.1` | Utilities & Tools | YetAnotherControllerEnabler is a homebrew payload for a PS5. It lets a controller from another console play o… | `2026-10-04` |
 | [mastershivnath007/ytps5-sponsorblock](https://github.com/mastershivnath007/ytps5-sponsorblock) | `v1.4.0` | Utilities & Tools | YouTube ad blocker + SponsorBlock for the official PS5 video app (jailbroken FW 8.20). One ELF via Payload Ma… | `2026-12-14` |
-| [tonitsu-oss/ytune](https://github.com/tonitsu-oss/ytune) | `v0.2.0` | Utilities & Tools | Best way to use youtube music almost natively on your Ps5 | `2026-12-26` |
+| [tonitsu-oss/ytune](https://github.com/tonitsu-oss/ytune) | `v0.3.2` | Utilities & Tools | Best way to use youtube music almost natively on your Ps5 | `2026-12-27` |
 | [seregonwar/zftpd](https://github.com/seregonwar/zftpd) | `v1.8.1` | Networking & Servers | Zero-copy FTP/HTTP Daemon compatible with all POSIX systems | `2026-12-26` |
 | [jinxcase000/zsshd](https://github.com/jinxcase000/zsshd) | `v0.8.1` | Networking & Servers | Minimal PS5 SSH server payload: root shell, built-in commands, scripting/automation, post-quantum KEX | `2026-11-07` |
 <!-- PAYLOADS_END -->
