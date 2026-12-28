@@ -64,7 +64,7 @@ The full catalogue as of the last scheduled build:
 | [drakmor/ftpsrv](https://github.com/drakmor/ftpsrv) | `1.16.1-ng` | Networking & Servers | A simple FTP server for jailbroken PS4s and PS5s | `2026-12-23` |
 | [ps5-payload-dev/ftpsrv](https://github.com/ps5-payload-dev/ftpsrv) | `v0.23` | Networking & Servers | An FTP server for jailbroken PS4s and PS5s | `2026-12-17` |
 | [ruinelson/ftpsrv-streamextract](https://github.com/ruinelson/ftpsrv-streamextract) | `1.0.1` | Networking & Servers | A simple FTP server for jailbroken PS4s and PS5s | `2026-10-21` |
-| [earthonion/garlic-savemgr](https://github.com/earthonion/garlic-savemgr) | `v2.0.8-sdk-src` | Utilities & Tools | A Local Save Manager for your PS5 | `2026-12-25` |
+| [earthonion/garlic-savemgr](https://github.com/earthonion/garlic-savemgr) | `v2.0.12` | Utilities & Tools | A Local Save Manager for your PS5 | `2026-12-28` |
 | [earthonion/garlic-worker](https://github.com/earthonion/garlic-worker) | `v1.7.15` | Utilities & Tools | Help decrypt, encrypt, and resign PS4/PS5 saves | `2026-12-28` |
 | [ps5-payload-dev/gdbsrv](https://github.com/ps5-payload-dev/gdbsrv) | `v0.9` | Networking & Servers | A simple GDB server for jailbroken PS4s and PS5s | `2026-08-03` |
 | [mixiaodiao/gta6-voice-loader](https://github.com/mixiaodiao/gta6-voice-loader) | `v0.9.26.1214.2` | Loaders | PS5 中文语音加载器 v0.9.26.1214.2：支持警讯/主角/其他语音独立开关，含源码、ELF、构建与 pack 工具。4.00–13.60 指定固件实验适配，详见兼容性说明。不含游戏或配音素材。 | `2026-12-14` |
@@ -122,7 +122,7 @@ The full catalogue as of the last scheduled build:
 | [theghostonline1/ps5-game-updater](https://github.com/theghostonline1/ps5-game-updater) | `v1.1.2` | Utilities & Tools | Update your installed PS5 games in a few taps, on the console. Finds the newest official update for each game… | `2026-12-12` |
 | [marice/ps5-homeassistant](https://github.com/marice/ps5-homeassistant) | `v0.3.0` | Utilities & Tools | Your jailbroken PS5 as a Home Assistant device: a payload that publishes temperatures, power, FPS and the gam… | `2026-10-23` |
 | [itsplk/ps5-lapy-jb-daemon](https://github.com/itsplk/ps5-lapy-jb-daemon) | `v1.2` | System & Jailbreak | Standalone homebrew jailbreak daemon for PS5. Mimics etaHEN's jailbreak-on-demand API. Multi-firmware (3.00 t… | `2026-06-02` |
-| [ps5-linux/ps5-linux-loader](https://github.com/ps5-linux/ps5-linux-loader) | `v2.5` | Loaders | Linux payload implementing HV exploits to run a custom bootloader | `2026-09-05` |
+| [ps5-linux/ps5-linux-loader](https://github.com/ps5-linux/ps5-linux-loader) | `v2.6` | Loaders | Linux payload implementing HV exploits to run a custom bootloader | `2026-12-28` |
 | [edigax/ps5-litejb](https://github.com/edigax/ps5-litejb) | `v1.0.3` | Utilities & Tools | 100% Offline PS5 homescreen WebKit autoloader (3.00–13.60) with Wobkot Relapse, Poops fallback & Payload Mana… | `2026-12-10` |
 | [theghostonline1/ps5-lz4-compression](https://github.com/theghostonline1/ps5-lz4-compression) | `v1.6.6` | Utilities & Tools | Shrink PS5 games on the console itself with LZ4 asset packs and .ffpfsc compression. | `2026-12-28` |
 | [knutwurst/ps5-patchdl](https://github.com/knutwurst/ps5-patchdl) | `v0.3.19` | Utilities & Tools | Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest upda… | `2026-12-26` |
@@ -145,11 +145,11 @@ The full catalogue as of the last scheduled build:
 | [tojala1998/ps5diag](https://github.com/tojala1998/ps5diag) | `v1.0.1` | Utilities & Tools | Read-only PlayStation 5 hardware diagnostics, live system monitoring, and DxDiag-style reporting for jailbrok… | `2026-10-25` |
 | [lazyboy6791/ps5homescreenmanager](https://github.com/lazyboy6791/ps5homescreenmanager) | `v2.5` | Utilities & Tools | It only does everything on your PS5 home screen. Create Folders; Custom Fonts, Themes, Music, Avatars, Tile I… | `2026-12-24` |
 | [heni0xyz/ps5save](https://github.com/heni0xyz/ps5save) | `v4` | Utilities & Tools | USB save backup utility for jailbroken PS5’s | `2026-11-29` |
-| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | `v14.0.12` | Networking & Servers | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browse… | `2026-12-28` |
+| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | `v14.0.14` | Networking & Servers | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browse… | `2026-12-28` |
 | [chongchonghaoman/psstats](https://github.com/chongchonghaoman/psstats) | `v0.3.1-rc8` | Utilities & Tools | PSStats — Sync PS5 playtime, 4-grade trophies & library covers via TV QR pairing to a Light/Dark/PlayStation… | `2026-12-17` |
 | [mr-native/pswloader](https://github.com/mr-native/pswloader) | `v1.4.22` | Loaders | Native Windows 11 on PS5 | `2026-12-27` |
 | [armanate/rdr2-60fps-runtime-patcher](https://github.com/armanate/rdr2-60fps-runtime-patcher) | `v2.0` | Utilities & Tools | Unlocks 60 FPS in Red Dead Redemption 2 (PS4, v1.32) on a jailbroken PS5. | `2026-10-11` |
-| [elripalda/recompstore](https://github.com/elripalda/recompstore) | `v4.0.2` | Utilities & Tools | RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emul… | `2026-12-27` |
+| [elripalda/recompstore](https://github.com/elripalda/recompstore) | `v4.0.3` | Utilities & Tools | RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emul… | `2026-12-28` |
 | [earthonion/remoteplay_unlock](https://github.com/earthonion/remoteplay_unlock) | `latest-testing` | Utilities & Tools | — | `2026-11-02` |
 | [drakmor/shadowmountplus](https://github.com/drakmor/shadowmountplus) | `1.17beta13b` | Utilities & Tools | Automated background auto-mounter payload for jailbroken PS5 consoles. Detects, mounts, and installs game bac… | `2026-12-24` |
 | [muhammad939/shadowripper](https://github.com/muhammad939/shadowripper) | `v1.0.3` | Utilities & Tools | A PS5 homebrew ELF payload to rip game discs and installed titles to an exFAT USB drive with SHA-256 verifica… | `2026-12-07` |
