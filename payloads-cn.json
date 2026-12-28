@@ -171,6 +171,19 @@
       "last_update": "2026-11-30T05:14:01+08:00"
     },
     {
+      "id": "elf-launcher",
+      "name": "elf-launcher",
+      "filename": "elf-launcher.elf",
+      "url": "https://gh-proxy.com/https://github.com/X-F1REBALL-X/elf-launcher/releases/download/v2.1.8/elf-launcher.elf",
+      "source": "https://github.com/x-f1reball-x/elf-launcher",
+      "author": "x-f1reball-x",
+      "description": "Home screen and browser ELF payload launcher for a jailbroken PS5.",
+      "version": "v2.1.8",
+      "category": "Utilities & Tools",
+      "checksum": "ff8baba9c4015418a365c8bef34c3ffd59a4102275a960b3744ee730ef418c61",
+      "last_update": "2026-12-25T19:03:36+08:00"
+    },
+    {
       "id": "elfldr",
       "name": "elfldr",
       "filename": "elfldr-ps5.elf",
@@ -195,6 +208,19 @@
       "category": "System & Jailbreak",
       "checksum": "dabe95f9c0fa91871bfbbafadc018eb7ce9ec049d612f4e9cb697c4fd2d122bb",
       "last_update": "2026-12-21T05:09:20+08:00"
+    },
+    {
+      "id": "fileden",
+      "name": "FileDen",
+      "filename": "fileden.elf",
+      "url": "https://gh-proxy.com/https://github.com/realLesiedd/FileDen/releases/download/v0.0.2/fileden.elf",
+      "source": "https://github.com/reallesiedd/fileden",
+      "author": "reallesiedd",
+      "description": "File manager for jailbroken PS5: browse, copy, move, ZIP / 7z / RAR, game icons and a web UI, with PS5 system files protected.",
+      "version": "v0.0.2",
+      "category": "Utilities & Tools",
+      "checksum": "1a7e8d830cfa1873ac428bfb0b3eccd28e3d4eb354b5c591c8b3fd45056f0509",
+      "last_update": "2026-12-26T07:21:57+08:00"
     },
     {
       "id": "ftpsrv-drakmor",
@@ -343,14 +369,14 @@
       "id": "kacpers-ps5-account-activator",
       "name": "Kacpers-PS5-Account-Activator",
       "filename": "aio-activator.elf",
-      "url": "https://gh-proxy.com/https://github.com/KacperFR/Kacpers-PS5-Account-Activator/releases/download/v2.1.2-14.23/AIO-Activator.elf",
+      "url": "https://gh-proxy.com/https://github.com/KacperFR/Kacpers-PS5-Account-Activator/releases/download/v2.2.0-14.xx/AIO-Activator.elf",
       "source": "https://github.com/kacperfr/kacpers-ps5-account-activator",
       "author": "kacperfr",
       "description": "All-in-one offline PS5 Account Activator & NP Fake Sign-in payload for firmware 14.00-14.42 (14.23 tested)",
-      "version": "v2.1.2-14.23",
+      "version": "v2.2.0-14.xx",
       "category": "Utilities & Tools",
-      "checksum": "f0a87e40486e33ef23d738438dc7771081821278bab6807c142d036d42d4dee7",
-      "last_update": "2026-12-24T21:59:17+08:00"
+      "checksum": "5f325eab0167757ed85f38837d016158fd94c754f7879e47d01bc9f61abc20c0",
+      "last_update": "2026-12-28T18:36:08+08:00"
     },
     {
       "id": "keepawake",
@@ -1031,15 +1057,28 @@
     {
       "id": "ps5-patchdl",
       "name": "ps5-patchdl",
-      "filename": "patchdl_0.3.19.elf",
-      "url": "https://gh-proxy.com/https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.19/patchdl_0.3.19.elf",
+      "filename": "patchdl_0.3.20.elf",
+      "url": "https://gh-proxy.com/https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.20/patchdl_0.3.20.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl",
       "author": "knutwurst",
       "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
-      "version": "v0.3.19",
+      "version": "v0.3.20",
       "category": "Utilities & Tools",
-      "checksum": "66b894fadfc2a9c29827b03a1121c2c552c60827f9dd2eaa6ede8a1af27d8c17",
-      "last_update": "2026-12-26T16:32:30+08:00"
+      "checksum": "8489503dbc0f66b966c6083bcec1803e66071834101c80d895334605ddb30cae",
+      "last_update": "2026-12-28T17:37:24+08:00"
+    },
+    {
+      "id": "ps5-payload-manager-2",
+      "name": "ps5-payload-manager",
+      "filename": "pldmgr-ng_v0.7.8.elf",
+      "url": "https://gh-proxy.com/https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.8/pldmgr-ng_v0.7.8.elf",
+      "source": "https://github.com/corgan2222/ps5-payload-manager",
+      "author": "corgan2222",
+      "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
+      "version": "v0.7.8",
+      "category": "Utilities & Tools",
+      "checksum": "51d2048c2cb21637759525e18423a967e1aaea33f39a04b8b816dc6201c3ed80",
+      "last_update": "2026-12-12T05:54:24+08:00"
     },
     {
       "id": "ps5-payload-manager",
@@ -1066,6 +1105,19 @@
       "category": "Utilities & Tools",
       "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
       "last_update": "2026-10-10T23:38:10+08:00"
+    },
+    {
+      "id": "ps5-playtime-tracker",
+      "name": "ps5-playtime-tracker",
+      "filename": "gowithme.club_v1.6.1.elf",
+      "url": "https://gh-proxy.com/https://github.com/gowithme-club/ps5-playtime-tracker/releases/download/v1.6.1/gowithme.club_v1.6.1.elf",
+      "source": "https://github.com/gowithme-club/ps5-playtime-tracker",
+      "author": "gowithme-club",
+      "description": "PS5 playtime and trophy tracker for jailbroken consoles: hours played, sessions and trophies in PS5 and PS4 games, synced to your gowithme.club profile. No PSN required.",
+      "version": "v1.6.1",
+      "category": "Utilities & Tools",
+      "checksum": "e79de09de9911680932c90ede56c2c5a652b69c07f8c3f6dd73a62bc27dec1dc",
+      "last_update": "2026-12-23T22:51:08+08:00"
     },
     {
       "id": "ps5-signal",
@@ -1097,14 +1149,14 @@
       "id": "ps5-spotify-card",
       "name": "ps5-spotify-card",
       "filename": "spotify-card.elf",
-      "url": "https://gh-proxy.com/https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.5.0/spotify-card.elf",
+      "url": "https://gh-proxy.com/https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.6.1/spotify-card.elf",
       "source": "https://github.com/maksio2019/ps5-spotify-card",
       "author": "maksio2019",
       "description": "Spotify in the PS5's own music card on jailbroken consoles, no PSN needed",
-      "version": "v0.5.0",
+      "version": "v0.6.1",
       "category": "Utilities & Tools",
-      "checksum": "d941d1b5a50a7594958a1d3a70c17276a8eac2951b58d54d6f2cd1a4b8b5ca7e",
-      "last_update": "2026-12-27T22:38:28+08:00"
+      "checksum": "5add39882a44af389c73dee564af7b2d64dc18105773e3c931c380020bbe713c",
+      "last_update": "2026-12-29T01:35:05+08:00"
     },
     {
       "id": "ps5-syslang",
@@ -1419,6 +1471,19 @@
       "last_update": "2026-10-20T04:58:20+08:00"
     },
     {
+      "id": "store-autoloader",
+      "name": "store-autoloader",
+      "filename": "store_autoloader_v0.9.1.elf",
+      "url": "https://gh-proxy.com/https://github.com/natkokrasevac/store-autoloader/releases/download/v0.9.1/Store_Autoloader_v0.9.1.elf",
+      "source": "https://github.com/natkokrasevac/store-autoloader",
+      "author": "natkokrasevac",
+      "description": "",
+      "version": "v0.9.1",
+      "category": "Loaders",
+      "checksum": "4ae2d9f450039deadea888d30ca34f893c32618019a08b4ebceb61a51af8fb78",
+      "last_update": "2026-12-28T21:55:04+08:00"
+    },
+    {
       "id": "unrar_ps5",
       "name": "unrar-ps5",
       "filename": "unrar_ps5.elf",
@@ -1435,14 +1500,14 @@
       "id": "vicehud-native",
       "name": "ViceHUD-Native",
       "filename": "vicehud-native.elf",
-      "url": "https://gh-proxy.com/https://github.com/vyouweiyou/ViceHUD-Native/releases/download/v0.11.0/ViceHUD-Native.elf",
+      "url": "https://gh-proxy.com/https://github.com/vyouweiyou/ViceHUD-Native/releases/download/v0.12.0/ViceHUD-Native.elf",
       "source": "https://github.com/vyouweiyou/vicehud-native",
       "author": "vyouweiyou",
-      "description": "",
-      "version": "v0.11.0",
+      "description": "Offline PS5 native 4K HUD & supplementary subtitles for GTA VI: Police Radio, NPC (bar/overhead), Radio DJ & scrolling lyrics, bilingual mode, 4K menu & multi-lang.",
+      "version": "v0.12.0",
       "category": "Utilities & Tools",
-      "checksum": "cee540a3340dfa8939417c774c70e7ebd11ac52e719839575e2a2dea6a736c70",
-      "last_update": "2026-12-27T15:35:46+08:00"
+      "checksum": "666bb93d190359515337a05294cad9a701af366fcbb2166d3fa426f9e2e51806",
+      "last_update": "2026-12-28T16:42:36+08:00"
     },
     {
       "id": "vicetuner",
