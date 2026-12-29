@@ -616,14 +616,14 @@
       "id": "neoenabler",
       "name": "NeoEnabler",
       "filename": "neo-manager.elf",
-      "url": "https://gh-proxy.com/https://github.com/gasb07/NeoEnabler/releases/download/v0.8.1/neo-manager.elf",
+      "url": "https://gh-proxy.com/https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0/neo-manager.elf",
       "source": "https://github.com/gasb07/neoenabler",
       "author": "gasb07",
       "description": "Allows PS4 games with no PS4 Pro Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
-      "version": "v0.8.1",
+      "version": "v0.9.0",
       "category": "Utilities & Tools",
-      "checksum": "51d4f76f591fc20866bb400f94518cf1cb09ef2f4f95fb69c96ad864c021be3d",
-      "last_update": "2026-12-28T01:52:35+08:00"
+      "checksum": "08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63",
+      "last_update": "2026-12-30T03:53:43+08:00"
     },
     {
       "id": "nexhen",
@@ -707,14 +707,14 @@
       "id": "onionhen",
       "name": "onionHEN",
       "filename": "onionhen.elf",
-      "url": "https://gh-proxy.com/https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf",
+      "url": "https://gh-proxy.com/https://github.com/aydencharles/onionHEN/releases/download/v1.1.0/OnionHEN.elf",
       "source": "https://github.com/aydencharles/onionhen",
       "author": "aydencharles",
       "description": "Yet another toolbox for jailbroken PS5",
-      "version": "v1.0.0-beta9",
+      "version": "v1.1.0",
       "category": "System & Jailbreak",
-      "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
-      "last_update": "2026-12-17T13:01:09+08:00"
+      "checksum": "a88f144b6b4b9c034ed54589be2193dcfa05c913f7391f5071ed78d5b5c36b67",
+      "last_update": "2026-12-29T21:34:09+08:00"
     },
     {
       "id": "orangehud",
@@ -824,14 +824,14 @@
       "id": "prosperosunshine",
       "name": "ProsperoSunshine",
       "filename": "prospero_sunshine.elf",
-      "url": "https://gh-proxy.com/https://github.com/Darkatek7/ProsperoSunshine/releases/download/v0.9.4/prospero_sunshine.elf",
+      "url": "https://gh-proxy.com/https://github.com/Darkatek7/ProsperoSunshine/releases/download/v1.0.0/prospero_sunshine.elf",
       "source": "https://github.com/darkatek7/prosperosunshine",
       "author": "Darkatek7",
       "description": "Native Sunshine-compatible Moonlight game-stream host for the PS5",
-      "version": "v0.9.4",
+      "version": "v1.0.0",
       "category": "Utilities & Tools",
-      "checksum": "03e2de13b59fb7f845e3344e90757a96df6dc851b7261eb952dfcb0166807bfa",
-      "last_update": "2026-12-13T04:25:43+08:00"
+      "checksum": "b0a50ad7f43cb6d19ac2c11f7990c24b22f5a4bc0df274310991351f490cac00",
+      "last_update": "2026-12-30T02:24:38+08:00"
     },
     {
       "id": "ps-patch-system",
@@ -980,14 +980,14 @@
       "id": "ps5-date-time-sync",
       "name": "ps5-date-time-sync",
       "filename": "ps5-date-time-sync.elf",
-      "url": "https://gh-proxy.com/https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.0.0/ps5-date-time-sync.elf",
+      "url": "https://gh-proxy.com/https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.1.0/ps5-date-time-sync.elf",
       "source": "https://github.com/kerrdec97/ps5-date-time-sync",
       "author": "kerrdec97",
       "description": "Standalone PS5 payload that automatically restores the system date and time using public NTP servers.",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "category": "Utilities & Tools",
-      "checksum": "91806229803845930b2173174e1afeadf509e4c171f6396788f929558fad6849",
-      "last_update": "2026-08-24T22:44:14+08:00"
+      "checksum": "c6c9633615f0d6b1bdaae9195b3eefac8df5f3c7f1179117c92ac93f2c329357",
+      "last_update": "2026-12-29T22:22:36+08:00"
     },
     {
       "id": "ps5-disk-space-analyzer",
@@ -1292,14 +1292,14 @@
       "id": "ps5-memcard",
       "name": "ps5-memcard",
       "filename": "ps5-memcard.elf",
-      "url": "https://gh-proxy.com/https://github.com/heydemoura/ps5-memcard/releases/download/v0.5.0/ps5-memcard.elf",
+      "url": "https://gh-proxy.com/https://github.com/heydemoura/ps5-memcard/releases/download/v0.6.0/ps5-memcard.elf",
       "source": "https://github.com/heydemoura/ps5-memcard",
       "author": "heydemoura",
       "description": "PS5 payload that mirrors every save to a USB drive under /memcard and imports them into any profile from a web page",
-      "version": "v0.5.0",
+      "version": "v0.6.0",
       "category": "Utilities & Tools",
-      "checksum": "7670f2cca93b8416d2475cee0357ad8f612cf006e531e6690d020ebe48636b9b",
-      "last_update": "2026-12-29T12:39:43+08:00"
+      "checksum": "0bdad040c6b4bd2303863601d932a6583b6ef84360a7f520567ac5b410be912b",
+      "last_update": "2026-12-29T20:33:56+08:00"
     },
     {
       "id": "ps5-netdis",
@@ -1422,14 +1422,14 @@
       "id": "ps5-spotify-card",
       "name": "ps5-spotify-card",
       "filename": "spotify-card.elf",
-      "url": "https://gh-proxy.com/https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.6.2/spotify-card.elf",
+      "url": "https://gh-proxy.com/https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.6.3/spotify-card.elf",
       "source": "https://github.com/maksio2019/ps5-spotify-card",
       "author": "maksio2019",
       "description": "Spotify in the PS5's own music card on jailbroken consoles, no PSN needed",
-      "version": "v0.6.2",
+      "version": "v0.6.3",
       "category": "Utilities & Tools",
-      "checksum": "e09f5d784657d3c7bec504daa5eced5b624edc08bbb5d79f204f1491c8a15996",
-      "last_update": "2026-12-29T09:14:18+08:00"
+      "checksum": "1043a1e7cc259de00e858bb0a519cb29c6f8d666296dc1625911f4047fd39961",
+      "last_update": "2026-12-30T00:49:46+08:00"
     },
     {
       "id": "ps5-syslang",
@@ -1818,7 +1818,7 @@
       "description": "",
       "version": "v0.9.1",
       "category": "Loaders",
-      "checksum": "4ae2d9f450039deadea888d30ca34f893c32618019a08b4ebceb61a51af8fb78",
+      "checksum": "0c7ac61594ae3f9fb161d137b38c04e3be7669fca0ecb89566ccee74b74fe4aa",
       "last_update": "2026-12-28T21:55:04+08:00"
     },
     {
@@ -1851,14 +1851,14 @@
       "id": "vicehud-native",
       "name": "ViceHUD-Native",
       "filename": "vicehud-native.elf",
-      "url": "https://gh-proxy.com/https://github.com/vyouweiyou/ViceHUD-Native/releases/download/v0.12.0/ViceHUD-Native.elf",
+      "url": "https://gh-proxy.com/https://github.com/vyouweiyou/ViceHUD-Native/releases/download/v0.13.0/ViceHUD-Native.elf",
       "source": "https://github.com/vyouweiyou/vicehud-native",
       "author": "vyouweiyou",
       "description": "Offline PS5 native 4K HUD & supplementary subtitles for GTA VI: Police Radio, NPC (bar/overhead), Radio DJ & scrolling lyrics, bilingual mode, 4K menu & multi-lang.",
-      "version": "v0.12.0",
+      "version": "v0.13.0",
       "category": "Utilities & Tools",
-      "checksum": "666bb93d190359515337a05294cad9a701af366fcbb2166d3fa426f9e2e51806",
-      "last_update": "2026-12-28T16:42:36+08:00"
+      "checksum": "c9411d5949255682df510a18b0f6a0407c84cf84d5f26d292418bd939bfeba95",
+      "last_update": "2026-12-29T19:39:26+08:00"
     },
     {
       "id": "vicetuner",
