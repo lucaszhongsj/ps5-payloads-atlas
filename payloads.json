@@ -369,14 +369,14 @@
       "id": "garlic-savemgr",
       "name": "garlic-savemgr",
       "filename": "garlic-savemgr.elf",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.12/garlic-savemgr.elf",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.16/garlic-savemgr.elf",
       "source": "https://github.com/earthonion/garlic-savemgr",
       "author": "earthonion",
       "description": "A Local Save Manager for your PS5",
-      "version": "v2.0.12",
+      "version": "v2.0.16",
       "category": "Utilities & Tools",
-      "checksum": "5a85e5a2fa78b0bc8663d9c228fdd8274d6b49220b21c8439c1e124c2e4ac3cc",
-      "last_update": "2026-12-28T10:38:57+08:00"
+      "checksum": "de64d5e7fca2d226114f93bde49c82c81d44f5457fa943c449943ed86ced3c24",
+      "last_update": "2026-12-31T07:35:50+08:00"
     },
     {
       "id": "garlic-worker",
@@ -525,14 +525,14 @@
       "id": "kraken-mount",
       "name": "kraken-mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.4/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.5/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount",
       "author": "quer3q",
       "description": "Minimalist PS5/PS4 game mounter and Library manager",
-      "version": "v0.6.4",
+      "version": "v0.6.5",
       "category": "Utilities & Tools",
-      "checksum": "8b9fa93dc980b2db3f26bb2b8c39aff7e817b48885d3c1ca77e4677ea793a7bc",
-      "last_update": "2026-12-27T21:34:40+08:00"
+      "checksum": "5584b31e0768d5ce2ff32e262fbc3610058c7a87521a5aadfdcb79f6719f7e98",
+      "last_update": "2026-12-31T02:45:02+08:00"
     },
     {
       "id": "kstuff-lite-drakmor-fpkg-optimized",
@@ -642,14 +642,14 @@
       "id": "neoenabler",
       "name": "NeoEnabler",
       "filename": "neo-manager.elf",
-      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0/neo-manager.elf",
+      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.1/neo-manager.elf",
       "source": "https://github.com/gasb07/neoenabler",
       "author": "gasb07",
       "description": "Allows PS4 games with no PS4 Pro Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
-      "version": "v0.9.0",
+      "version": "v0.9.1",
       "category": "Utilities & Tools",
-      "checksum": "08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63",
-      "last_update": "2026-12-30T03:53:43+08:00"
+      "checksum": "aabe30a0cbce533197b7b9fa7aef742f4faae50db445ba6def5fd1616cfc1300",
+      "last_update": "2026-12-31T05:27:09+08:00"
     },
     {
       "id": "nexhen",
@@ -797,15 +797,15 @@
     {
       "id": "plancia",
       "name": "plancia",
-      "filename": "plancia_v0.18.elf",
-      "url": "https://github.com/Nakashiko/plancia/releases/download/v0.18/plancia_v0.18.elf",
+      "filename": "plancia_v0.21.elf",
+      "url": "https://github.com/Nakashiko/plancia/releases/download/v0.21/plancia_v0.21.elf",
       "source": "https://github.com/nakashiko/plancia",
       "author": "nakashiko",
       "description": "Your PS5's bridge: space, files, homebrew catalogue, versions and crash diagnostics in one page (homebrew payload)",
-      "version": "v0.18",
+      "version": "v0.21",
       "category": "Utilities & Tools",
-      "checksum": "52a0bd4d773992e7d190385313ce3062297ffc89861cd03f4a1abe8ad23753be",
-      "last_update": "2026-12-30T21:37:26+08:00"
+      "checksum": "04f5d99a9119de20324d04dc8f0109358eb39e07c5e5face98edc5f14d499b9b",
+      "last_update": "2026-12-31T03:22:07+08:00"
     },
     {
       "id": "playtime",
@@ -940,15 +940,15 @@
     {
       "id": "ps5-account-tools",
       "name": "ps5-account-tools",
-      "filename": "ps5-account-tools-v1.3.elf",
-      "url": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.3/ps5-account-tools-v1.3.elf",
+      "filename": "ps5-account-tools-v1.4.elf",
+      "url": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.4/ps5-account-tools-v1.4.elf",
       "source": "https://github.com/mangoscango/ps5-account-tools",
       "author": "mangoscango",
       "description": "",
-      "version": "v1.3",
+      "version": "v1.4",
       "category": "Utilities & Tools",
-      "checksum": "1fab0ad19b8cea680935417b35d7263a62979a85dab6b5e8e20fd99ff3d9d91e",
-      "last_update": "2026-12-19T23:20:19+08:00"
+      "checksum": "a0ab0a3d9e091c408dfe646da66bf1886b2aa290cb929f4d09b871e524ebf407",
+      "last_update": "2026-12-30T23:53:54+08:00"
     },
     {
       "id": "ps5-airplay",
@@ -1044,15 +1044,15 @@
     {
       "id": "ps5-disk-space-analyzer",
       "name": "ps5-disk-space-analyzer",
-      "filename": "disk-space-analyzer-v1.6.2.elf",
-      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.2/disk-space-analyzer-v1.6.2.elf",
+      "filename": "disk-space-analyzer-v1.7.0.elf",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.7.0/disk-space-analyzer-v1.7.0.elf",
       "source": "https://github.com/igorwojda/ps5-disk-space-analyzer",
       "author": "igorwojda",
       "description": "Disk Space Analyzer for PS5",
-      "version": "v1.6.2",
+      "version": "v1.7.0",
       "category": "Utilities & Tools",
-      "checksum": "06d94faabf2bebde1b6fd4733ecdb2cdca488717228a92a9b70f09acd6a906fc",
-      "last_update": "2026-12-04T09:44:33+08:00"
+      "checksum": "fb2e7e7ce6a8a33ff8e1f86ba65748bfc52063c51b1ff4c80aadb94a8cd5923e",
+      "last_update": "2026-12-31T05:15:04+08:00"
     },
     {
       "id": "ps5-dualsense-deadzone",
@@ -1603,15 +1603,15 @@
     {
       "id": "ps5-web-file-manager",
       "name": "ps5-web-file-manager",
-      "filename": "web-file-mgr-v1.18.elf",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/web-file-mgr-v1.18.elf",
+      "filename": "web-file-mgr-v1.19.elf",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.19/web-file-mgr-v1.19.elf",
       "source": "https://github.com/owendswang/ps5-web-file-manager",
       "author": "owendswang",
       "description": "A file manager for PS5 with a web UI.",
-      "version": "v1.18",
+      "version": "v1.19",
       "category": "Utilities & Tools",
-      "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
-      "last_update": "2026-12-23T01:27:12+08:00"
+      "checksum": "c1f6cbbb0d38036cb86cb3e76c82e7bdf47d9cb108df84aca08d91b30db4712c",
+      "last_update": "2026-12-30T22:54:21+08:00"
     },
     {
       "id": "ps5-webkit-autoloader",
@@ -1747,14 +1747,14 @@
       "id": "psstats",
       "name": "psstats",
       "filename": "psstats-connect.elf",
-      "url": "https://github.com/chongchonghaoman/psstats/releases/download/v0.3.3/psstats-connect.elf",
+      "url": "https://github.com/chongchonghaoman/psstats/releases/download/v0.3.4/psstats-connect.elf",
       "source": "https://github.com/chongchonghaoman/psstats",
       "author": "chongchonghaoman",
       "description": "PSStats — Sync PS5 playtime, 4-grade trophies & library covers via TV QR pairing to a Light/Dark/PlayStation App themed PWA.",
-      "version": "v0.3.3",
+      "version": "v0.3.4",
       "category": "Utilities & Tools",
-      "checksum": "957b1d4e8c3f9379a6dadc4df633c519ab8c46f59a4501256ef196c475a4f630",
-      "last_update": "2026-12-30T15:18:54+08:00"
+      "checksum": "7cf59143a686e2ff1670615930d8c8b4463aafbdc931b60b25c3c7a4f71c1a55",
+      "last_update": "2026-12-31T02:13:29+08:00"
     },
     {
       "id": "pswloader",
