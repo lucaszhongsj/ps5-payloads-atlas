@@ -275,6 +275,32 @@
       "last_update": "2026-12-21T05:09:20+08:00"
     },
     {
+      "id": "fgg-playpods",
+      "name": "FGG-PlayPods",
+      "filename": "fgg-playpods.elf",
+      "url": "https://gh-proxy.com/https://github.com/FGGstore/FGG-PlayPods/releases/download/1.0/fgg-playpods.elf",
+      "source": "https://github.com/fggstore/fgg-playpods",
+      "author": "fggstore",
+      "description": "Hear your PS5 on any Bluetooth headset — game audio and system sounds streamed over the console's own Bluetooth, no dongle, DualSense stays wireless. Payload for jailbroken PS5.",
+      "version": "1.0",
+      "category": "Utilities & Tools",
+      "checksum": "9ee1958ec24e4a927992fea9ee202f5a173756091bd3abc02ebf4d2d686211a4",
+      "last_update": "2026-09-26T23:59:57+08:00"
+    },
+    {
+      "id": "fgg-playpods-gui",
+      "name": "FGG-PlayPods-GUI",
+      "filename": "fgg-playpods-gui.elf",
+      "url": "https://gh-proxy.com/https://github.com/menfis911/FGG-PlayPods-GUI/releases/download/v0.1.5/fgg-playpods-gui.elf",
+      "source": "https://github.com/menfis911/fgg-playpods-gui",
+      "author": "menfis911",
+      "description": "AudioBridge — GUI: PS5 Bluetooth A2DP Web GUI, based on FGG-PlayPods by FathiGhanem.",
+      "version": "v0.1.5",
+      "category": "Utilities & Tools",
+      "checksum": "af438dbd138d34ea452db94057d6594b61eafb0692a1bc95d029adfbdc9a61fa",
+      "last_update": "2026-10-06T03:17:39+08:00"
+    },
+    {
       "id": "fileden",
       "name": "FileDen",
       "filename": "fileden.elf",
@@ -767,6 +793,19 @@
       "category": "System & Jailbreak",
       "checksum": "8535d399612d61c50a528b2ae416f2fc3ccfb7480296df99c17302583fb3e345",
       "last_update": "2026-08-25T07:53:04+08:00"
+    },
+    {
+      "id": "plancia",
+      "name": "plancia",
+      "filename": "plancia_v0.18.elf",
+      "url": "https://gh-proxy.com/https://github.com/Nakashiko/plancia/releases/download/v0.18/plancia_v0.18.elf",
+      "source": "https://github.com/nakashiko/plancia",
+      "author": "nakashiko",
+      "description": "Your PS5's bridge: space, files, homebrew catalogue, versions and crash diagnostics in one page (homebrew payload)",
+      "version": "v0.18",
+      "category": "Utilities & Tools",
+      "checksum": "52a0bd4d773992e7d190385313ce3062297ffc89861cd03f4a1abe8ad23753be",
+      "last_update": "2026-12-30T21:37:26+08:00"
     },
     {
       "id": "playtime",
@@ -1694,28 +1733,28 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.18.elf",
-      "url": "https://gh-proxy.com/https://github.com/phantomptr/ps5upload/releases/download/v14.0.18/ps5upload-14.0.18.elf",
+      "filename": "ps5upload-14.0.20.elf",
+      "url": "https://gh-proxy.com/https://github.com/phantomptr/ps5upload/releases/download/v14.0.20/ps5upload-14.0.20.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v14.0.18",
+      "version": "v14.0.20",
       "category": "Networking & Servers",
-      "checksum": "c5fcccc870598eb1aefed542300e83bf6f462d6921d93de8dcd884d6d012d866",
-      "last_update": "2026-12-30T08:57:51+08:00"
+      "checksum": "d9efdabdc67588c9b36e39859689a1963049617b3e25e66e797c536fe7b75b71",
+      "last_update": "2026-12-30T21:52:06+08:00"
     },
     {
       "id": "psstats",
       "name": "psstats",
       "filename": "psstats-connect.elf",
-      "url": "https://gh-proxy.com/https://github.com/chongchonghaoman/psstats/releases/download/v0.3.1-rc8/psstats-connect.elf",
+      "url": "https://gh-proxy.com/https://github.com/chongchonghaoman/psstats/releases/download/v0.3.3/psstats-connect.elf",
       "source": "https://github.com/chongchonghaoman/psstats",
       "author": "chongchonghaoman",
       "description": "PSStats — Sync PS5 playtime, 4-grade trophies & library covers via TV QR pairing to a Light/Dark/PlayStation App themed PWA.",
-      "version": "v0.3.1-rc8",
+      "version": "v0.3.3",
       "category": "Utilities & Tools",
-      "checksum": "f0c523f0dc19882fa5b3d730dd3daeb51d823401621fb9569ccfcfd3b60b70c8",
-      "last_update": "2026-12-17T02:45:49+08:00"
+      "checksum": "957b1d4e8c3f9379a6dadc4df633c519ab8c46f59a4501256ef196c475a4f630",
+      "last_update": "2026-12-30T15:18:54+08:00"
     },
     {
       "id": "pswloader",
@@ -1993,15 +2032,15 @@
     {
       "id": "zftpd",
       "name": "zftpd",
-      "filename": "zftpd-ps5-zhttp-v1.8.1.elf",
-      "url": "https://gh-proxy.com/https://github.com/seregonwar/zftpd/releases/download/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
+      "filename": "zftpd-ps5-zhttp-v1.9.0.elf",
+      "url": "https://gh-proxy.com/https://github.com/seregonwar/zftpd/releases/download/v1.9.0/zftpd-ps5-zhttp-v1.9.0.elf",
       "source": "https://github.com/seregonwar/zftpd",
       "author": "seregonwar",
       "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
-      "version": "v1.8.1",
+      "version": "v1.9.0",
       "category": "Networking & Servers",
-      "checksum": "8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269",
-      "last_update": "2026-12-26T19:22:28+08:00"
+      "checksum": "cbe0ad8fcfa1d3a1c62d73e27e63e35edb7fbf54a13ee38b37870f96f3ebf5b7",
+      "last_update": "2026-12-30T18:44:07+08:00"
     },
     {
       "id": "zsshd",

@@ -41,7 +41,7 @@ A CI job rebuilds the catalogue from upstream releases every 6 hours.
 The full catalogue as of the last scheduled build:
 
 <!-- STATS_START -->
-**155 records** — Categories: Utilities & Tools 124, Networking & Servers 17, Loaders 7, System & Jailbreak 7.
+**158 records** — Categories: Utilities & Tools 127, Networking & Servers 17, Loaders 7, System & Jailbreak 7.
 <!-- STATS_END -->
 <!-- PAYLOADS_START -->
 | Source | Version | Category | Description | Updated |
@@ -67,6 +67,8 @@ The full catalogue as of the last scheduled build:
 | [x-f1reball-x/elf-launcher](https://github.com/x-f1reball-x/elf-launcher) | `v2.1.8` | Utilities & Tools | Home screen and browser ELF payload launcher for a jailbroken PS5. | `2026-12-25` |
 | [ps5-payload-dev/elfldr](https://github.com/ps5-payload-dev/elfldr) | `v0.28` | Loaders | An ELF loader for jailbroken PS5s that accepts payloads on port 9021 | `2026-11-20` |
 | [gronedwaffel/etahen-11.00-13.60](https://github.com/gronedwaffel/etahen-11.00-13.60) | `v2.5B-14x-experimental.1` | System & Jailbreak | Unofficial etaHEN 2.5B unified PS5 11.00-13.60 port: Toolbox, plugins and PS4/PS5 FPS. Original etaHEN by Lig… | `2026-12-21` |
+| [fggstore/fgg-playpods](https://github.com/fggstore/fgg-playpods) | `1.0` | Utilities & Tools | Hear your PS5 on any Bluetooth headset — game audio and system sounds streamed over the console's own Bluetoo… | `2026-09-26` |
+| [menfis911/fgg-playpods-gui](https://github.com/menfis911/fgg-playpods-gui) | `v0.1.5` | Utilities & Tools | AudioBridge — GUI: PS5 Bluetooth A2DP Web GUI, based on FGG-PlayPods by FathiGhanem. | `2026-10-06` |
 | [reallesiedd/fileden](https://github.com/reallesiedd/fileden) | `v0.0.2` | Utilities & Tools | File manager for jailbroken PS5: browse, copy, move, ZIP / 7z / RAR, game icons and a web UI, with PS5 system… | `2026-12-26` |
 | [rawalakshay/fps-monitor-panel](https://github.com/rawalakshay/fps-monitor-panel) | `v1.0.0` | Utilities & Tools | — | `2026-11-11` |
 | [drakmor/ftpsrv](https://github.com/drakmor/ftpsrv) | `1.16.1-ng` | Networking & Servers | A simple FTP server for jailbroken PS4s and PS5s | `2026-12-23` |
@@ -105,6 +107,7 @@ The full catalogue as of the last scheduled build:
 | [0xz3n0x/orangehud](https://github.com/0xz3n0x/orangehud) | `v1.2.0` | Utilities & Tools | MangoHud-style in-game performance HUD for jailbroken PlayStation 5 consoles. | `2026-12-07` |
 | [saawant12/orbit-play-ps5](https://github.com/saawant12/orbit-play-ps5) | `v0.8.1` | Utilities & Tools | Remote Play for jailbroken PS5s on Mac, Windows and Linux. Play at home without PSN sign-in, or away from hom… | `2026-11-15` |
 | [michele-m-media/pizza-hen](https://github.com/michele-m-media/pizza-hen) | `v2.00` | System & Jailbreak | — | `2026-08-25` |
+| [nakashiko/plancia](https://github.com/nakashiko/plancia) | `v0.18` | Utilities & Tools | Your PS5's bridge: space, files, homebrew catalogue, versions and crash diagnostics in one page (homebrew pay… | `2026-12-30` |
 | [ghost1372/playtime](https://github.com/ghost1372/playtime) | `v1.0.0` | Utilities & Tools | A PS5 ELF payload that serves a web page listing every installed game, shows how long each one has been playe… | `2026-10-24` |
 | [plabs5/plinux5-ng](https://github.com/plabs5/plinux5-ng) | `v0.1.0` | Utilities & Tools | PS5 Linux for high FW's (8.xx, 9.xx, 10.xx, 11.xx, 12.xx, 13.xx) | `2026-10-14` |
 | [itsblurf/poords4](https://github.com/itsblurf/poords4) | `v0.3.0` | Utilities & Tools | Use a wireless DualShock 4 in native PS5 games on jailbroken consoles. | `2026-12-20` |
@@ -176,8 +179,8 @@ The full catalogue as of the last scheduled build:
 | [lazyboy6791/ps5homescreenmanager](https://github.com/lazyboy6791/ps5homescreenmanager) | `v2.5` | Utilities & Tools | It only does everything on your PS5 home screen. Create Folders; Custom Fonts, Themes, Music, Avatars, Tile I… | `2026-12-24` |
 | [heni0xyz/ps5save](https://github.com/heni0xyz/ps5save) | `v4` | Utilities & Tools | USB save backup utility for jailbroken PS5’s | `2026-11-29` |
 | [atreus04-gg/ps5tailscale](https://github.com/atreus04-gg/ps5tailscale) | `v1.0.3-beta` | Networking & Servers | PS5 instance of tailscale | `2026-10-08` |
-| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | `v14.0.18` | Networking & Servers | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browse… | `2026-12-30` |
-| [chongchonghaoman/psstats](https://github.com/chongchonghaoman/psstats) | `v0.3.1-rc8` | Utilities & Tools | PSStats — Sync PS5 playtime, 4-grade trophies & library covers via TV QR pairing to a Light/Dark/PlayStation… | `2026-12-17` |
+| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | `v14.0.20` | Networking & Servers | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browse… | `2026-12-30` |
+| [chongchonghaoman/psstats](https://github.com/chongchonghaoman/psstats) | `v0.3.3` | Utilities & Tools | PSStats — Sync PS5 playtime, 4-grade trophies & library covers via TV QR pairing to a Light/Dark/PlayStation… | `2026-12-30` |
 | [mr-native/pswloader](https://github.com/mr-native/pswloader) | `v1.4.22` | Loaders | Native Windows 11 on PS5 | `2026-12-27` |
 | [armanate/rdr2-60fps-runtime-patcher](https://github.com/armanate/rdr2-60fps-runtime-patcher) | `v2.0` | Utilities & Tools | Unlocks 60 FPS in Red Dead Redemption 2 (PS4, v1.32) on a jailbroken PS5. | `2026-10-11` |
 | [elripalda/recompstore](https://github.com/elripalda/recompstore) | `v4.0.3` | Utilities & Tools | RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emul… | `2026-12-28` |
@@ -199,7 +202,7 @@ The full catalogue as of the last scheduled build:
 | [megacadedev/yetanothercontrollerenabler](https://github.com/megacadedev/yetanothercontrollerenabler) | `v0.0.1` | Utilities & Tools | YetAnotherControllerEnabler is a homebrew payload for a PS5. It lets a controller from another console play o… | `2026-10-04` |
 | [mastershivnath007/ytps5-sponsorblock](https://github.com/mastershivnath007/ytps5-sponsorblock) | `v1.4.0` | Utilities & Tools | YouTube ad blocker + SponsorBlock for the official PS5 video app (jailbroken FW 8.20). One ELF via Payload Ma… | `2026-12-14` |
 | [tonitsu-oss/ytune](https://github.com/tonitsu-oss/ytune) | `v0.3.3` | Utilities & Tools | Best way to use youtube music on your Ps5 | `2026-12-27` |
-| [seregonwar/zftpd](https://github.com/seregonwar/zftpd) | `v1.8.1` | Networking & Servers | Zero-copy FTP/HTTP Daemon compatible with all POSIX systems | `2026-12-26` |
+| [seregonwar/zftpd](https://github.com/seregonwar/zftpd) | `v1.9.0` | Networking & Servers | Zero-copy FTP/HTTP Daemon compatible with all POSIX systems | `2026-12-30` |
 | [jinxcase000/zsshd](https://github.com/jinxcase000/zsshd) | `v0.8.1` | Networking & Servers | Minimal PS5 SSH server payload: root shell, built-in commands, scripting/automation, post-quantum KEX | `2026-11-07` |
 <!-- PAYLOADS_END -->
 `Source` links to the upstream repository; `Updated` is that release's publish date.
