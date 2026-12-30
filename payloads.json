@@ -717,6 +717,19 @@
       "last_update": "2026-12-29T21:34:09+08:00"
     },
     {
+      "id": "openpsapp",
+      "name": "OpenPSApp",
+      "filename": "openpsapp.elf",
+      "url": "https://github.com/marcelorsdd/OpenPSApp/releases/download/v0.3.6/openpsapp.elf",
+      "source": "https://github.com/marcelorsdd/openpsapp",
+      "author": "marcelorsdd",
+      "description": "PS5 homebrew: trophy and playtime tracker for jailbroken consoles, PlayStation App style, with a Media-tab tile. Follow your profile from your phone at openpsapp.com",
+      "version": "v0.3.6",
+      "category": "Utilities & Tools",
+      "checksum": "44914a8bb79b8e083eccad4b2ed43bbb3d79a311cb6cfc95583f922cb10f78ac",
+      "last_update": "2026-12-30T12:38:32+08:00"
+    },
+    {
       "id": "orangehud",
       "name": "orangehud",
       "filename": "orangehud.elf",
@@ -863,14 +876,14 @@
       "id": "ps4mount",
       "name": "ps4mount",
       "filename": "ps4mount.elf",
-      "url": "https://github.com/gasb07/ps4mount/releases/download/v0.8.0/ps4mount.elf",
+      "url": "https://github.com/gasb07/ps4mount/releases/download/v0.8.1/ps4mount.elf",
       "source": "https://github.com/gasb07/ps4mount",
       "author": "gasb07",
       "description": "Allows for PKG games on USB external devices to mount on jailbroken PS5s without installing on internal storage or PS5 formatted USB storage",
-      "version": "v0.8.0",
+      "version": "v0.8.1",
       "category": "Utilities & Tools",
-      "checksum": "2f7d548cdb5c2beba631299fa9f1e5c18cca65c648443f9f36ffab9940a6a5ac",
-      "last_update": "2026-11-14T05:24:31+08:00"
+      "checksum": "0d7bc2af52deb711caaa9bbb8eccfa882acdf72650e224d8b04be4b61ab18bed",
+      "last_update": "2026-12-30T04:15:18+08:00"
     },
     {
       "id": "ps5-60fps",
@@ -1149,14 +1162,14 @@
       "id": "ps5-hltb",
       "name": "ps5-hltb",
       "filename": "hltb.elf",
-      "url": "https://github.com/heydemoura/ps5-hltb/releases/download/v0.2.0/hltb.elf",
+      "url": "https://github.com/heydemoura/ps5-hltb/releases/download/v0.3.0/hltb.elf",
       "source": "https://github.com/heydemoura/ps5-hltb",
       "author": "heydemoura",
       "description": "PS5 native home-screen HowLongToBeat Main Story completion times",
-      "version": "v0.2.0",
+      "version": "v0.3.0",
       "category": "Utilities & Tools",
-      "checksum": "198d92545f24219448e98e7dbece5264a4927b6d4349e4b0fcdaed1957a0f44d",
-      "last_update": "2026-10-18T02:09:11+08:00"
+      "checksum": "42130381e5e9c82c2a924bf8b819810f9cd10c750b65d778b20951ff1ae30264",
+      "last_update": "2026-12-30T09:40:43+08:00"
     },
     {
       "id": "ps5-hltb-2",
@@ -1422,14 +1435,14 @@
       "id": "ps5-spotify-card",
       "name": "ps5-spotify-card",
       "filename": "spotify-card.elf",
-      "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.6.3/spotify-card.elf",
+      "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.7.0/spotify-card.elf",
       "source": "https://github.com/maksio2019/ps5-spotify-card",
       "author": "maksio2019",
       "description": "Spotify in the PS5's own music card on jailbroken consoles, no PSN needed",
-      "version": "v0.6.3",
+      "version": "v0.7.0",
       "category": "Utilities & Tools",
-      "checksum": "1043a1e7cc259de00e858bb0a519cb29c6f8d666296dc1625911f4047fd39961",
-      "last_update": "2026-12-30T00:49:46+08:00"
+      "checksum": "c53e50432af235c8fd55d45d5ec7052d68867748881302fbf30243d3a40f94e7",
+      "last_update": "2026-12-30T10:13:52+08:00"
     },
     {
       "id": "ps5-syslang",
@@ -1681,15 +1694,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.15.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.15/ps5upload-14.0.15.elf",
+      "filename": "ps5upload-14.0.18.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.18/ps5upload-14.0.18.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v14.0.15",
+      "version": "v14.0.18",
       "category": "Networking & Servers",
-      "checksum": "2a550b9f2e798525a274ae69b7d5d6712d7688ff3fa2bcf2d84b14b83502ad0f",
-      "last_update": "2026-12-29T12:19:10+08:00"
+      "checksum": "c5fcccc870598eb1aefed542300e83bf6f462d6921d93de8dcd884d6d012d866",
+      "last_update": "2026-12-30T08:57:51+08:00"
     },
     {
       "id": "psstats",

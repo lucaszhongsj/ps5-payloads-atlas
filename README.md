@@ -41,7 +41,7 @@ A CI job rebuilds the catalogue from upstream releases every 6 hours.
 The full catalogue as of the last scheduled build:
 
 <!-- STATS_START -->
-**154 records** — Categories: Utilities & Tools 123, Networking & Servers 17, Loaders 7, System & Jailbreak 7.
+**155 records** — Categories: Utilities & Tools 124, Networking & Servers 17, Loaders 7, System & Jailbreak 7.
 <!-- STATS_END -->
 <!-- PAYLOADS_START -->
 | Source | Version | Category | Description | Updated |
@@ -101,6 +101,7 @@ The full catalogue as of the last scheduled build:
 | [theghostonline1/nuvio-ps5](https://github.com/theghostonline1/nuvio-ps5) | `v1.9.2` | Utilities & Tools | Nuvio as a PS5 app, with a native 4K HDR player built for the console's own video hardware. | `2026-12-28` |
 | [diegobarbosaa/omnipad-ps5](https://github.com/diegobarbosaa/omnipad-ps5) | `v1.0.4-hotfix1` | Utilities & Tools | Universal controller engine & Web Dashboard for PlayStation 5 (FW 7.00 - 13.60) | `2026-10-06` |
 | [aydencharles/onionhen](https://github.com/aydencharles/onionhen) | `v1.1.0` | System & Jailbreak | Yet another toolbox for jailbroken PS5 | `2026-12-29` |
+| [marcelorsdd/openpsapp](https://github.com/marcelorsdd/openpsapp) | `v0.3.6` | Utilities & Tools | PS5 homebrew: trophy and playtime tracker for jailbroken consoles, PlayStation App style, with a Media-tab ti… | `2026-12-30` |
 | [0xz3n0x/orangehud](https://github.com/0xz3n0x/orangehud) | `v1.2.0` | Utilities & Tools | MangoHud-style in-game performance HUD for jailbroken PlayStation 5 consoles. | `2026-12-07` |
 | [saawant12/orbit-play-ps5](https://github.com/saawant12/orbit-play-ps5) | `v0.8.1` | Utilities & Tools | Remote Play for jailbroken PS5s on Mac, Windows and Linux. Play at home without PSN sign-in, or away from hom… | `2026-11-15` |
 | [michele-m-media/pizza-hen](https://github.com/michele-m-media/pizza-hen) | `v2.00` | System & Jailbreak | — | `2026-08-25` |
@@ -112,7 +113,7 @@ The full catalogue as of the last scheduled build:
 | [darkatek7/prosperosunshine](https://github.com/darkatek7/prosperosunshine) | `v1.0.0` | Utilities & Tools | Native Sunshine-compatible Moonlight game-stream host for the PS5 | `2026-12-30` |
 | [illusionyy/ps-patch-system](https://github.com/illusionyy/ps-patch-system) | `48007192576` | Utilities & Tools | App patching system for PS4/PS5 | `2026-12-08` |
 | [mounirhero/ps-play](https://github.com/mounirhero/ps-play) | `2.1` | Utilities & Tools | — | `2026-08-15` |
-| [gasb07/ps4mount](https://github.com/gasb07/ps4mount) | `v0.8.0` | Utilities & Tools | Allows for PKG games on USB external devices to mount on jailbroken PS5s without installing on internal stora… | `2026-11-14` |
+| [gasb07/ps4mount](https://github.com/gasb07/ps4mount) | `v0.8.1` | Utilities & Tools | Allows for PKG games on USB external devices to mount on jailbroken PS5s without installing on internal stora… | `2026-12-30` |
 | [eladharels/ps5-60fps](https://github.com/eladharels/ps5-60fps) | `v1.0.0` | Utilities & Tools | — | `2026-10-16` |
 | [mangoscango/ps5-account-tools](https://github.com/mangoscango/ps5-account-tools) | `v1.3` | Utilities & Tools | — | `2026-12-19` |
 | [rodri0x/ps5-airplay](https://github.com/rodri0x/ps5-airplay) | `v0.1.2` | Utilities & Tools | AirPlay screen-mirroring receiver for jailbroken PS5: mirror an iPhone, iPad or Mac to your TV with sound, as… | `2026-10-14` |
@@ -134,7 +135,7 @@ The full catalogue as of the last scheduled build:
 | [theghostonline1/ps5-game-updater](https://github.com/theghostonline1/ps5-game-updater) | `v1.1.2` | Utilities & Tools | Update your installed PS5 games in a few taps, on the console. Finds the newest official update for each game… | `2026-12-12` |
 | [phynix88/ps5-hass-payload](https://github.com/phynix88/ps5-hass-payload) | `v0.4.2` | Utilities & Tools | PS5 payload (jailbroken consoles) that connects the console to Home Assistant: state, apps with covers, launc… | `2026-11-07` |
 | [junmoxiaoqiu/ps5-heatline](https://github.com/junmoxiaoqiu/ps5-heatline) | `v0.1.1` | Utilities & Tools | Live hardware and game-performance monitor for jailbroken PS5: temperatures, fan, power, clocks, CPU/RAM/stor… | `2026-11-19` |
-| [heydemoura/ps5-hltb](https://github.com/heydemoura/ps5-hltb) | `v0.2.0` | Utilities & Tools | PS5 native home-screen HowLongToBeat Main Story completion times | `2026-10-18` |
+| [heydemoura/ps5-hltb](https://github.com/heydemoura/ps5-hltb) | `v0.3.0` | Utilities & Tools | PS5 native home-screen HowLongToBeat Main Story completion times | `2026-12-30` |
 | [natkokrasevac/ps5-hltb](https://github.com/natkokrasevac/ps5-hltb) | `v1.3.1` | Utilities & Tools | A PS5 ELF payload that tracks and edits console play time, displays interactive stats, and automatically sync… | `2026-12-06` |
 | [marice/ps5-homeassistant](https://github.com/marice/ps5-homeassistant) | `v0.3.0` | Utilities & Tools | Your jailbroken PS5 as a Home Assistant device: a payload that publishes temperatures, power, FPS and the gam… | `2026-10-23` |
 | [erickdavestech/ps5-hud-dualsense-overlay](https://github.com/erickdavestech/ps5-hud-dualsense-overlay) | `v1.0.0` | Utilities & Tools | PS5 HUD and DualSense Controller Overlay: on-screen performance HUD and DualSense controller overlay for PS5… | `2026-10-05` |
@@ -155,7 +156,7 @@ The full catalogue as of the last scheduled build:
 | [gowithme-club/ps5-playtime-tracker](https://github.com/gowithme-club/ps5-playtime-tracker) | `v1.6.1` | Utilities & Tools | PS5 playtime and trophy tracker for jailbroken consoles: hours played, sessions and trophies in PS5 and PS4 g… | `2026-12-23` |
 | [marice/ps5-signal](https://github.com/marice/ps5-signal) | `v0.2.1` | Networking & Servers | PS5 background payload that plays beep tunes and LED colour patterns for homebrew, through a small HTTP API o… | `2026-10-20` |
 | [marice/ps5-smbd](https://github.com/marice/ps5-smbd) | `v0.3.0` | Utilities & Tools | The PS5's /data and /mnt as Windows shares (SMB2/3), from a payload | `2026-11-01` |
-| [maksio2019/ps5-spotify-card](https://github.com/maksio2019/ps5-spotify-card) | `v0.6.3` | Utilities & Tools | Spotify in the PS5's own music card on jailbroken consoles, no PSN needed | `2026-12-30` |
+| [maksio2019/ps5-spotify-card](https://github.com/maksio2019/ps5-spotify-card) | `v0.7.0` | Utilities & Tools | Spotify in the PS5's own music card on jailbroken consoles, no PSN needed | `2026-12-30` |
 | [owendswang/ps5-syslang](https://github.com/owendswang/ps5-syslang) | `v0.3` | Utilities & Tools | PS5 payload for switching the ShellUI system language. | `2026-10-19` |
 | [xvvulcanvx/ps5-tabshifter](https://github.com/xvvulcanvx/ps5-tabshifter) | `v1.4.0` | Utilities & Tools | Standalone PS5 on-console payload to move apps between Games/Media tabs and hide offline PSN bloatware (Unive… | `2026-11-13` |
 | [holdmysocks/ps5-tailscale](https://github.com/holdmysocks/ps5-tailscale) | `v0.7.6` | Networking & Servers | Tailscale for jailbroken PS5: reach the console over your tailnet for Remote Play and stream to it with Moonl… | `2026-12-03` |
@@ -175,7 +176,7 @@ The full catalogue as of the last scheduled build:
 | [lazyboy6791/ps5homescreenmanager](https://github.com/lazyboy6791/ps5homescreenmanager) | `v2.5` | Utilities & Tools | It only does everything on your PS5 home screen. Create Folders; Custom Fonts, Themes, Music, Avatars, Tile I… | `2026-12-24` |
 | [heni0xyz/ps5save](https://github.com/heni0xyz/ps5save) | `v4` | Utilities & Tools | USB save backup utility for jailbroken PS5’s | `2026-11-29` |
 | [atreus04-gg/ps5tailscale](https://github.com/atreus04-gg/ps5tailscale) | `v1.0.3-beta` | Networking & Servers | PS5 instance of tailscale | `2026-10-08` |
-| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | `v14.0.15` | Networking & Servers | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browse… | `2026-12-29` |
+| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | `v14.0.18` | Networking & Servers | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browse… | `2026-12-30` |
 | [chongchonghaoman/psstats](https://github.com/chongchonghaoman/psstats) | `v0.3.1-rc8` | Utilities & Tools | PSStats — Sync PS5 playtime, 4-grade trophies & library covers via TV QR pairing to a Light/Dark/PlayStation… | `2026-12-17` |
 | [mr-native/pswloader](https://github.com/mr-native/pswloader) | `v1.4.22` | Loaders | Native Windows 11 on PS5 | `2026-12-27` |
 | [armanate/rdr2-60fps-runtime-patcher](https://github.com/armanate/rdr2-60fps-runtime-patcher) | `v2.0` | Utilities & Tools | Unlocks 60 FPS in Red Dead Redemption 2 (PS4, v1.32) on a jailbroken PS5. | `2026-10-11` |
