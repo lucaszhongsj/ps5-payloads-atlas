@@ -1403,30 +1403,45 @@ def icon_catalog_url(icons: dict[str, str]) -> str:
     return f"icons.json?v={version}"
 
 
+def _icon_candidate(payload: dict) -> str:
+    """GitHub account to try for a payload's icon.
+
+    GitHub sources use their repo owner. Non-GitHub sources (Codeberg,
+    Forgejo) do not serve small avatar data URIs, so they fall back to an
+    author field matching GitHub's username shape — only used when a
+    GitHub account with that exact login exists and returns a small avatar.
+    """
+    match = GITHUB_OWNER.match(payload.get("source") or "")
+    if match:
+        return match.group(1).lower()
+    author = (payload.get("author") or "").strip()
+    return author.lower() if GITHUB_USERNAME.fullmatch(author) else ""
+
+
+GITHUB_USERNAME = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9]|-(?=[A-Za-z0-9])){0,38}$")
+
+
 def fill_icons(document: dict, fetch=avatar_data_uri) -> tuple[dict, dict[str, str]]:
     """Attach icons to a catalogue document without mutating it.
 
-    Returns (updated document, icons catalog). Every payload from a GitHub
-    repository gets the icon of its owner; non-GitHub sources keep none. An
-    icon is keyed by the SHA-256 of its data URI, so payloads of one owner
-    share one entry and different owners with the same avatar share too. When
-    at least one icon exists the document gets a content-versioned icons_url.
+    Returns (updated document, icons catalog). Each payload's icon candidate
+    is its GitHub owner (or its author login for non-GitHub sources). An icon
+    is keyed by the SHA-256 of its data URI, so payloads of one candidate share
+    one entry and candidates with the same avatar share too. When at least one
+    icon exists the document gets a content-versioned icons_url.
     """
-    payloads, owners = [], []
+    payloads, candidates = [], []
     for original in document.get("payloads", []):
         payload = dict(original)
         payload.pop("icon_key", None)
-        match = GITHUB_OWNER.match(payload.get("source") or "")
-        if match:
-            owner = match.group(1).lower()
-            if owner not in owners:
-                owners.append(owner)
+        candidate = _icon_candidate(payload)
+        if candidate and candidate not in candidates:
+            candidates.append(candidate)
         payloads.append(payload)
-    uris = owner_avatars(sorted(owners), fetch)
+    uris = owner_avatars(sorted(candidates), fetch)
     icons: dict[str, str] = {}
     for payload in payloads:
-        match = GITHUB_OWNER.match(payload.get("source") or "")
-        uri = uris.get(match.group(1).lower()) if match else None
+        uri = uris.get(_icon_candidate(payload))
         if not uri:
             continue
         key = hashlib.sha256(uri.encode("ascii")).hexdigest()

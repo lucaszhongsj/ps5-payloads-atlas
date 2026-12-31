@@ -963,8 +963,29 @@ class Icons(unittest.TestCase):
             {"id": "one", "source": "https://github.com/Owner/one"},
             {"id": "two", "source": "https://github.com/owner/two"},
             {"id": "three", "source": "https://github.com/other/three"},
-            {"id": "four", "source": "https://codeberg.org/someone/four"},
+            {"id": "four", "source": "https://codeberg.org/someone/four", "author": "mike.de.berger"},
         ]}
+
+    def test_non_github_source_uses_valid_github_author_login(self):
+        calls = []
+
+        def fetch(owner):
+            calls.append(owner)
+            return self.URI_A if owner == "earthonion" else None
+
+        doc = {"name": "x", "payloads": [
+            {"id": "forgejo", "source": "https://git.etawen.dev/earthonion/np-fake-signin",
+             "author": "earthonion"},
+            {"id": "dotauthor", "source": "https://codeberg.org/a/b",
+             "author": "mike.de.berger"},
+            {"id": "missing", "source": "https://codeberg.org/c/d", "author": "nobodyhere"},
+        ]}
+        (updated, icons), _ = quiet(lambda: catalog.fill_icons(doc, fetch))
+        self.assertEqual(calls, ["earthonion", "nobodyhere"])
+        by_id = {p["id"]: p for p in updated["payloads"]}
+        self.assertIn("icon_key", by_id["forgejo"])
+        self.assertNotIn("icon_key", by_id["dotauthor"])
+        self.assertNotIn("icon_key", by_id["missing"])
 
     def test_one_fetch_per_owner_and_owners_payloads_share_one_entry(self):
         calls = []
