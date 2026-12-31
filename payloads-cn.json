@@ -491,7 +491,7 @@
       "author": "kacperfr",
       "description": "All-in-one offline PS5 Account Activator & NP Fake Sign-in payload for firmware 14.00-14.42 (14.23 tested)",
       "version": "v2.2.0-14.xx",
-      "category": "System & Jailbreak",
+      "category": "Utilities & Tools",
       "checksum": "5f325eab0167757ed85f38837d016158fd94c754f7879e47d01bc9f61abc20c0",
       "last_update": "2026-12-28T18:36:08+08:00"
     },
@@ -595,7 +595,7 @@
       "author": "aydencharles",
       "description": "kylin-core-release",
       "version": "v2.0.0-community-lite",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "7f5245f2db67b131c6f9e991b731117c2c730923a9dd65a2d82b36f2e2b91545",
       "last_update": "2026-10-01T21:29:25+08:00"
     },
@@ -712,7 +712,7 @@
       "author": "earthonion",
       "description": "",
       "version": "v1.4",
-      "category": "System & Jailbreak",
+      "category": "Utilities & Tools",
       "checksum": "",
       "last_update": "2026-10-02T08:58:43+08:00"
     },
@@ -725,7 +725,7 @@
       "author": "earthonion",
       "description": "Sets PSN state to \"signed in\" on PS4/PS5",
       "version": "v1.5",
-      "category": "System & Jailbreak",
+      "category": "Utilities & Tools",
       "checksum": "6033b233b5b8441f4a4271b20333e58251f8c58d8dc4fd4ec557cfc9ce0ba15b",
       "last_update": "2026-12-25T10:41:53+08:00"
     },
@@ -985,7 +985,7 @@
       "author": "mangoscango",
       "description": "",
       "version": "v1.4",
-      "category": "System & Jailbreak",
+      "category": "Utilities & Tools",
       "checksum": "a0ab0a3d9e091c408dfe646da66bf1886b2aa290cb929f4d09b871e524ebf407",
       "last_update": "2026-12-30T23:53:54+08:00"
     },
@@ -1115,7 +1115,7 @@
       "author": "erickdavestech",
       "description": "On-screen DualSense controller overlay for a PS5 running homebrew. GPL-3.0 derivative of Common FPS for PS5.",
       "version": "v1.0.1",
-      "category": "Utilities & Tools",
+      "category": "Monitoring & Debugging",
       "checksum": "3790c590088b275a8d803c7c46394af6c7e0d8ede2546c0507a05a246fbf9747",
       "last_update": "2026-10-04T22:53:02+08:00"
     },
@@ -1323,7 +1323,7 @@
       "author": "edigax",
       "description": "100% Offline PS5 homescreen WebKit autoloader (3.00–13.60) with Wobkot Relapse, Poops fallback & Payload Manager",
       "version": "v1.0.3",
-      "category": "System & Jailbreak",
+      "category": "Loaders",
       "checksum": "b58684ee7e72b81f8da25c0c2ed80276c3f07bfab84722df306085463e48b302",
       "last_update": "2026-12-10T22:34:18+08:00"
     },
@@ -1401,7 +1401,7 @@
       "author": "eladharels",
       "description": "",
       "version": "v1.0.0",
-      "category": "Networking & Servers",
+      "category": "Monitoring & Debugging",
       "checksum": "9b635ff7aacd785ff79c09d17c3734fd0427d0a7c644abb7f8bea4093420c534",
       "last_update": "2026-10-16T13:38:04+08:00"
     },
@@ -1421,15 +1421,15 @@
     {
       "id": "ps5-patchdl",
       "name": "ps5-patchdl",
-      "filename": "patchdl_0.3.20.elf",
-      "url": "https://gh-proxy.com/https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.20/patchdl_0.3.20.elf",
+      "filename": "patchdl_0.3.21.elf",
+      "url": "https://gh-proxy.com/https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.21/patchdl_0.3.21.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl",
       "author": "knutwurst",
       "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
-      "version": "v0.3.20",
+      "version": "v0.3.21",
       "category": "Games",
-      "checksum": "8489503dbc0f66b966c6083bcec1803e66071834101c80d895334605ddb30cae",
-      "last_update": "2026-12-28T17:37:24+08:00"
+      "checksum": "8a1d995a10119e8832abff99a115b5024a0dda89e3d907e0eee9fae5e8513c97",
+      "last_update": "2027-01-01T00:19:39+08:00"
     },
     {
       "id": "ps5-payload-manager-2",
@@ -1492,7 +1492,7 @@
       "author": "rdx-sci01",
       "description": "A native PlayStation 5 game information and statistics overlay",
       "version": "questLamp-stable",
-      "category": "Monitoring & Debugging",
+      "category": "Utilities & Tools",
       "checksum": "1fde4bfe2cba7282cb29e911aa86b58d223d887635f04491b9237235b297ee48",
       "last_update": "2026-12-31T21:25:43+08:00"
     },
@@ -1812,14 +1812,14 @@
       "id": "pswloader",
       "name": "PSWloader",
       "filename": "pswloader.elf",
-      "url": "https://gh-proxy.com/https://github.com/mr-Native/PSWloader/releases/download/v1.4.22/PSWloader.elf",
+      "url": "https://gh-proxy.com/https://github.com/mr-Native/PSWloader/releases/download/v1.4.4/PSWloader.elf",
       "source": "https://github.com/mr-native/pswloader",
       "author": "mr-native",
       "description": "Native Windows 11 on PS5",
-      "version": "v1.4.22",
+      "version": "v1.4.4",
       "category": "Loaders",
-      "checksum": "c42aed850f0d9af3c0dfb6fd0c4dd814d8f2018b55a68548a18f6df4301e334f",
-      "last_update": "2026-12-27T03:26:56+08:00"
+      "checksum": "86d89ba5c9e125020a0dc596cd27b4ad00f05a6ceac1ae2c8bf54f33808471e2",
+      "last_update": "2027-01-01T00:12:05+08:00"
     },
     {
       "id": "rdr2-60fps-ps5-runtime-patcher",
