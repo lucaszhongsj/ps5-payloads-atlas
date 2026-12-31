@@ -767,7 +767,8 @@
       "version": "v1.4",
       "category": "Utilities & Tools",
       "checksum": "",
-      "last_update": "2026-10-02T08:58:43+08:00"
+      "last_update": "2026-10-02T08:58:43+08:00",
+      "icon_key": "09e832353501effcb061d07854ac5d4b4919774390e16883abaadba8177dad87"
     },
     {
       "id": "np-fake-signin-2",
