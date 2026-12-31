@@ -162,6 +162,11 @@ asset_pattern = '^ps5-fg-ng-[0-9.]+\.elf$'
 ["https://github.com/theghostonline/PS5-LZ4-Compression"]
 skip = true
 
+# online backend for 007 First Light inside the payload; the description names
+# no rule keyword, so the rules would file it as a generic tool
+["https://github.com/theghostonline1/007-First-Light-PS5"]
+category = 'Games'
+
 # some releases pair the payload with a PS5-Cleanup-Test.elf diagnostic build;
 # list the main payload only. Pre-releases are test builds, so skip them.
 ["https://github.com/venezuelanbiggie24/machete-ps5-backup-manager"]
@@ -179,9 +184,4 @@ track_prerelease = true
 # publishes only pre-releases; every build is a working payload, so keep watching them
 ["https://github.com/zizc3/LiveShell"]
 asset_pattern = '^liveshell\.elf$'
-
-# online backend for 007 First Light inside the payload; the description names
-# no rule keyword, so the rules would file it as a generic tool
-["https://theghostonline.dev/theghostonline/007-First-Light-PS5"]
-category = 'Games'
 
