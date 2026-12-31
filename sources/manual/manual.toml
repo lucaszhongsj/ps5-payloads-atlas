@@ -3,6 +3,7 @@
 # Corrections for repos someone else already lists; the table key is the repo url (identity). Each table carries at least one key, and the only allowed
 # keys are:
 #   asset_pattern  a regex for picking the asset (re.search against the asset name, case-insensitive); which .elf ships is a judgement
+#   category       one of the CATEGORY_NAMES in catalog.py; overrides the rule-derived category when a repo's name and description cannot tell its kind
 #   skip           true = do not list, across every source; the reason lives in the comment above the table, never in the data
 #   track_prerelease  true = use the newest release even when it is a pre-release; for repos whose meaningful releases are pre-releases
 # This file corrects, it does not add: if nothing lists the repo in a table, the build warns and skips the entry — it belongs in additional.json beside this file.
@@ -19,6 +20,11 @@ skip = true
 # PS5 game distribution (PPSA… .zip + SHA256SUMS); no .elf in any release
 ["https://github.com/abhi245y/spotless"]
 asset_pattern = '^Spotless\.elf$'
+
+# native FPKG mounter and external disc installer; the repo description names
+# neither, so the rules would file it as a generic tool
+["https://github.com/b4ckd0orl/davinci-core"]
+category = 'Games'
 
 # each release ships a ps5-kbm-diag-*.elf diagnostic build beside the payload;
 # list the main payload only
@@ -171,4 +177,9 @@ track_prerelease = true
 # publishes only pre-releases; every build is a working payload, so keep watching them
 ["https://github.com/zizc3/LiveShell"]
 asset_pattern = '^liveshell\.elf$'
+
+# online backend for 007 First Light inside the payload; the description names
+# no rule keyword, so the rules would file it as a generic tool
+["https://theghostonline.dev/theghostonline/007-First-Light-PS5"]
+category = 'Games'
 

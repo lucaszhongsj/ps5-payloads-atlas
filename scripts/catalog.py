@@ -318,8 +318,9 @@ ADDITIONAL = "additional"
 # Role labels: the additional list is intake, the manual tables correct, snapshots are mirrors.
 INTAKE = "intake"
 CORRECTION = "correction"
-# Keys allowed in manual.toml. Any other key (category, once) is a dead branch: zero uses in the data.
-MANUAL_KEYS = ("asset_pattern", "skip", "track_prerelease")
+# Keys allowed in manual.toml; category picks one of CATEGORY_NAMES when the
+# naming rules cannot tell a repo's kind from its name and description.
+MANUAL_KEYS = ("asset_pattern", "category", "skip", "track_prerelease")
 # a mirror shedding many repos at once is almost always upstream truncation or a revamp, not a real purge.
 SHRINK_RATIO = 0.7
 SHRINK_FLOOR = 10
@@ -386,8 +387,9 @@ def read_manual(settings: Settings) -> list[dict]:
     The table key is the repository url — the identity the correction talks
     about — so a mistyped key fails loudly here instead of silently matching
     nothing. Duplicate tables are already a TOML error: the format checks
-    identity uniqueness for free. `asset_pattern` must compile, `skip` must be
-    exactly `true` — an exclusion carries no message; the reason is a comment.
+    identity uniqueness for free. `asset_pattern` must compile, `category` must
+    name one of CATEGORY_NAMES, `skip` must be exactly `true` — an exclusion
+    carries no message; the reason is a comment.
     """
     path = settings.sources_dir / MANUAL / f"{MANUAL}.toml"
     if not path.exists():
@@ -416,6 +418,9 @@ def read_manual(settings: Settings) -> list[dict]:
             except re.error as e:
                 sys.exit(f"error: {path}: [{url}] asset_pattern {pattern!r} "
                          f"is not a valid regex: {e}")
+        if "category" in body and body["category"] not in CATEGORY_NAMES:
+            sys.exit(f"error: {path}: [{url}] category must be one of "
+                     f"{', '.join(CATEGORY_NAMES)}")
         if "skip" in body and body["skip"] is not True:
             sys.exit(f"error: {path}: [{url}] skip must be `true`; "
                      "the reason belongs in a comment above the table")
@@ -940,22 +945,58 @@ def version_of(tag: str) -> str:
     return tag[match.end():] if match else (tag or "")
 
 
-# the vocabulary matches the four categories of upstream itsPLK/ps5-payloads-mirror, so two taxonomies never coexist.
-# two tiers of tests: device categories (loaders / jailbreak kernels) match the name
-# only — "jailbroken" or "ELF loader" in a description would misfile ordinary tools;
-# service categories match name + description. No Misc fallback: anything unmatched
-# lands in Utilities & Tools.
+# The vocabulary matches the seven categories of upstream
+# itsPLK/ps5-payloads-mirror (its payloads_v2.json and CONTRIBUTING.md), so the
+# two catalogues never diverge. Derivation is name-first: a payload whose name
+# announces its kind (kstuff, ftpsrv, ps5debug, ...) is filed by that; otherwise
+# the description is matched against the service phrases below (never the name
+# again, so a name token cannot leak past a name rule into a text rule). Rules
+# about payloads that modify, mount or patch games come before the broad catch-all;
+# anything unmatched lands in Utilities & Tools. manual.toml's `category`
+# overrides a rule when a repo's name and description carry too little to tell.
 CATEGORY_LOADERS = "Loaders"
 CATEGORY_SYSTEM = "System & Jailbreak"
+CATEGORY_GAMES = "Games"
+CATEGORY_FILES = "Files & Saves"
 CATEGORY_NETWORK = "Networking & Servers"
+CATEGORY_MONITORING = "Monitoring & Debugging"
 CATEGORY_DEFAULT = "Utilities & Tools"
+CATEGORY_NAMES = (CATEGORY_SYSTEM, CATEGORY_LOADERS, CATEGORY_GAMES, CATEGORY_FILES,
+                  CATEGORY_NETWORK, CATEGORY_MONITORING, CATEGORY_DEFAULT)
 CATEGORY_NAME_RULES = [
-    (r"elfldr|loader|autoload", CATEGORY_LOADERS),
-    (r"kernel|kstuff|jailbreak|\bjb\b|\b(?:onion|eta)?hen\b|exploit|fself|npdrm|lapy", CATEGORY_SYSTEM),
+    (r"kstuff|kernel|jailbreak|\bjb\b|litejb|(?:eta|onion|nex|pizza)[-_ ]?hen\b|exploit|fself|npdrm|lapy"
+     r"|np[-_ ]?fake[-_ ]?signin|account[-_ ]?(?:tools|activat)", CATEGORY_SYSTEM),
+    (r"elfldr|elf[-_ ]?(?:loader|launcher)|autoload|pswloader|linux[-_ ]?loader|plinux|payload[-_ ]?loader",
+     CATEGORY_LOADERS),
+    (r"gta|\bvice(?:city|hud|tuner|fx)?\b|leonida|rdr2|red[-_ ]?dead|\bvi\b|vimodloader|modloader|voice[-_ ]?loader"
+     r"|qssr|framegen|fgng|mvfg|fpsunlock|60fps|lz4|game[-_ ]?compressor|dump[-_ ]?forge|dumper|shadowripper"
+     r"|shadowmount|ps4mount|kraken|pkg[-_ ]?manager|patchdl|game[-_ ]?updater|ps[-_ ]?patch|cheatrunner",
+     CATEGORY_GAMES),
+    (r"file[-_ ]?(?:manager|explorer|browser)|fileden|bfpilot|ntfs[-_ ]?browser|\bhaul\b|savemgr"
+     r"|save[-_ ]?(?:manager|mounter)|ps5save|memcard|disk[-_ ]?space|backup|unrar|7zip|wfm", CATEGORY_FILES),
+    (r"ftpsrv|ftpd|zftpd|\bftp\b|websrv|shsrv|zsshd|\bsshd?\b|smbd?|dns|tailscale|upload|aria2|airplay"
+     r"|sunshine|netdis|netblocker|remote[-_ ]?play", CATEGORY_NETWORK),
+    (r"debug|gdbsrv|\bgdb\b|klogsrv|klog|exporter|homeassistant|hass[-_ ]?payload|prefbar|orangehud"
+     r"|fps[-_ ]?monitor|heatline|thermal|ps5diag|devtools|memdbg|\bhud\b|questlamp|monitor",
+     CATEGORY_MONITORING),
 ]
 CATEGORY_TEXT_RULES = [
-    (r"\bftps?\b|ftpsrv|zftpd|\bhttps?\b|telnet|\bdns\b|klog|\bshell\b|websrv|upload|tailscale|\bgdb\b",
-     CATEGORY_NETWORK),
+    (r"save[-_ ]?(?:manager|backup|data|file|mounter|mount)|(?:ps[45](?:/ps5)?|games?|console)\b[^.]{0,24}?\bsaves\b"
+     r"|file (?:manager|explorer|browser)|disk space|storage (?:usage|and file)|archive|unrar|7-?zip|memcard",
+     CATEGORY_FILES),
+    (r"performance (?:overlay|hud|monitor)|hardware (?:monitor|diagnostic)|live (?:system|hardware) monitoring"
+     r"|prometheus|home assistant|\bmqtt\b|memory debug|debugger|crash report|\bgdb\b|klog"
+     r"|temperatures?, (?:power|uptime|fps)|diagnosis|check-up", CATEGORY_MONITORING),
+    (r"homebrew (?:enabler|environment)|jailbreak daemon|fake (?:psn )?sign|offline activation"
+     r"|account activat|npdrm|fself", CATEGORY_SYSTEM),
+    (r"elf loader|payload loader|autoloader|bootloader|custom uefi|elf payload launcher|webkit autoloader",
+     CATEGORY_LOADERS),
+    (r"fpkg|shadowmount|kraken|ps-patch-system|\bps4 games\b|installed titles"
+     r"|game (?:discs?|dumps?|images|patcher|mounter)|sideload[^.]*libraries|(?:game|pkg|fpkg|disc|image)[- ]?mounter\b",
+     CATEGORY_GAMES),
+    (r"remote play|moonlight|sunshine|screen[- ]mirroring|dns (?:proxy|server|filtering)|telnet|ssh server"
+     r"|smb2?/3?|smb \(|web server|http server|https? daemon|socket server|network diagnostics"
+     r"|every network port|file sharing|tailscale|airplay", CATEGORY_NETWORK),
 ]
 
 
@@ -964,7 +1005,7 @@ def derive_category(name: str, description: str) -> str:
     for pattern, category in CATEGORY_NAME_RULES:
         if re.search(pattern, lowered):
             return category
-    text = f"{name} {description}".lower()
+    text = description.lower()
     for pattern, category in CATEGORY_TEXT_RULES:
         if re.search(pattern, text):
             return category
@@ -988,7 +1029,7 @@ def item_from_facts(facts: dict, slot: dict) -> dict:
         "author": info[1] if info else "",
         "description": description,
         "version": version_of(facts["tag"]),
-        "category": derive_category(name, description),
+        "category": slot.get("category") or derive_category(name, description),
         "checksum": checksum_of(facts["digest"]),
         "last_update": format_last_update(facts["published_at"]),
         # internal field (stripped before output): the raw asset name decides the install filename.
@@ -1148,8 +1189,10 @@ def build(settings: Settings, slots: dict, facts: dict) -> tuple[dict, dict]:
 def _fallback(slot: dict, key: str, reason: str, previous: dict, counters: dict):
     """What to publish when observation failed: the last good record, if there was one.
 
-    A repo that resolved before is republished unchanged — a transient fetch
-    failure must not yank an installable payload out of users' catalogues. A
+    A repo that resolved before is republished — its category re-derived under
+    the current rules and manual overrides — because a transient fetch failure
+    must neither yank an installable payload out of users' catalogues nor
+    freeze an outdated classification. A
     repo that has never resolved has nothing installable to offer: the client's
     own spec requires a filename, so publishing an empty-shaped entry would put
     a broken row into its catalogue. The record lives in the facts instead and
@@ -1165,6 +1208,8 @@ def _fallback(slot: dict, key: str, reason: str, previous: dict, counters: dict)
         # and collides the original name into the id-based one.
         item["filename"] = ""
         item["_asset_name"] = reused["filename"]
+        item["category"] = slot.get("category") or derive_category(
+            item.get("name", ""), item.get("description", ""))
         return item, reused["source"]
 
     print(f"  placeholder: {slot['repo_url']} — {reason} (kept out of the artifact; "

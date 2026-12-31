@@ -22,6 +22,22 @@ body:
       description: One or two sentences.
     validations:
       required: true
+  - type: dropdown
+    id: payload-categories
+    attributes:
+      label: Payload Categories
+      description: >-
+        Which category fits the payload best? Pick the closest match.
+      options:
+        - System & Jailbreak
+        - Loaders
+        - Games
+        - Files & Saves
+        - Networking & Servers
+        - Monitoring & Debugging
+        - Utilities & Tools
+    validations:
+      required: false
   - type: input
     id: asset-name
     attributes:

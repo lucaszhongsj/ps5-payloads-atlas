@@ -239,9 +239,23 @@ class Corrections(unittest.TestCase):
     def test_unknown_field_is_rejected(self):
         with TemporaryDirectory() as tmp:
             s = write(Path(tmp), additional=[],
+                      manual='["https://github.com/a/t"]\nlicense = "MIT"\n')
+            with self.assertRaises(SystemExit):
+                read_manual(s)
+
+    def test_category_must_be_a_known_name(self):
+        with TemporaryDirectory() as tmp:
+            s = write(Path(tmp), additional=[],
                       manual='["https://github.com/a/t"]\ncategory = "X"\n')
             with self.assertRaises(SystemExit):
                 read_manual(s)
+
+    def test_category_correction_is_read(self):
+        with TemporaryDirectory() as tmp:
+            s = write(Path(tmp), additional=[],
+                      manual='["https://github.com/a/t"]\ncategory = "Games"\n')
+            entries = read_manual(s)
+        self.assertEqual(entries, [{"url": "https://github.com/a/t", "category": "Games"}])
 
     def test_unparseable_key_is_rejected(self):
         with TemporaryDirectory() as tmp:
@@ -633,11 +647,125 @@ class FieldShaping(unittest.TestCase):
                          "2026-10-22T04:55:47+08:00")
         self.assertEqual(format_last_update(""), "")
 
-    def test_category_rules(self):
-        self.assertEqual(derive_category("elfldr", ""), "Loaders")
-        self.assertEqual(derive_category("kstuff-lite", ""), "System & Jailbreak")
-        self.assertEqual(derive_category("ftpsrv", ""), "Networking & Servers")
-        self.assertEqual(derive_category("random-tool", ""), "Utilities & Tools")
+    def test_category_rules_cover_upstream_vocabulary(self):
+        # Every category of upstream itsPLK/ps5-payloads-mirror is derivable,
+        # and the two traps stay out: a game mod loader is a Games payload,
+        # not a Loaders one, and "jailbroken"/"save" in a description do not
+        # pull an ordinary tool into System & Jailbreak or Files & Saves.
+        cases = [
+            ("elfldr", "", "Loaders"),
+            ("ps5-linux-loader", "", "Loaders"),
+            ("ps5-webkit-autoloader", "", "Loaders"),
+            ("kstuff-lite", "", "System & Jailbreak"),
+            ("nexHEN", "", "System & Jailbreak"),
+            ("PS5-Lapy-JB-Daemon", "", "System & Jailbreak"),
+            ("VIModLoader", "", "Games"),
+            ("VI-Patch", "", "Games"),
+            ("NeoEnabler",
+             "Allows PS4 games with no PS4 Pro Support to receive patches via "
+             "illusionyy's ps-patch-system that can unlock higher resolutions",
+             "Games"),
+            ("ShadowMountPlus", "", "Games"),
+            ("garlic-savemgr", "", "Files & Saves"),
+            ("Haul", "PS5 game storage and file manager for jailbroken consoles.",
+             "Files & Saves"),
+            ("ftpsrv", "", "Networking & Servers"),
+            ("orbit-play-ps5", "Remote Play helper for jailbroken PS5s (requires PC app)",
+             "Networking & Servers"),
+            ("klogsrv", "", "Monitoring & Debugging"),
+            ("PrefBar", "On-screen performance overlay: FPS, CPU/GPU, temperatures, fan, memory",
+             "Monitoring & Debugging"),
+            ("ps5-homeassistant",
+             "Your jailbroken PS5 as a Home Assistant device: a payload that publishes "
+             "temperatures, power, FPS and more", "Monitoring & Debugging"),
+            ("ps5-date-time-sync", "", "Utilities & Tools"),
+            ("PoorDS4", "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
+             "Utilities & Tools"),
+            ("hush", "Turns off recent-gameplay recording. With nothing encoded, there is "
+                     "nothing for the console to save.", "Utilities & Tools"),
+            ("random-tool", "", "Utilities & Tools"),
+        ]
+        for name, description, expected in cases:
+            with self.subTest(name=name):
+                self.assertEqual(derive_category(name, description), expected)
+
+    def test_manual_category_overrides_derived_one(self):
+        with TemporaryDirectory() as tmp:
+            s = write(Path(tmp), additional=["https://github.com/a/tool"],
+                      manual='["https://github.com/a/tool"]\ncategory = "Games"\n')
+            slot_map, _ = quiet(lambda: slots(s))
+            built, _ = quiet(lambda: build(
+                s, slot_map, {"https://github.com/a/tool": fact("https://github.com/a/tool",
+                                                                 name="ftpsrv")}))
+            document, _ = built
+        self.assertEqual(document["payloads"][0]["category"], "Games")
+
+    def test_upstream_labels_still_hold(self):
+        # Every itsPLK/ps5-payloads-mirror entry that is also in this catalogue,
+        # with the category upstream gives it (payloads_v2.json). The rules
+        # must keep agreeing with that vocabulary entry by entry.
+        labels = [
+            ("ps5upload", "Networking & Servers"),
+            ("NeoEnabler", "Games"),
+            ("garlic-savemgr", "Files & Saves"),
+            ("zftpd", "Networking & Servers"),
+            ("ps5-web-file-manager", "Files & Saves"),
+            ("ps5-disk-space-analyzer", "Files & Saves"),
+            ("ps5-webkit-autoloader", "Loaders"),
+            ("onionHEN", "System & Jailbreak"),
+            ("ps4mount", "Games"),
+            ("ps5-date-time-sync", "Utilities & Tools"),
+            ("ps5-linux-loader", "Loaders"),
+            ("ps5-pkg-manager", "Games"),
+            ("CheatRunner", "Games"),
+            ("ps5debug-NG", "Monitoring & Debugging"),
+            ("ps5-dump-forge", "Games"),
+            ("PSWloader", "Loaders"),
+            ("PrefBar", "Monitoring & Debugging"),
+            ("WelcomeHubActivator", "Utilities & Tools"),
+            ("BFpilot", "Files & Saves"),
+            ("kstuff-ng", "System & Jailbreak"),
+            ("nanoDNS", "Networking & Servers"),
+            ("ShadowMountPlus", "Games"),
+            ("ftpsrv", "Networking & Servers"),
+            ("ftpsrv", "Networking & Servers"),
+            ("ps5-exporter", "Monitoring & Debugging"),
+            ("ps-patch-system", "Games"),
+            ("PS5Save", "Files & Saves"),
+            ("elfldr", "Loaders"),
+            ("orbit-play-ps5", "Networking & Servers"),
+            ("LiveShell", "Utilities & Tools"),
+            ("ps5-web-browser-fullscreen", "Utilities & Tools"),
+            ("ps5-smbd", "Networking & Servers"),
+            ("ps5-homeassistant", "Monitoring & Debugging"),
+            ("ps5-app-dumper", "Games"),
+            ("kstuff-lite", "System & Jailbreak"),
+            ("websrv", "Networking & Servers"),
+            ("shsrv", "Networking & Servers"),
+            ("klogsrv", "Monitoring & Debugging"),
+            ("PS5-Lapy-JB-Daemon", "System & Jailbreak"),
+            ("BackPork", "Games"),
+        ]
+        descriptions = {
+            "NeoEnabler": "Allows PS4 games with no PS4 Pro Support to receive patches "
+                          "via illusionyy's ps-patch-system that can unlock higher resolutions",
+            "orbit-play-ps5": "Remote Play helper for jailbroken PS5s (requires PC app)",
+            "BackPork": "Lets you sideload system libraries into PS5 games",
+        }
+        for name, expected in labels:
+            with self.subTest(name=name):
+                self.assertEqual(derive_category(name, descriptions.get(name, "")), expected)
+
+    def test_category_rules_reject_lookalike_words(self):
+        self.assertEqual(derive_category("ps5-service-manager", ""), "Utilities & Tools")
+        self.assertEqual(derive_category("ps5-device-info", ""), "Utilities & Tools")
+        self.assertEqual(derive_category("hudson-tool", ""), "Utilities & Tools")
+        self.assertEqual(derive_category("ps5-config-sync",
+                                         "Saves your controller settings to USB"),
+                         "Utilities & Tools")
+        self.assertEqual(derive_category("ps5-save-mounter",
+                                         "Save mounter for jailbroken PS5"),
+                         "Files & Saves")
 
 
 class IdsAndFilenames(unittest.TestCase):
@@ -704,6 +832,37 @@ class FailurePath(unittest.TestCase):
             kept = document["payloads"][0]
             self.assertEqual(kept["filename"], "tool.elf")
             self.assertEqual(kept["url"], "https://example/tool.elf")
+
+    def test_carry_over_refreshes_category_under_current_rules(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            settings = write(root, additional=["https://github.com/Alpha/Tool"])
+            settings.catalogue_file.write_text(json.dumps({"name": "x", "payloads": [
+                {"id": "tool", "source": "https://github.com/alpha/tool", "name": "ftpsrv",
+                 "filename": "ftpsrv.elf", "url": "https://example/tool.elf",
+                 "version": "v1.0", "checksum": "a" * 64, "category": "Utilities & Tools"}]}))
+            slot_map = slots(settings)
+            facts = {"https://github.com/alpha/tool":
+                     fact("https://github.com/Alpha/Tool", reason="no release found")}
+            document, counters = build(settings, slot_map, facts)
+        self.assertEqual(counters["carried"], 1)
+        self.assertEqual(document["payloads"][0]["category"], "Networking & Servers")
+
+    def test_carry_over_takes_the_manual_category_override(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            settings = write(root, additional=["https://github.com/Alpha/Tool"],
+                             manual='["https://github.com/Alpha/Tool"]\ncategory = "Games"\n')
+            settings.catalogue_file.write_text(json.dumps({"name": "x", "payloads": [
+                {"id": "tool", "source": "https://github.com/alpha/tool", "name": "ftpsrv",
+                 "filename": "ftpsrv.elf", "url": "https://example/tool.elf",
+                 "version": "v1.0", "checksum": "a" * 64, "category": "Utilities & Tools"}]}))
+            slot_map, _ = quiet(lambda: slots(settings))
+            facts = {"https://github.com/alpha/tool":
+                     fact("https://github.com/Alpha/Tool", reason="no release found")}
+            document, counters = build(settings, slot_map, facts)
+        self.assertEqual(counters["carried"], 1)
+        self.assertEqual(document["payloads"][0]["category"], "Games")
 
     def test_never_resolved_record_stays_out_of_the_artifact(self):
         with TemporaryDirectory() as tmp:
