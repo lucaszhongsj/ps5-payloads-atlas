@@ -103,6 +103,10 @@ skip = true
 ["https://github.com/pLabs5/pLinux5-NG"]
 asset_pattern = '^pLinux5-NG\.elf$'
 
+# publishes only pre-releases; every build is a working payload, so keep watching them
+["https://github.com/prastegar/netblocker"]
+track_prerelease = true
+
 # repo deleted (GitHub 404)
 ["https://github.com/ps5-payload-dev/ftpsrv"]
 asset_pattern = '^ftpsrv-ps5\.elf$'
