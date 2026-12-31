@@ -51,7 +51,7 @@ jobs:
           ref: main
       - uses: actions/setup-python@v7
         with:
-          python-version: '3.x'
+          python-version: '3.12'
       - name: Install icon dependencies
         run: python -m pip install --quiet 'Pillow>=10,<12'
       # Keep known slot -> canonical repo mappings across runs so a slot that
