@@ -1,6 +1,6 @@
 """The catalogue pipeline — one module, sections in pipeline order.
 
-    identity → transport → harvest → sources → collect → releases → build → render → mirror → site
+    identity → transport → harvest → sources → collect → releases → build → icons → render → mirror → site
 
     sources/ contracts + mirror snapshots
         |  collect             refresh the mirror snapshots  (network)
@@ -9,11 +9,12 @@
         |  observe            watch each repo's latest release (network)
         v
     build                   shape into the client catalogue  (pure)
+        |  fill_icons         one owner avatar per owner        (network)
         |  write_readme      the README page                 (pure)
         |  cn_catalogue      the CN proxy view               (pure)
         |  choose_proxy      which proxy the view points at  (network)
         v
-    payloads.json / payloads-cn.json / README.md / _site
+    payloads.json / payloads-cn.json / icons.json / README.md / _site
 
 Every path is derived from one `Settings`, and nothing reads a module-level
 constant. That is the whole point: a test can point `root` at a temp directory
@@ -21,6 +22,8 @@ and run the pipeline end to end without touching the checkout, and without a
 network.
 """
 
+import base64
+import hashlib
 import json
 import os
 import re
@@ -72,6 +75,11 @@ class Settings:
     @property
     def readme_file(self) -> Path:
         return self.root / "README.md"
+
+    @property
+    def icons_file(self) -> Path:
+        """Owner avatars as data URIs, referenced by `icons_url` in the catalogue."""
+        return self.root / "icons.json"
 
     @property
     def cn_catalogue_file(self) -> Path:
@@ -1269,6 +1277,163 @@ def audit_summary(facts: dict[str, dict], layers: list[dict]) -> list[str]:
             lines.append(f"ambiguous asset {fact.get('repo', '')}")
     lines += [f"orphan correction {url}" for url in orphan_corrections(layers)]
     return sorted(lines)
+
+
+# ─── icons: GitHub owner avatars, reused across payloads ─────────────
+# Payload Manager renders a payload's icon from a separate icon catalog named
+# by the top-level `icons_url`; each entry's `icon_key` indexes its `icons`
+# map. This catalogue builds its own catalog rather than borrowing upstream's
+# keys: one avatar fetch per distinct GitHub owner, a content-addressed key
+# per distinct data URI, so every payload of an owner shares one entry and
+# identical avatars never duplicate bytes in icons.json.
+ICON_URI_LIMIT = 12_288        # Payload Manager rejects a data URI this long or longer
+ICON_CATALOG_LIMIT = 4 * 1024 * 1024
+ICON_KEY_LIMIT = 4_096         # Payload Manager's ceiling on unique keys
+ICON_SIZES = (64, 48, 32)      # first size whose data URI fits the per-icon limit
+ICON_TYPES = ("image/png", "image/jpeg")
+GITHUB_OWNER = re.compile(r"^https?://github\.com/([^/]+)/", re.IGNORECASE)
+
+
+def http_get_bytes(url: str, timeout: int = 30) -> tuple[bytes, str]:
+    """GET raw bytes, retrying transport blips and 5xx; returns (body, media type)."""
+    request = urllib.request.Request(url, headers={"User-Agent": "ps5-payloads-atlas/1.0"})
+    for attempt in range(1, HTTP_ATTEMPTS + 1):
+        try:
+            with urllib.request.urlopen(request, timeout=timeout) as response:
+                content_type = (response.headers.get("Content-Type") or "")
+                content_type = content_type.split(";", 1)[0].strip().lower()
+                return response.read(), content_type
+        except urllib.error.HTTPError as e:
+            if e.code < 500 or attempt == HTTP_ATTEMPTS:
+                raise
+        except Exception:
+            if attempt == HTTP_ATTEMPTS:
+                raise
+    raise AssertionError("unreachable")
+
+
+def avatar_data_uri(owner: str, get=http_get_bytes) -> str | None:
+    """GitHub owner avatar as an allowlisted data URI below the size ceiling.
+
+    Tries ICON_SIZES from largest to smallest and keeps the first URI shorter
+    than ICON_URI_LIMIT. Returns None when the response is not a PNG/JPEG or
+    no size fits; a transport error is raised for the caller to skip the owner.
+    """
+    for size in ICON_SIZES:
+        raw, content_type = get(f"https://github.com/{owner}.png?size={size}")
+        if content_type not in ICON_TYPES:
+            return None
+        encoded = base64.b64encode(raw).decode("ascii")
+        uri = f"data:{content_type};base64,{encoded}"
+        if len(uri) < ICON_URI_LIMIT:
+            return uri
+    return None
+
+
+def owner_avatars(owners: list[str], fetch=avatar_data_uri) -> dict[str, str]:
+    """{owner: data URI} for every distinct owner that yields an avatar.
+
+    Each owner is fetched once, concurrently, in sorted order, so the log and
+    the result stay deterministic. A failed or unusable owner is skipped and
+    named in the log; a missing icon never blocks the catalogue.
+    """
+    if not owners:
+        return {}
+    owners = sorted(set(owners))
+    results: dict[str, str] = {}
+    with ThreadPoolExecutor(max_workers=min(FETCH_WORKERS, len(owners))) as pool:
+        futures = {owner: pool.submit(fetch, owner) for owner in owners}
+        for owner in owners:
+            try:
+                uri = futures[owner].result()
+            except Exception as exc:
+                print(f"  icon {owner}: fetch failed ({exc}); skipped")
+                continue
+            if uri:
+                results[owner] = uri
+            else:
+                print(f"  icon {owner}: no avatar within limits; skipped")
+    return results
+
+
+def icons_json_text(icons: dict[str, str]) -> str:
+    """Canonical icons.json text; its hash versions icons_url to bust caches."""
+    return json.dumps({"icons": dict(sorted(icons.items()))}, indent=2, ensure_ascii=False) + "\n"
+
+
+def icon_catalog_url(icons: dict[str, str]) -> str:
+    """Relative icons catalog URL, versioned by content so updates are noticed."""
+    version = hashlib.sha256(icons_json_text(icons).encode("utf-8")).hexdigest()[:12]
+    return f"icons.json?v={version}"
+
+
+def fill_icons(document: dict, fetch=avatar_data_uri) -> tuple[dict, dict[str, str]]:
+    """Attach icons to a catalogue document without mutating it.
+
+    Returns (updated document, icons catalog). Every payload from a GitHub
+    repository gets the icon of its owner; non-GitHub sources keep none. An
+    icon is keyed by the SHA-256 of its data URI, so payloads of one owner
+    share one entry and different owners with the same avatar share too. When
+    at least one icon exists the document gets a content-versioned icons_url.
+    """
+    payloads, owners = [], []
+    for original in document.get("payloads", []):
+        payload = dict(original)
+        payload.pop("icon_key", None)
+        match = GITHUB_OWNER.match(payload.get("source") or "")
+        if match:
+            owner = match.group(1).lower()
+            if owner not in owners:
+                owners.append(owner)
+        payloads.append(payload)
+    uris = owner_avatars(sorted(owners), fetch)
+    icons: dict[str, str] = {}
+    for payload in payloads:
+        match = GITHUB_OWNER.match(payload.get("source") or "")
+        uri = uris.get(match.group(1).lower()) if match else None
+        if not uri:
+            continue
+        key = hashlib.sha256(uri.encode("ascii")).hexdigest()
+        icons[key] = uri
+        payload["icon_key"] = key
+    icons = dict(sorted(icons.items()))
+    if len(icons) > ICON_KEY_LIMIT:
+        sys.exit(f"error: {len(icons)} icon keys exceed Payload Manager's limit of {ICON_KEY_LIMIT}")
+    updated: dict = {}
+    for field, value in document.items():
+        if field == "icons_url":
+            continue
+        if field == "payloads":
+            if icons:
+                updated["icons_url"] = icon_catalog_url(icons)
+            updated["payloads"] = payloads
+        else:
+            updated[field] = value
+    if icons and "icons_url" not in updated:
+        updated["icons_url"] = icon_catalog_url(icons)
+    return updated, icons
+
+
+def refresh_icons(settings: Settings, fetch=avatar_data_uri) -> None:
+    """Stage icon fill: read payloads.json, write icons.json and re-attach keys."""
+    try:
+        document = json.loads(settings.catalogue_file.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        sys.exit(f"error: icons needs a readable {settings.catalogue_file.name}: {exc}")
+    updated, icons = fill_icons(document, fetch)
+    text = icons_json_text(icons)
+    if len(text.encode("utf-8")) >= ICON_CATALOG_LIMIT:
+        sys.exit(f"error: icons.json is {len(text.encode('utf-8'))} bytes, over "
+                 f"Payload Manager's {ICON_CATALOG_LIMIT}-byte catalog limit")
+    path = settings.icons_file
+    previous = path.read_text(encoding="utf-8") if path.exists() else None
+    if previous != text:
+        atomic_write_json(path, {"icons": icons})
+    atomic_write_json(settings.catalogue_file, updated)
+    with_icon = sum(1 for payload in updated["payloads"] if payload.get("icon_key"))
+    print(f"{path.name}: {'updated' if previous != text else 'unchanged'} "
+          f"({len(icons)} icons, {with_icon}/{len(updated['payloads'])} payloads); "
+          f"{settings.catalogue_file.name}: {len(updated['payloads'])} records")
 
 
 # ─── render: the README page ─────────────────────────────────────────

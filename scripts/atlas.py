@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""The atlas pipeline behind one entry point — five stages, one command each.
+"""The atlas pipeline behind one entry point — six stages, one command each.
 
     python scripts/atlas.py check              # local self-test: all the steps above minus the network
     python scripts/atlas.py collect [--force]   # refresh mirror snapshots (network)
     python scripts/atlas.py build [--offline]   # observe + shape the catalogue (network)
+    python scripts/atlas.py icons               # attach GitHub owner avatar icons (network)
     python scripts/atlas.py render              # refresh the README page (idempotent)
     python scripts/atlas.py mirror              # pick a live proxy, refresh payloads-cn.json (network)
     python scripts/atlas.py site                # package _site/ for Pages (needs GH_TOKEN)
@@ -69,13 +70,18 @@ def cmd_build(settings: Settings, argv: list[str]) -> None:
         print(f"::warning::{len(audit)} audit item(s) need a look: {'; '.join(audit)}")
 
 
+def cmd_icons(settings: Settings, argv: list[str]) -> None:
+    """Stage 3 — fetch one GitHub owner avatar per owner, fill icon_key entries."""
+    catalog.refresh_icons(settings)
+
+
 def cmd_render(settings: Settings, argv: list[str]) -> None:
-    """Stage 3 — refresh the generated blocks in README.md. Always idempotent."""
+    """Stage 4 — refresh the generated blocks in README.md. Always idempotent."""
     catalog.render_readme(settings)
 
 
 def cmd_mirror(settings: Settings, argv: list[str]) -> None:
-    """Stage 4 — probe the proxy candidates, then write the CN view.
+    """Stage 5 — probe the proxy candidates, then write the CN view.
 
     A proxy that answers now may be dead in six hours, so the published file
     names the one that answered during this run rather than a fixed host. When
@@ -97,7 +103,7 @@ def cmd_mirror(settings: Settings, argv: list[str]) -> None:
 
 
 def cmd_site(settings: Settings, argv: list[str]) -> None:
-    """Stage 5 — package `_site/` for Pages: the rendered README plus both catalogues."""
+    """Stage 6 — package `_site/` for Pages: the rendered README, catalogues and icons."""
     token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
     if not token:
         sys.exit("error: site needs GH_TOKEN (the markdown API is authenticated)")
@@ -110,6 +116,9 @@ def cmd_site(settings: Settings, argv: list[str]) -> None:
         (settings.site_dir / settings.cn_catalogue_file.name).write_bytes(
             settings.cn_catalogue_file.read_bytes())
         packed += f" + {settings.cn_catalogue_file.name}"
+    if settings.icons_file.exists():
+        (settings.site_dir / settings.icons_file.name).write_bytes(settings.icons_file.read_bytes())
+        packed += f" + {settings.icons_file.name}"
     print(f"Packed {settings.site_dir.name}/: {packed}")
 
 
@@ -141,7 +150,7 @@ def cmd_check(settings: Settings, argv: list[str]) -> None:
     print("check: all green")
 
 
-COMMANDS = {"collect": cmd_collect, "build": cmd_build,
+COMMANDS = {"collect": cmd_collect, "build": cmd_build, "icons": cmd_icons,
             "render": cmd_render, "mirror": cmd_mirror, "site": cmd_site,
             "check": cmd_check}
 

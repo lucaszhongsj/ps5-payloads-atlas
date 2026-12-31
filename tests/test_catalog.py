@@ -6,7 +6,9 @@ merging, collect, releases, build, failure paths, render, site packaging, the
 CLI, and the end-to-end pipeline.
 """
 
+import base64
 import contextlib
+import hashlib
 import io
 import json
 import os
@@ -893,6 +895,117 @@ class FailurePath(unittest.TestCase):
             self.assertEqual(counters["carried"], 0)
 
 
+# ─── icons: owner avatars ────────────────────────────────────────────
+
+class Icons(unittest.TestCase):
+    URI_A = "data:image/png;base64,QUFB"
+    URI_B = "data:image/png;base64,QkJC"
+
+    def doc(self):
+        return {"name": "atlas", "payloads": [
+            {"id": "one", "source": "https://github.com/Owner/one"},
+            {"id": "two", "source": "https://github.com/owner/two"},
+            {"id": "three", "source": "https://github.com/other/three"},
+            {"id": "four", "source": "https://codeberg.org/someone/four"},
+        ]}
+
+    def test_one_fetch_per_owner_and_owners_payloads_share_one_entry(self):
+        calls = []
+
+        def fetch(owner):
+            calls.append(owner)
+            return self.URI_A if owner == "owner" else self.URI_B
+
+        updated, icons = catalog.fill_icons(self.doc(), fetch)
+        self.assertEqual(sorted(calls), ["other", "owner"])
+        by_id = {p["id"]: p for p in updated["payloads"]}
+        key_a = hashlib.sha256(self.URI_A.encode()).hexdigest()
+        self.assertEqual(by_id["one"]["icon_key"], key_a)
+        self.assertEqual(by_id["two"]["icon_key"], key_a)
+        self.assertNotEqual(by_id["three"]["icon_key"], key_a)
+        self.assertNotIn("icon_key", by_id["four"])
+        self.assertEqual(icons[key_a], self.URI_A)
+        self.assertEqual(len(icons), 2)
+        self.assertTrue(updated["icons_url"].startswith("icons.json?v="))
+
+    def test_identical_avatar_bytes_share_one_catalog_entry(self):
+        updated, icons = catalog.fill_icons(self.doc(), lambda owner: self.URI_A)
+        self.assertEqual(len(icons), 1)
+        keys = {p["icon_key"] for p in updated["payloads"] if "icon_key" in p}
+        self.assertEqual(len(keys), 1)
+
+    def test_failed_or_unusable_owner_is_skipped_without_blocking(self):
+        def fetch(owner):
+            if owner == "owner":
+                raise OSError("boom")
+            return None
+
+        (updated, icons), printed = quiet(lambda: catalog.fill_icons(self.doc(), fetch))
+        self.assertEqual(icons, {})
+        self.assertNotIn("icons_url", updated)
+        self.assertTrue(all("icon_key" not in p for p in updated["payloads"]))
+        self.assertIn("owner", printed)
+        self.assertIn("other", printed)
+
+    def test_fill_replaces_stale_keys_without_mutating_input(self):
+        document = self.doc()
+        document["payloads"][0]["icon_key"] = "stale"
+        document["icons_url"] = "icons.json?v=old"
+        updated, _ = catalog.fill_icons(document, lambda owner: self.URI_B)
+        self.assertEqual(list(updated), ["name", "icons_url", "payloads"])
+        self.assertNotEqual(updated["icons_url"], "icons.json?v=old")
+        self.assertNotIn("icon_key", updated["payloads"][3])
+        self.assertEqual(document["payloads"][0]["icon_key"], "stale")
+
+    def test_no_icons_omits_stale_icons_url(self):
+        document = {"name": "atlas", "icons_url": "icons.json?v=old",
+                    "payloads": [{"id": "x", "source": "https://codeberg.org/a/b"}]}
+        updated, icons = catalog.fill_icons(document, lambda owner: self.URI_A)
+        self.assertEqual(icons, {})
+        self.assertNotIn("icons_url", updated)
+
+    def test_avatar_uri_tries_smaller_sizes_until_one_fits(self):
+        calls = []
+
+        def get(url):
+            calls.append(url)
+            if url.endswith("size=64"):
+                return b"x" * 10_000, "image/png"
+            return b"ok", "image/png"
+
+        uri = catalog.avatar_data_uri("owner", get)
+        self.assertEqual(uri, "data:image/png;base64," + base64.b64encode(b"ok").decode())
+        self.assertEqual(len(calls), 2)
+        self.assertTrue(calls[0].endswith("/owner.png?size=64"))
+        self.assertTrue(calls[1].endswith("?size=48"))
+
+    def test_avatar_uri_rejects_non_image_response(self):
+        self.assertIsNone(catalog.avatar_data_uri("owner", lambda url: (b"<html>", "text/html")))
+
+    def test_refresh_icons_writes_catalog_and_is_idempotent(self):
+        with TemporaryDirectory() as tmp:
+            settings = Settings(root=Path(tmp))
+            settings.catalogue_file.write_text(json.dumps({"name": "atlas", "payloads": [
+                {"id": "one", "source": "https://github.com/a/one"},
+                {"id": "two", "source": "https://github.com/b/two"}]}), encoding="utf-8")
+            fetch = lambda owner: self.URI_A if owner == "a" else self.URI_B
+
+            _, printed = quiet(lambda: catalog.refresh_icons(settings, fetch))
+            icons_text = settings.icons_file.read_text(encoding="utf-8")
+            document = json.loads(settings.catalogue_file.read_text(encoding="utf-8"))
+            self.assertEqual(len(json.loads(icons_text)["icons"]), 2)
+            version = hashlib.sha256(icons_text.encode()).hexdigest()[:12]
+            self.assertEqual(document["icons_url"], f"icons.json?v={version}")
+            self.assertEqual([p["icon_key"] for p in document["payloads"]],
+                             [hashlib.sha256(self.URI_A.encode()).hexdigest(),
+                              hashlib.sha256(self.URI_B.encode()).hexdigest()])
+            self.assertIn("2 icons, 2/2 payloads", printed)
+
+            _, printed_again = quiet(lambda: catalog.refresh_icons(settings, fetch))
+            self.assertIn("unchanged", printed_again)
+            self.assertEqual(settings.icons_file.read_text(encoding="utf-8"), icons_text)
+
+
 # ─── render ──────────────────────────────────────────────────────────
 
 class Table(unittest.TestCase):
@@ -952,6 +1065,18 @@ class SitePackaging(unittest.TestCase):
                 quiet(lambda: atlas.cmd_site(settings, []))
             self.assertTrue((settings.site_dir / "payloads.json").exists())
             self.assertTrue((settings.site_dir / "payloads-cn.json").exists())
+
+    def test_site_packs_icons_file_when_present(self):
+        with TemporaryDirectory() as tmp:
+            settings = Settings(root=Path(tmp))
+            settings.readme_file.write_text("# Atlas\n", encoding="utf-8")
+            settings.catalogue_file.write_text('{"name": "x", "payloads": []}', encoding="utf-8")
+            settings.icons_file.write_text('{"icons": {}}', encoding="utf-8")
+            with mock.patch.object(catalog, "render_markdown", return_value="<h1>Atlas</h1>"), \
+                    mock.patch.dict(os.environ, {"GH_TOKEN": "test"}):
+                quiet(lambda: atlas.cmd_site(settings, []))
+            self.assertEqual((settings.site_dir / "icons.json").read_text(encoding="utf-8"),
+                             '{"icons": {}}')
 
 
 # ─── CN proxy view ──────────────────────────────────────────────────

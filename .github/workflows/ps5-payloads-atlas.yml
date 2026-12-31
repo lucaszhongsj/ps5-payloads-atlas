@@ -4,9 +4,10 @@ name: ps5-payloads-atlas
 # work is done twice:
 #   collect  upstream lists → sources/mirror/*.json (writes the sources/mirror/*.json only)
 #   build    sources/ → payloads.json               (observes release state over the network)
+#   icons    payloads.json → icons.json + icon_key  (fetches GitHub owner avatars over the network)
 #   render   payloads.json → the README `Payloads` table
 #   mirror   payloads.json → payloads-cn.json (probes a live proxy over the network)
-#   site     README.md, payloads.json & payloads-cn.json → _site/ → Pages
+#   site     README.md, payloads.json, payloads-cn.json & icons.json → _site/ → Pages
 on:
   schedule:
     - cron: '15 */6 * * *' # every 6 hours. ( 08:15 / 14:15 / 20:15 / 02:15 in UTC+8 )
@@ -66,16 +67,20 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/atlas.py build
 
-      # 3) Render: a pure view; the README moves only when payloads.json did.
+      # 3) Icons: one GitHub owner avatar per owner, reused as data URIs in icons.json.
+      - name: Fill payload icons
+        run: python scripts/atlas.py icons
+
+      # 4) Render: a pure view; the README moves only when payloads.json did.
       - name: Render README `Payloads`
         run: python scripts/atlas.py render
 
-      # 4) Mirror: probe the proxy candidates before trusting one. A dead or
+      # 5) Mirror: probe the proxy candidates before trusting one. A dead or
       #    redirecting proxy is skipped, so the file names a host that answered.
       - name: Refresh CN proxy view
         run: python scripts/atlas.py mirror
 
-      # 5) Commit + Push: rebuild the generated commit on the current main tip.
+      # 6) Commit + Push: rebuild the generated commit on the current main tip.
       #    These files are full snapshots, not diffs, so rebasing the old commit
       #    would fight with the previous auto-commit. Overwrite, never merge.
       - name: Commit and push changes
@@ -91,6 +96,9 @@ jobs:
           git add -A -- payloads.json README.md sources/
           if [ -e payloads-cn.json ]; then
             git add -A -- payloads-cn.json
+          fi
+          if [ -e icons.json ]; then
+            git add -A -- icons.json
           fi
           if git diff --cached --quiet; then
             echo "No changes to publish"
@@ -124,6 +132,9 @@ jobs:
             if [ -e payloads-cn.json ]; then
               git add -A -- payloads-cn.json
             fi
+            if [ -e icons.json ]; then
+              git add -A -- icons.json
+            fi
             if git diff --cached --quiet; then
               echo "No changes to publish on current main"
               exit 0
@@ -139,7 +150,7 @@ jobs:
           echo "::error::Could not push after 3 attempts"
           exit 1
 
-      # 6) Package + publish. The worktree already holds the pushed content, so the Pages deployment needs no second checkout or runner.
+      # 7) Package + publish. The worktree already holds the pushed content, so the Pages deployment needs no second checkout or runner.
       - name: Package site
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
