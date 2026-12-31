@@ -2,19 +2,6 @@
   "name": "lucaszhongsj/ps5-payloads-atlas (CN proxy)",
   "payloads": [
     {
-      "id": "007-first-light-ps5",
-      "name": "007-First-Light-PS5",
-      "filename": "bond-server-0.4.1.elf",
-      "url": "https://gh-proxy.com/https://github.com/theghostonline1/007-First-Light-PS5/releases/download/v0.4.2/bond-server-0.4.1.elf",
-      "source": "https://github.com/theghostonline1/007-first-light-ps5",
-      "author": "theghostonline",
-      "description": "007 First Light online on a jailbroken PS5, with the whole backend inside the payload. No PC needed.",
-      "version": "v0.4.2",
-      "category": "Utilities & Tools",
-      "checksum": "0bc2ba558cc7adfb2d0bd69e268c12125bacb3d2cfe9c7722e01d54da5eca60a",
-      "last_update": "2026-12-28T01:00:18+08:00"
-    },
-    {
       "id": "anypad-ps5",
       "name": "Any-Pad-ps5",
       "filename": "anypad-ps5-0.9.5-beta.elf",
@@ -576,14 +563,14 @@
     {
       "id": "kstuff-ng-p2k",
       "name": "kstuff-ng-p2k",
-      "filename": "kstuff-ng-p2k.elf",
-      "url": "https://gh-proxy.com/https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff.elf",
+      "filename": "kstuff-ng-p2k-1.06.4.elf",
+      "url": "https://gh-proxy.com/https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff-ng-p2k-1.06.4.elf",
       "source": "https://github.com/pharaoh2k/kstuff-ng-p2k",
       "author": "pharaoh2k",
       "description": "",
       "version": "v1.06-p2k.4",
       "category": "System & Jailbreak",
-      "checksum": "0e1b1097e49b51db41ab5c0ecfa62b7b36c64f1e89eca4a83be5c038034e3b31",
+      "checksum": "641ddeeef7ba2db8627874e73d2392121690eeed76d84ee203a7d26092cd6838",
       "last_update": "2026-12-31T11:48:14+08:00"
     },
     {
@@ -715,19 +702,6 @@
       "category": "Utilities & Tools",
       "checksum": "6033b233b5b8441f4a4271b20333e58251f8c58d8dc4fd4ec557cfc9ce0ba15b",
       "last_update": "2026-12-25T10:41:53+08:00"
-    },
-    {
-      "id": "nuvio-ps5",
-      "name": "Nuvio-PS5",
-      "filename": "nuvio-ps5.elf",
-      "url": "https://gh-proxy.com/https://github.com/theghostonline1/Nuvio-PS5/releases/download/v1.9.2/nuvio-ps5.elf",
-      "source": "https://github.com/theghostonline1/nuvio-ps5",
-      "author": "theghostonline",
-      "description": "Nuvio as a PS5 app, with a native 4K HDR player built for the console's own video hardware.",
-      "version": "v1.9.2",
-      "category": "Utilities & Tools",
-      "checksum": "68303080b5054a6c3c4dd983c95a75ea99fac23864c76834fdcd6ad350b2f3d0",
-      "last_update": "2026-12-28T00:49:22+08:00"
     },
     {
       "id": "omnipad-ps5",
@@ -1018,28 +992,28 @@
     {
       "id": "ps5-cleanup",
       "name": "PS5-Cleanup",
-      "filename": "ps5cleanup_v1.9.elf",
-      "url": "https://gh-proxy.com/https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/ps5cleanup_v1.9.elf",
+      "filename": "ps5cleanup_v2.0.elf",
+      "url": "https://gh-proxy.com/https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v2.0/ps5cleanup_v2.0.elf",
       "source": "https://github.com/xxbneutzernamexx/ps5-cleanup",
       "author": "xXBneutzerNameXx",
       "description": "Clean up a jailbroken PS5 like new, no reinstall.",
-      "version": "v1.9",
+      "version": "v2.0",
       "category": "Utilities & Tools",
-      "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
-      "last_update": "2026-12-24T01:23:52+08:00"
+      "checksum": "de7a7ba7d8ca40ddbb5da025023ae659acf7b33e5bcc019642bdbd511aa83369",
+      "last_update": "2026-12-31T20:07:11+08:00"
     },
     {
       "id": "ps5-control-hub",
       "name": "PS5-Control-Hub",
-      "filename": "ps5-control-hub-v026.elf",
-      "url": "https://gh-proxy.com/https://github.com/coru182/PS5-Control-Hub/releases/download/v0.26/ps5-control-hub-v026.elf",
+      "filename": "ps5-control-hub-v028.elf",
+      "url": "https://gh-proxy.com/https://github.com/coru182/PS5-Control-Hub/releases/download/v0.28/ps5-control-hub-v028.elf",
       "source": "https://github.com/coru182/ps5-control-hub",
       "author": "coru182",
       "description": "Mouse and keyboard support for unsupported PS5 games",
-      "version": "v0.26",
+      "version": "v0.28",
       "category": "Utilities & Tools",
-      "checksum": "71020a48f5b58fd8d718db49d17549ac036fcf8f66a92107c8d61f3f521307a1",
-      "last_update": "2026-12-13T12:21:40+08:00"
+      "checksum": "c08d125d13dd8a2b5e698dd9cb74b0bee207d922f9b0bf4a5eca9802cbee87ca",
+      "last_update": "2026-12-31T20:25:35+08:00"
     },
     {
       "id": "ps5-date-time-sync",
@@ -1172,19 +1146,6 @@
       "last_update": "2026-10-02T14:39:43+08:00"
     },
     {
-      "id": "ps5-game-updater",
-      "name": "PS5-Game-Updater",
-      "filename": "game-updater.elf",
-      "url": "https://gh-proxy.com/https://github.com/theghostonline1/PS5-Game-Updater/releases/download/v1.1.2/game-updater.elf",
-      "source": "https://github.com/theghostonline1/ps5-game-updater",
-      "author": "theghostonline",
-      "description": "Update your installed PS5 games in a few taps, on the console. Finds the newest official update for each game and installs it, and applies a backport when an update needs a newer firmware than yours. No PC needed.",
-      "version": "v1.1.2",
-      "category": "Utilities & Tools",
-      "checksum": "3a21c41c901c29536e3e1a303861f8d4000c76957f52ea482eff8220d125759c",
-      "last_update": "2026-12-12T16:47:41+08:00"
-    },
-    {
       "id": "ps5-hass-payload",
       "name": "ps5-hass-payload",
       "filename": "ps5-hass.elf",
@@ -1300,19 +1261,6 @@
       "category": "Utilities & Tools",
       "checksum": "b58684ee7e72b81f8da25c0c2ed80276c3f07bfab84722df306085463e48b302",
       "last_update": "2026-12-10T22:34:18+08:00"
-    },
-    {
-      "id": "ps5-lz4-compression",
-      "name": "PS5-LZ4-Compression",
-      "filename": "lz4-compression.elf",
-      "url": "https://gh-proxy.com/https://github.com/theghostonline1/PS5-LZ4-Compression/releases/download/v1.6.6/lz4-compression.elf",
-      "source": "https://github.com/theghostonline1/ps5-lz4-compression",
-      "author": "theghostonline",
-      "description": "Shrink PS5 games on the console itself with LZ4 asset packs and .ffpfsc compression.",
-      "version": "v1.6.6",
-      "category": "Utilities & Tools",
-      "checksum": "d4c19c5711b996d1901b72714b8026dbd57c3538e346655289cfb6fd7ddfca1e",
-      "last_update": "2026-12-28T00:43:48+08:00"
     },
     {
       "id": "ps5-mcp",
@@ -1447,15 +1395,28 @@
     {
       "id": "ps5-playtime-tracker",
       "name": "ps5-playtime-tracker",
-      "filename": "gowithme.club_v1.6.1.elf",
-      "url": "https://gh-proxy.com/https://github.com/gowithme-club/ps5-playtime-tracker/releases/download/v1.6.1/gowithme.club_v1.6.1.elf",
+      "filename": "gowithme.club_v1.7.0.elf",
+      "url": "https://gh-proxy.com/https://github.com/gowithme-club/ps5-playtime-tracker/releases/download/v1.7.0/gowithme.club_v1.7.0.elf",
       "source": "https://github.com/gowithme-club/ps5-playtime-tracker",
       "author": "gowithme-club",
-      "description": "PS5 playtime and trophy tracker for jailbroken consoles: hours played, sessions and trophies in PS5 and PS4 games, synced to your gowithme.club profile. No PSN required.",
-      "version": "v1.6.1",
+      "description": "PS5 playtime and trophy tracker for jailbroken consoles: hours played and sessions in PS5, PS4 and homebrew games, plus trophies, synced to your gowithme.club profile. No PSN required.",
+      "version": "v1.7.0",
       "category": "Utilities & Tools",
-      "checksum": "e79de09de9911680932c90ede56c2c5a652b69c07f8c3f6dd73a62bc27dec1dc",
-      "last_update": "2026-12-23T22:51:08+08:00"
+      "checksum": "de9b447dd5fc93e55e06849bc0b9257c94a3a79a1d78e105d84e6c00307ce4d2",
+      "last_update": "2026-12-31T20:22:22+08:00"
+    },
+    {
+      "id": "ps5-questlamp",
+      "name": "ps5-questLamp",
+      "filename": "questlamp-v1.00.elf",
+      "url": "https://gh-proxy.com/https://github.com/RDX-Sci01/ps5-questLamp/releases/download/questLamp-stable/questLamp-v1.00.elf",
+      "source": "https://github.com/rdx-sci01/ps5-questlamp",
+      "author": "rdx-sci01",
+      "description": "A native PlayStation 5 game information and statistics overlay",
+      "version": "questLamp-stable",
+      "category": "Utilities & Tools",
+      "checksum": "1fde4bfe2cba7282cb29e911aa86b58d223d887635f04491b9237235b297ee48",
+      "last_update": "2026-12-31T21:25:43+08:00"
     },
     {
       "id": "ps5-signal",
