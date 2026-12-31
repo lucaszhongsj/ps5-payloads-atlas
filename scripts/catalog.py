@@ -9,7 +9,7 @@
         |  observe            watch each repo's latest release (network)
         v
     build                   shape into the client catalogue  (pure)
-        |  fill_icons         one owner avatar per owner        (network)
+        |  fill_icons         one repo icon or owner avatar per payload (network)
         |  write_readme      the README page                 (pure)
         |  cn_catalogue      the CN proxy view               (pure)
         |  choose_proxy      which proxy the view points at  (network)
@@ -24,6 +24,7 @@ network.
 
 import base64
 import hashlib
+import io
 import json
 import os
 import re
@@ -1315,19 +1316,23 @@ def audit_summary(facts: dict[str, dict], layers: list[dict]) -> list[str]:
     return sorted(lines)
 
 
-# ─── icons: GitHub owner avatars, reused across payloads ─────────────
+# ─── icons: repo-bundled icons or owner avatars ──────────────────────
 # Payload Manager renders a payload's icon from a separate icon catalog named
 # by the top-level `icons_url`; each entry's `icon_key` indexes its `icons`
-# map. This catalogue builds its own catalog rather than borrowing upstream's
-# keys: one avatar fetch per distinct GitHub owner, a content-addressed key
-# per distinct data URI, so every payload of an owner shares one entry and
-# identical avatars never duplicate bytes in icons.json.
-ICON_URI_LIMIT = 12_288        # Payload Manager rejects a data URI this long or longer
+# map. Following the upstream mirror, a repository's bundled icon file comes
+# first and the GitHub owner avatar is the fallback. Every image is converted
+# to a compact PS5 WebKit-compatible data URI with a content-addressed key, so
+# identical images never duplicate bytes in icons.json.
+ICON_URI_LIMIT = 12_000        # upstream's safe ceiling for the 12KB backend buffer
 ICON_CATALOG_LIMIT = 4 * 1024 * 1024
 ICON_KEY_LIMIT = 4_096         # Payload Manager's ceiling on unique keys
-ICON_SIZES = (64, 48, 32)      # first size whose data URI fits the per-icon limit
-ICON_TYPES = ("image/png", "image/jpeg")
-GITHUB_OWNER = re.compile(r"^https?://github\.com/([^/]+)/", re.IGNORECASE)
+ICON_DIMENSIONS = (128, 96, 80, 64, 48)
+ICON_PATHS = (
+    "assets/icon0.png", "assets/icon.png", "icon0.png", "icon.png",
+    "assets/logo.png", "logo.png",
+)
+GITHUB_OWNER = re.compile(r"^https?://github\.com/([^/]+)/([^/]+)/?", re.IGNORECASE)
+GITHUB_USERNAME = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9]|-(?=[A-Za-z0-9])){0,38}$")
 
 
 def http_get_bytes(url: str, timeout: int = 30) -> tuple[bytes, str]:
@@ -1348,47 +1353,154 @@ def http_get_bytes(url: str, timeout: int = 30) -> tuple[bytes, str]:
     raise AssertionError("unreachable")
 
 
-def avatar_data_uri(owner: str, get=http_get_bytes) -> str | None:
-    """GitHub owner avatar as an allowlisted data URI below the size ceiling.
+def resolve_icon_source(source: str) -> str:
+    """Normalize @owner, GitHub profile and GitHub blob links to fetchable URLs."""
+    source = source.strip()
+    if source.startswith("data:image/"):
+        return source
+    if source.startswith("@"):
+        return f"https://github.com/{source[1:].strip()}.png"
+    match = re.match(r"^https?://github\.com/([a-zA-Z0-9\-_]+)/?$", source)
+    if match and match.group(1) not in ("features", "marketplace", "explore", "topics", "trending", "collections"):
+        return f"https://github.com/{match.group(1)}.png"
+    match = re.match(r"^https?://github\.com/([^/]+)/([^/]+)/blob/([^/]+)/(.*)$", source)
+    if match:
+        owner, repo, branch, path = match.groups()
+        return f"https://raw.githubusercontent.com/{owner}/{repo}/{branch}/{path}"
+    return source
 
-    Tries ICON_SIZES from largest to smallest and keeps the first URI shorter
-    than ICON_URI_LIMIT. Returns None when the response is not a PNG/JPEG or
-    no size fits; a transport error is raised for the caller to skip the owner.
+
+def suggest_icon_source(source: str, get=http_get_bytes) -> str | None:
+    """First bundled icon in the GitHub repo's main branch, or the owner avatar."""
+    match = GITHUB_OWNER.match(source or "")
+    if not match:
+        return None
+    owner = match.group(1)
+    for path in ICON_PATHS:
+        url = f"https://raw.githubusercontent.com/{match.group(1)}/{match.group(2)}/main/{path}"
+        try:
+            raw, content_type = get(url, timeout=4)
+        except urllib.error.HTTPError as exc:
+            if exc.code == 404:
+                continue
+            return f"https://github.com/{owner}.png"
+        except Exception:
+            return f"https://github.com/{owner.lower()}.png"
+        if raw and content_type != "text/html":
+            return url
+    return f"https://github.com/{owner.lower()}.png"
+
+
+def convert_image_to_data_uri(source: str, get=http_get_bytes) -> str | None:
+    """Fetch an image source and convert it to a PS5 WebKit-compatible data URI.
+
+    Accepts a data URI, URL or local path; cleans SVG, normalizes EXIF and
+    shrinks raster images across ICON_DIMENSIONS with PNG/JPEG fallbacks.
+    Never emits WebP; returns None when the image cannot fit ICON_URI_LIMIT.
     """
-    for size in ICON_SIZES:
-        raw, content_type = get(f"https://github.com/{owner}.png?size={size}")
-        if content_type not in ICON_TYPES:
+    from PIL import Image, ImageOps
+
+    source = resolve_icon_source(source)
+    if not source:
+        return None
+    if source.startswith("data:image/"):
+        header, b64_data = source.split(",", 1)
+        raw, mime = base64.b64decode(b64_data), header.split(";")[0].replace("data:", "").lower()
+    elif source.startswith(("http://", "https://")):
+        try:
+            raw, mime = get(source)
+        except Exception:
             return None
-        encoded = base64.b64encode(raw).decode("ascii")
-        uri = f"data:{content_type};base64,{encoded}"
+    elif os.path.exists(source):
+        with open(source, "rb") as handle:
+            raw, mime = handle.read(), ""
+    else:
+        return None
+
+    stripped = raw.strip()
+    is_svg = ("svg" in mime or
+              (stripped.startswith(b"<?xml") and b"<svg" in stripped[:300]) or
+              stripped.startswith(b"<svg") or b"<svg" in stripped[:200])
+    if is_svg:
+        svg_text = raw.decode("utf-8", errors="ignore")
+        svg_text = re.sub(r"<!--.*?-->", "", svg_text, flags=re.DOTALL)
+        svg_text = re.sub(r"\s+", " ", svg_text).strip()
+        uri = "data:image/svg+xml;base64," + base64.b64encode(svg_text.encode("utf-8")).decode("ascii")
         if len(uri) < ICON_URI_LIMIT:
             return uri
+
+    try:
+        img = Image.open(io.BytesIO(raw))
+        if img.format == "WEBP":
+            return None
+    except Exception:
+        return None
+    try:
+        img = ImageOps.exif_transpose(img)
+    except Exception:
+        pass
+
+    has_alpha = False
+    if img.mode in ("RGBA", "LA") or (img.mode == "P" and "transparency" in img.info):
+        rgba = img.convert("RGBA")
+        if rgba.split()[-1].getextrema()[0] < 250:
+            has_alpha = True
+            img = rgba
+        else:
+            img = rgba.convert("RGB")
+    else:
+        img = img.convert("RGB")
+
+    for dim in ICON_DIMENSIONS:
+        resized = img.copy()
+        resized.thumbnail((dim, dim), Image.Resampling.LANCZOS)
+        candidates: list[str] = []
+        buf = io.BytesIO()
+        resized.save(buf, format="PNG", optimize=True)
+        candidates.append("data:image/png;base64," + base64.b64encode(buf.getvalue()).decode("ascii"))
+        if has_alpha:
+            for colors in (128, 64, 32):
+                buf = io.BytesIO()
+                resized.quantize(colors=colors, method=Image.Quantize.FASTOCTREE).save(buf, format="PNG", optimize=True)
+                candidates.append("data:image/png;base64," + base64.b64encode(buf.getvalue()).decode("ascii"))
+        else:
+            for quality in (85, 80, 75):
+                buf = io.BytesIO()
+                resized.save(buf, format="JPEG", quality=quality, optimize=True)
+                candidates.append("data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode("ascii"))
+            for colors in (128, 64):
+                buf = io.BytesIO()
+                resized.quantize(colors=colors, method=Image.Quantize.FASTOCTREE).save(buf, format="PNG", optimize=True)
+                candidates.append("data:image/png;base64," + base64.b64encode(buf.getvalue()).decode("ascii"))
+        for uri in candidates:
+            if len(uri) < ICON_URI_LIMIT:
+                return uri
     return None
 
 
-def owner_avatars(owners: list[str], fetch=avatar_data_uri) -> dict[str, str]:
-    """{owner: data URI} for every distinct owner that yields an avatar.
+def icon_sources(sources: list[str], fetch=convert_image_to_data_uri) -> dict[str, str]:
+    """{source: data URI} for every distinct icon source that yields an image.
 
-    Each owner is fetched once, concurrently, in sorted order, so the log and
-    the result stay deterministic. A failed or unusable owner is skipped and
+    Each source is fetched once, concurrently, in sorted order, so the log and
+    the result stay deterministic. A failed or unusable source is skipped and
     named in the log; a missing icon never blocks the catalogue.
     """
-    if not owners:
+    if not sources:
         return {}
-    owners = sorted(set(owners))
+    sources = sorted(set(sources))
     results: dict[str, str] = {}
-    with ThreadPoolExecutor(max_workers=min(FETCH_WORKERS, len(owners))) as pool:
-        futures = {owner: pool.submit(fetch, owner) for owner in owners}
-        for owner in owners:
+    with ThreadPoolExecutor(max_workers=min(FETCH_WORKERS, len(sources))) as pool:
+        futures = {source: pool.submit(fetch, source) for source in sources}
+        for source in sources:
             try:
-                uri = futures[owner].result()
+                uri = futures[source].result()
             except Exception as exc:
-                print(f"  icon {owner}: fetch failed ({exc}); skipped")
+                print(f"  icon {source}: fetch failed ({exc}); skipped")
                 continue
             if uri:
-                results[owner] = uri
+                results[source] = uri
             else:
-                print(f"  icon {owner}: no avatar within limits; skipped")
+                print(f"  icon {source}: no image within limits; skipped")
     return results
 
 
@@ -1403,50 +1515,69 @@ def icon_catalog_url(icons: dict[str, str]) -> str:
     return f"icons.json?v={version}"
 
 
-def _icon_candidate(payload: dict) -> str:
-    """GitHub account to try for a payload's icon.
+def _icon_candidate(payload: dict) -> tuple[str, str]:
+    """Icon source candidates for a payload: repo URL and avatar account.
 
-    GitHub sources use their repo owner. Non-GitHub sources (Codeberg,
-    Forgejo) do not serve small avatar data URIs, so they fall back to an
-    author field matching GitHub's username shape — only used when a
-    GitHub account with that exact login exists and returns a small avatar.
+    GitHub sources probe their repo for a bundled icon before falling back to
+    the owner avatar. Non-GitHub sources use an author field matching GitHub's
+    username shape, only when that GitHub account returns a small avatar.
     """
     match = GITHUB_OWNER.match(payload.get("source") or "")
     if match:
-        return match.group(1).lower()
+        return f"https://github.com/{match.group(1)}/{match.group(2)}", match.group(1).lower()
     author = (payload.get("author") or "").strip()
-    return author.lower() if GITHUB_USERNAME.fullmatch(author) else ""
+    return "", author.lower() if GITHUB_USERNAME.fullmatch(author) else ""
 
 
-GITHUB_USERNAME = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9]|-(?=[A-Za-z0-9])){0,38}$")
-
-
-def fill_icons(document: dict, fetch=avatar_data_uri) -> tuple[dict, dict[str, str]]:
+def fill_icons(document: dict, fetch=convert_image_to_data_uri, suggest=suggest_icon_source) -> tuple[dict, dict[str, str]]:
     """Attach icons to a catalogue document without mutating it.
 
-    Returns (updated document, icons catalog). Each payload's icon candidate
-    is its GitHub owner (or its author login for non-GitHub sources). An icon
-    is keyed by the SHA-256 of its data URI, so payloads of one candidate share
-    one entry and candidates with the same avatar share too. When at least one
-    icon exists the document gets a content-versioned icons_url.
+    Returns (updated document, icons catalog). Each payload resolves its repo
+    icon first and its GitHub owner avatar second (plus the author-login
+    fallback for non-GitHub sources). An icon is keyed by the SHA-256 of its
+    data URI, so identical images share one entry. When at least one icon
+    exists the document gets a content-versioned icons_url.
     """
-    payloads, candidates = [], []
+    payloads: list[dict] = []
+    sources: set[str] = set()
     for original in document.get("payloads", []):
         payload = dict(original)
         payload.pop("icon_key", None)
-        candidate = _icon_candidate(payload)
-        if candidate and candidate not in candidates:
-            candidates.append(candidate)
-        payloads.append(payload)
-    uris = owner_avatars(sorted(candidates), fetch)
+        repo_url, owner = _icon_candidate(payload)
+        if owner:
+            sources.add(f"https://github.com/{owner}.png")
+        payloads.append((payload, repo_url, owner))
+
+    resolved: dict[str, str] = {}
+    repos = sorted({repo for _, repo, _ in payloads if repo})
+
+    def resolve(repo_url: str) -> tuple[str, str]:
+        try:
+            return repo_url, suggest(repo_url) or ""
+        except Exception:
+            return repo_url, ""
+
+    if repos:
+        with ThreadPoolExecutor(max_workers=min(FETCH_WORKERS, len(repos))) as pool:
+            for repo_url, chosen in pool.map(resolve, repos):
+                if chosen:
+                    resolved[repo_url] = chosen
+                    sources.add(chosen)
+    uris = icon_sources(sorted(sources), fetch)
+
     icons: dict[str, str] = {}
-    for payload in payloads:
-        uri = uris.get(_icon_candidate(payload))
+    for payload, repo_url, owner in payloads:
+        chosen = resolved.get(repo_url)
+        uri = uris.get(chosen) if chosen else None
+        if not uri and owner:
+            uri = uris.get(f"https://github.com/{owner}.png")
         if not uri:
             continue
         key = hashlib.sha256(uri.encode("ascii")).hexdigest()
         icons[key] = uri
         payload["icon_key"] = key
+
+    plain_payloads = [p for p, _, _ in payloads]
     icons = dict(sorted(icons.items()))
     if len(icons) > ICON_KEY_LIMIT:
         sys.exit(f"error: {len(icons)} icon keys exceed Payload Manager's limit of {ICON_KEY_LIMIT}")
@@ -1457,7 +1588,7 @@ def fill_icons(document: dict, fetch=avatar_data_uri) -> tuple[dict, dict[str, s
         if field == "payloads":
             if icons:
                 updated["icons_url"] = icon_catalog_url(icons)
-            updated["payloads"] = payloads
+            updated["payloads"] = plain_payloads
         else:
             updated[field] = value
     if icons and "icons_url" not in updated:
@@ -1465,7 +1596,7 @@ def fill_icons(document: dict, fetch=avatar_data_uri) -> tuple[dict, dict[str, s
     return updated, icons
 
 
-def refresh_icons(settings: Settings, fetch=avatar_data_uri) -> None:
+def refresh_icons(settings: Settings, fetch=convert_image_to_data_uri) -> None:
     """Stage icon fill: read payloads.json, write icons.json and re-attach keys."""
     try:
         document = json.loads(settings.catalogue_file.read_text(encoding="utf-8"))

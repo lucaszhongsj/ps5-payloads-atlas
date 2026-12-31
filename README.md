@@ -229,9 +229,10 @@ The full catalogue as of the last scheduled build:
 - **Prereleases.** The newest stable release wins; releases marked pre-release are
   skipped unless a repo opts in with `track_prerelease = true` in `manual.toml`.
   Drafts never ship.
-- **Icons.** Each GitHub owner's avatar is fetched once by `icons` and stored as a
-  data URI in `icons.json`, keyed by content hash so payloads of the same owner
-  share one entry; entries from other forges carry no icon.
+- **Icons.** A repository's bundled icon file (`assets/icon0.png` and similar)
+  is preferred, falling back to the GitHub owner avatar; non-GitHub sources can
+  use a matching GitHub author login. Images are converted into compact data
+  URIs in `icons.json`, keyed by content hash so identical images share one entry.
 
 ## Maintaining
 
@@ -272,7 +273,7 @@ dictionary order (case-insensitive); the build refuses an unsorted file.
 | `python scripts/atlas.py collect` | refresh mirror snapshots (network) |
 | `python scripts/atlas.py build` | observe releases, shape `payloads.json` (network) |
 | `python scripts/atlas.py build --offline` | re-shape from `build/releases.json`, no network |
-| `python scripts/atlas.py icons` | fetch one GitHub owner avatar per owner, write `icons.json` and attach `icon_key` entries (network) |
+| `python scripts/atlas.py icons` | prefer a repo-bundled icon or owner avatar, write `icons.json` and attach `icon_key` entries (network; needs Pillow) |
 | `python scripts/atlas.py render` | regenerate the blocks in this page (idempotent) |
 | `python scripts/atlas.py mirror` | probe the proxy candidates, write `payloads-cn.json` (network) |
 | `python scripts/atlas.py site` | package `_site/` for Pages |
