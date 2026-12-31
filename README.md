@@ -255,8 +255,10 @@ dictionary order (case-insensitive); the build refuses an unsorted file.
   `asset_pattern = '^that-one\.elf$'` picks the asset (`re.search`, case-insensitive).
   `skip = true` removes it from every source, with the reason in a comment above the
   table. `track_prerelease = true` lets a newer pre-release win, for a repo whose
-  meaningful releases are pre-releases. An empty table is rejected, and a
-  correction nothing else lists is warned about and skipped.
+  meaningful releases are pre-releases. `category` overrides the derived category
+  with one of `System & Jailbreak`, `Loaders`, `Games`, `Files & Saves`,
+  `Networking & Servers`, `Monitoring & Debugging` or `Utilities & Tools`. An empty
+  table is rejected, and a correction nothing else lists is warned about and skipped.
 - **Mirror another list.** Add a table keyed by their repository to `mirror.toml`,
   with `url` pointing at its list, then run `collect`. The snapshot lands as
   `<repo>.json`, named after the key's repo segment in lowercase. `collect` never
@@ -273,7 +275,7 @@ dictionary order (case-insensitive); the build refuses an unsorted file.
 | `python scripts/atlas.py icons` | fetch one GitHub owner avatar per owner, write `icons.json` and attach `icon_key` entries (network) |
 | `python scripts/atlas.py render` | regenerate the blocks in this page (idempotent) |
 | `python scripts/atlas.py mirror` | probe the proxy candidates, write `payloads-cn.json` (network) |
-| `python scripts/atlas.py site` | package `_site/` for Pages (needs `GH_TOKEN`) |
+| `python scripts/atlas.py site` | package `_site/` for Pages |
 
 Requires Python 3.11+ (`tomllib`) and an authenticated `gh` CLI for `build`. Tests:
 `python3 -m unittest discover -s tests` (no network).
