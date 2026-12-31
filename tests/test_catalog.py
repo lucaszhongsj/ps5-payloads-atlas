@@ -449,6 +449,23 @@ class AuditSummary(unittest.TestCase):
         facts = {"a": {"repo": "r", "stale_pattern": "", "ambiguous": None}}
         self.assertEqual(catalog.audit_summary(facts, []), [])
 
+    def test_flags_intake_entries_already_listed_or_skipped(self):
+        layers = [
+            {"name": "additional", "role": catalog.INTAKE, "entries": [
+                {"url": "https://github.com/a/mirrored"},
+                {"url": "https://github.com/a/skipped"},
+                {"url": "https://github.com/a/curated"}]},
+            {"name": "ps5-payloads-mirror", "role": catalog.MIRROR, "entries": [
+                {"url": "https://github.com/A/mirrored/"}]},
+            {"name": "manual", "role": catalog.CORRECTION, "entries": [
+                {"url": "https://github.com/a/skipped", "skip": True}]},
+        ]
+        lines = catalog.audit_summary({}, layers)
+        self.assertEqual(lines, [
+            "intake already mirrored https://github.com/a/mirrored",
+            "intake skipped by manual https://github.com/a/skipped",
+        ])
+
 
 # ─── collect ─────────────────────────────────────────────────────────
 

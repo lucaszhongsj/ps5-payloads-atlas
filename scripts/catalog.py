@@ -1296,6 +1296,22 @@ def audit_summary(facts: dict[str, dict], layers: list[dict]) -> list[str]:
         if fact.get("ambiguous"):
             lines.append(f"ambiguous asset {fact.get('repo', '')}")
     lines += [f"orphan correction {url}" for url in orphan_corrections(layers)]
+    mirrored = {normalize_repo_url(entry["url"])
+                for layer in layers if layer["role"] == MIRROR
+                for entry in layer["entries"]}
+    skipped = {normalize_repo_url(entry["url"])
+               for layer in layers if layer["role"] == CORRECTION
+               for entry in layer["entries"] if entry.get("skip")}
+    for layer in layers:
+        if layer["role"] != INTAKE:
+            continue
+        for entry in layer["entries"]:
+            url = entry.get("url") or ""
+            key = normalize_repo_url(url)
+            if key in mirrored:
+                lines.append(f"intake already mirrored {url}")
+            elif key in skipped:
+                lines.append(f"intake skipped by manual {url}")
     return sorted(lines)
 
 
