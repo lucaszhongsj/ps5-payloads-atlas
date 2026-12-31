@@ -158,10 +158,6 @@ skip = true
 ["https://github.com/Swordpdf/ps5-fgng"]
 asset_pattern = '^ps5-fg-ng-[0-9.]+\.elf$'
 
-# repo deleted (GitHub 404)
-["https://github.com/Techsociology/PS5-Game-Compressor"]
-skip = true
-
 # desktop builds (rpm/deb/AppImage/dmg/exe); no .elf in any release
 ["https://github.com/theghostonline/PS5-LZ4-Compression"]
 skip = true
