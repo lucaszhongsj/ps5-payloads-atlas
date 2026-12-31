@@ -11,7 +11,7 @@ body:
     attributes:
       label: Repository URL
       description: >-
-        The GitHub (or Forgejo) repository that publishes the payload. Check first that it is not already in the catalogue: https://lucaszhongsj.github.io/ps5-payloads-atlas/payloads.json
+        The GitHub (or Forgejo) repository that publishes the payload. Check first that it is not already in the catalogue: https://lucaszhongsj.github.io/ps5-payloads-atlas/
       placeholder: https://github.com/author/repo
     validations:
       required: true
@@ -46,6 +46,13 @@ body:
         The .elf file in the release that should be listed, when a release ships more than one (e.g. shadowripper-v1.0.3.elf).
     validations:
       required: false
+  - type: checkboxes
+    id: release-kind
+    attributes:
+      label: Release kind
+      description: Tick if it applies.
+      options:
+        - label: Every release is published as a pre-release (no stable release yet)
   - type: textarea
     id: notes
     attributes:

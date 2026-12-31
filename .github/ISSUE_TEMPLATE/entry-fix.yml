@@ -22,8 +22,13 @@ body:
         - label: The wrong .elf asset is listed
         - label: The download link is broken
         - label: The description or metadata is outdated
+        - label: The category is wrong
+        - label: The icon is missing or wrong
+        - label: The repository was archived, removed or moved
         - label: A release is missing / skipped that should be listed
         - label: Something else (describe below)
+    validations:
+      required: true
   - type: textarea
     id: evidence
     attributes:
