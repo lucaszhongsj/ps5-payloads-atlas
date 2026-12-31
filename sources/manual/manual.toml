@@ -21,6 +21,12 @@ skip = true
 ["https://github.com/abhi245y/spotless"]
 asset_pattern = '^Spotless\.elf$'
 
+# cheat framework for PS4/PS5 titles (its cheat catalogue lives at
+# kylin-core/kylin-core-cheats); the repo is currently unavailable and its
+# description empty, so the rules would file it as a generic tool
+["https://github.com/aydencharles/kylin-core-release"]
+category = 'Games'
+
 # native FPKG mounter and external disc installer; the repo description names
 # neither, so the rules would file it as a generic tool
 ["https://github.com/b4ckd0orl/davinci-core"]

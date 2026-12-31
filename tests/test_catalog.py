@@ -679,6 +679,19 @@ class FieldShaping(unittest.TestCase):
              "Your jailbroken PS5 as a Home Assistant device: a payload that publishes "
              "temperatures, power, FPS and more", "Monitoring & Debugging"),
             ("ps5-date-time-sync", "", "Utilities & Tools"),
+            ("PS5-LiteJB", "100% Offline PS5 homescreen WebKit autoloader (3.00-13.60) "
+                           "with Wobkot Relapse, Poops fallback", "Loaders"),
+            ("PS5-NetDis", "", "Monitoring & Debugging"),
+            ("ps5-dualsense-overlay",
+             "On-screen DualSense controller overlay for a PS5 running homebrew.",
+             "Monitoring & Debugging"),
+            ("ps5-questLamp", "A native PlayStation 5 game information and statistics overlay",
+             "Utilities & Tools"),
+            ("np-fake-signin", "", "Utilities & Tools"),
+            ("Kacpers-PS5-Account-Activator",
+             "All-in-one offline PS5 Account Activator & NP Fake Sign-in payload",
+             "Utilities & Tools"),
+            ("ps5-account-tools", "", "Utilities & Tools"),
             ("PoorDS4", "Use a wireless DualShock 4 in native PS5 games on jailbroken consoles.",
              "Utilities & Tools"),
             ("hush", "Turns off recent-gameplay recording. With nothing encoded, there is "
