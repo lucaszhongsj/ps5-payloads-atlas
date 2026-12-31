@@ -579,7 +579,7 @@
       "filename": "kstuff-ng-p2k-1.06.4.elf",
       "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff-ng-p2k-1.06.4.elf",
       "source": "https://github.com/pharaoh2k/kstuff-ng-p2k",
-      "author": "pharaoh2k",
+      "author": "Pharaoh2k",
       "description": "",
       "version": "v1.06-p2k.4",
       "category": "System & Jailbreak",
@@ -663,6 +663,19 @@
       "category": "Utilities & Tools",
       "checksum": "aabe30a0cbce533197b7b9fa7aef742f4faae50db445ba6def5fd1616cfc1300",
       "last_update": "2026-12-31T05:27:09+08:00"
+    },
+    {
+      "id": "netblocker",
+      "name": "netblocker",
+      "filename": "netblocker.elf",
+      "url": "https://github.com/prastegar/netblocker/releases/download/v0.10.1/netBlocker.elf",
+      "source": "https://github.com/prastegar/netblocker",
+      "author": "prastegar",
+      "description": "PS5 DNS filtering and network diagnostics",
+      "version": "v0.10.1",
+      "category": "Networking & Servers",
+      "checksum": "1c421bc53a6ae3451966d96bd74bf4422f3ae4761a475d76cad7dce03cb75058",
+      "last_update": "2026-12-31T06:22:06+08:00"
     },
     {
       "id": "nexhen",
@@ -754,6 +767,19 @@
       "category": "System & Jailbreak",
       "checksum": "a88f144b6b4b9c034ed54589be2193dcfa05c913f7391f5071ed78d5b5c36b67",
       "last_update": "2026-12-29T21:34:09+08:00"
+    },
+    {
+      "id": "openleonidamenu",
+      "name": "OpenLeonidaMenu",
+      "filename": "openleonidamenu-v0.8.0-7f296527.elf",
+      "url": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.8.0-menu/OpenLeonidaMenu-v0.8.0-7f296527.elf",
+      "source": "https://github.com/jamesst20/openleonidamenu",
+      "author": "jamesst20",
+      "description": "",
+      "version": "v0.8.0-menu",
+      "category": "Utilities & Tools",
+      "checksum": "7aea0b4f12e81556925fbd241cbe481cd59e29ee269b42af9479e0d4bdf4e483",
+      "last_update": "2026-12-31T03:59:38+08:00"
     },
     {
       "id": "openpsapp",
@@ -1031,15 +1057,15 @@
     {
       "id": "ps5-control-hub",
       "name": "PS5-Control-Hub",
-      "filename": "ps5-control-hub-v028.elf",
-      "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.28/ps5-control-hub-v028.elf",
+      "filename": "ps5-control-hub-v029.elf",
+      "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.29/ps5-control-hub-v029.elf",
       "source": "https://github.com/coru182/ps5-control-hub",
       "author": "coru182",
       "description": "Mouse and keyboard support for unsupported PS5 games",
-      "version": "v0.28",
+      "version": "v0.29",
       "category": "Utilities & Tools",
-      "checksum": "c08d125d13dd8a2b5e698dd9cb74b0bee207d922f9b0bf4a5eca9802cbee87ca",
-      "last_update": "2026-12-31T20:25:35+08:00"
+      "checksum": "5b59387aa351688c4f8e7a93dd31b6ed605016600ced5e067903684d2286f984",
+      "last_update": "2026-12-31T23:20:19+08:00"
     },
     {
       "id": "ps5-date-time-sync",
@@ -1926,6 +1952,19 @@
       "last_update": "2026-06-18T22:24:15+08:00"
     },
     {
+      "id": "vi-patch",
+      "name": "VI-Patch",
+      "filename": "vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.5/vi-patch.elf",
+      "source": "https://github.com/zizc3/vi-patch",
+      "author": "ZiZc3",
+      "description": "VI patches for PS5",
+      "version": "v1.9.5",
+      "category": "Utilities & Tools",
+      "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
+      "last_update": "2026-12-07T02:15:24+08:00"
+    },
+    {
       "id": "vi.qssr",
       "name": "VI.QSSR",
       "filename": "vi.qssr.elf",
@@ -1963,6 +2002,19 @@
       "category": "Utilities & Tools",
       "checksum": "ec3637ce619dadb31b15e117c5bb8e8ac5e974dfebf4fa6d5f79ea151549447c",
       "last_update": "2026-12-27T07:55:09+08:00"
+    },
+    {
+      "id": "vimodloader",
+      "name": "VIModLoader",
+      "filename": "vimodloader-beta-0.36.elf",
+      "url": "https://github.com/flashierpeak/VIModLoader/releases/download/beta-0.36/VImodloader-beta-0.36.elf",
+      "source": "https://github.com/flashierpeak/vimodloader",
+      "author": "flashierpeak",
+      "description": "Runs PC mods for GTA VI on PS5, as they are. Beta.",
+      "version": "beta-0.36",
+      "category": "Loaders",
+      "checksum": "ddf057bb7f48d49d3444daa68f3492b673565fd86933444975a87b6e5fb100a7",
+      "last_update": "2026-12-30T23:09:09+08:00"
     },
     {
       "id": "websrv",

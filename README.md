@@ -41,7 +41,7 @@ A CI job rebuilds the catalogue from upstream releases every 6 hours.
 The full catalogue as of the last scheduled build:
 
 <!-- STATS_START -->
-**161 records** — Categories: Utilities & Tools 129, Networking & Servers 17, System & Jailbreak 8, Loaders 7.
+**165 records** — Categories: Utilities & Tools 131, Networking & Servers 18, Loaders 8, System & Jailbreak 8.
 <!-- STATS_END -->
 <!-- PAYLOADS_START -->
 | Source | Version | Category | Description | Updated |
@@ -97,6 +97,7 @@ The full catalogue as of the last scheduled build:
 | [seregonwar/memdbg](https://github.com/seregonwar/memdbg) | `nightly-20261112-g6e31144` | Utilities & Tools | MemDBG is a high-performance memory debugging and inspection suite designed for PlayStation 4 and PlayStation… | `2026-11-13` |
 | [drakmor/nanodns](https://github.com/drakmor/nanodns) | `0.4a` | Networking & Servers | Playstation 4/5 DNS proxy server | `2026-12-25` |
 | [gasb07/neoenabler](https://github.com/gasb07/neoenabler) | `v0.9.1` | Utilities & Tools | Allows PS4 games with no PS4 Pro Support to receive patches via illusionyy's ps-patch-system that can unlock… | `2026-12-31` |
+| [prastegar/netblocker](https://github.com/prastegar/netblocker) | `v0.10.1` | Networking & Servers | PS5 DNS filtering and network diagnostics | `2026-12-31` |
 | [itsjokerzz/nexhen](https://github.com/itsjokerzz/nexhen) | `v1.50` | Utilities & Tools | A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source proje… | `2026-12-25` |
 | [zerodayofficial/noupdate](https://github.com/zerodayofficial/noupdate) | `v1.0.0` | Utilities & Tools | — | `2026-11-21` |
 | [earthonion/np-fake-signin](https://git.etawen.dev/earthonion/np-fake-signin) | `v1.4` | Utilities & Tools | — | `2026-10-02` |
@@ -104,6 +105,7 @@ The full catalogue as of the last scheduled build:
 | [theghostonline1/nuvio-ps5](https://github.com/theghostonline1/nuvio-ps5) | `v1.9.2` | Utilities & Tools | Nuvio as a PS5 app, with a native 4K HDR player built for the console's own video hardware. | `2026-12-28` |
 | [diegobarbosaa/omnipad-ps5](https://github.com/diegobarbosaa/omnipad-ps5) | `v1.0.4-hotfix1` | Utilities & Tools | Universal controller engine & Web Dashboard for PlayStation 5 (FW 7.00 - 13.60) | `2026-10-06` |
 | [aydencharles/onionhen](https://github.com/aydencharles/onionhen) | `v1.1.0` | System & Jailbreak | Yet another toolbox for jailbroken PS5 | `2026-12-29` |
+| [jamesst20/openleonidamenu](https://github.com/jamesst20/openleonidamenu) | `v0.8.0-menu` | Utilities & Tools | — | `2026-12-31` |
 | [marcelorsdd/openpsapp](https://github.com/marcelorsdd/openpsapp) | `v0.3.6` | Utilities & Tools | PS5 homebrew: trophy and playtime tracker for jailbroken consoles, PlayStation App style, with a Media-tab ti… | `2026-12-30` |
 | [0xz3n0x/orangehud](https://github.com/0xz3n0x/orangehud) | `v1.2.0` | Utilities & Tools | MangoHud-style in-game performance HUD for jailbroken PlayStation 5 consoles. | `2026-12-07` |
 | [saawant12/orbit-play-ps5](https://github.com/saawant12/orbit-play-ps5) | `v0.8.1` | Utilities & Tools | Remote Play for jailbroken PS5s on Mac, Windows and Linux. Play at home without PSN sign-in, or away from hom… | `2026-11-15` |
@@ -125,7 +127,7 @@ The full catalogue as of the last scheduled build:
 | [owendswang/ps5-aria2](https://github.com/owendswang/ps5-aria2) | `v1.37.0-3` | Utilities & Tools | aria2 for PS5 | `2026-10-05` |
 | [consolecenterstudio/ps5-backup-center](https://github.com/consolecenterstudio/ps5-backup-center) | `v3.3.0` | Utilities & Tools | Back up, compare and sync PS5 games, saves, apps and DLC between two PS5s, USB drives, a NAS, and Switch / Sw… | `2026-12-05` |
 | [xxbneutzernamexx/ps5-cleanup](https://github.com/xxbneutzernamexx/ps5-cleanup) | `v2.0` | Utilities & Tools | Clean up a jailbroken PS5 like new, no reinstall. | `2026-12-31` |
-| [coru182/ps5-control-hub](https://github.com/coru182/ps5-control-hub) | `v0.28` | Utilities & Tools | Mouse and keyboard support for unsupported PS5 games | `2026-12-31` |
+| [coru182/ps5-control-hub](https://github.com/coru182/ps5-control-hub) | `v0.29` | Utilities & Tools | Mouse and keyboard support for unsupported PS5 games | `2026-12-31` |
 | [kerrdec97/ps5-date-time-sync](https://github.com/kerrdec97/ps5-date-time-sync) | `v1.1.0` | Utilities & Tools | Standalone PS5 payload that automatically restores the system date and time using public NTP servers. | `2026-12-29` |
 | [igorwojda/ps5-disk-space-analyzer](https://github.com/igorwojda/ps5-disk-space-analyzer) | `v1.7.0` | Utilities & Tools | Disk Space Analyzer for PS5 | `2026-12-31` |
 | [iziman127/ps5-dualsense-deadzone](https://github.com/iziman127/ps5-dualsense-deadzone) | `v0.1` | Utilities & Tools | Deadzone filter for a drifting DualSense on a jailbroken PS5 | `2026-10-14` |
@@ -194,9 +196,11 @@ The full catalogue as of the last scheduled build:
 | [natkokrasevac/store-autoloader](https://github.com/natkokrasevac/store-autoloader) | `v0.9.1` | Loaders | — | `2026-12-28` |
 | [icepuente/tailscale-ps5](https://github.com/icepuente/tailscale-ps5) | `v0.1.0` | Networking & Servers | Tailscale on a jailbroken PS5: a native tsnet node via a patched Go runtime, plus elfldr over your tailnet | `2026-11-04` |
 | [bizkut/unrar-ps5](https://github.com/bizkut/unrar-ps5) | `v1.4.0` | Utilities & Tools | PS5 UnRAR payload for extracting homebrew archives | `2026-06-18` |
+| [zizc3/vi-patch](https://github.com/zizc3/vi-patch) | `v1.9.5` | Utilities & Tools | VI patches for PS5 | `2026-12-07` |
 | [clippy95/vi.qssr](https://github.com/clippy95/vi.qssr) | `b12` | Utilities & Tools | Quick Spectral Super Resolution for Grand Theft Auto VI on PS5. | `2026-12-31` |
 | [vyouweiyou/vicehud-native](https://github.com/vyouweiyou/vicehud-native) | `v0.13.0` | Utilities & Tools | Offline PS5 native 4K HUD & supplementary subtitles for GTA VI: Police Radio, NPC (bar/overhead), Radio DJ &… | `2026-12-29` |
 | [hsgod/vicetuner](https://github.com/hsgod/vicetuner) | `v2.4.4` | Utilities & Tools | Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever befo… | `2026-12-27` |
+| [flashierpeak/vimodloader](https://github.com/flashierpeak/vimodloader) | `beta-0.36` | Loaders | Runs PC mods for GTA VI on PS5, as they are. Beta. | `2026-12-30` |
 | [ps5-payload-dev/websrv](https://github.com/ps5-payload-dev/websrv) | `v0.34` | Networking & Servers | A web server for jailbroken PS5s that accepts connections on port 8080 | `2026-08-03` |
 | [hsgod/welcomehub](https://github.com/hsgod/welcomehub) | `v2.0.3` | Utilities & Tools | Enable Welcome Hub [10.00-13.60] on jailbroken PS5 [.elf] | `2026-12-16` |
 | [ghost1372/welcomehubactivator](https://github.com/ghost1372/welcomehubactivator) | `v1.4.0` | Utilities & Tools | A PS5 ELF payload that enables the Welcome Hub. | `2026-12-26` |
