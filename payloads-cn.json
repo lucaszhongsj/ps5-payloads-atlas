@@ -10,7 +10,7 @@
       "author": "theghostonline",
       "description": "007 First Light online on a jailbroken PS5, with the whole backend inside the payload. No PC needed.",
       "version": "v0.4.2",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "0bc2ba558cc7adfb2d0bd69e268c12125bacb3d2cfe9c7722e01d54da5eca60a",
       "last_update": "2026-12-28T01:00:18+08:00"
     },
@@ -62,7 +62,7 @@
       "author": "tsuramatsu1",
       "description": "PS5 payload that keeps APR Emu up to date on installed titles, from a web interface on the console.",
       "version": "v2.0.6",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "4f04464283a6a551883e40e36b59134ecad0e38ecbb7ea89cbec3f91a3bd9122",
       "last_update": "2026-08-29T17:54:19+08:00"
     },
@@ -75,7 +75,7 @@
       "author": "bestpig",
       "description": "Lets you sideload system libraries into PS5 games",
       "version": "0.1",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "d74e4cd119b2bb1fd423f2f5b1c9a7f096b3e588c753af1ab48b983d56216a52",
       "last_update": "2026-05-01T00:34:19+08:00"
     },
@@ -88,7 +88,7 @@
       "author": "itsblurf",
       "description": "Lightweight PS5 file manager | browser based",
       "version": "v0.5.2",
-      "category": "Utilities & Tools",
+      "category": "Files & Saves",
       "checksum": "de742a41ce2ead97e3648345e77fcffe9860aeb9b28e6cd1102eabd5513058cf",
       "last_update": "2026-12-27T00:33:54+08:00"
     },
@@ -114,7 +114,7 @@
       "author": "XXD3V3L0P3RXX",
       "description": "PS5 - PC SMB share.",
       "version": "v0.3.0-beta.3",
-      "category": "Utilities & Tools",
+      "category": "Networking & Servers",
       "checksum": "8cebe80fa2510b581df5fa2602ce42bacdccc61cae82a21b3e699954248352a7",
       "last_update": "2026-10-29T01:48:19+08:00"
     },
@@ -179,7 +179,7 @@
       "author": "grimmtroll2285-dot",
       "description": "🎮 One PS5. One dashboard. System FPKGs, Kraken & ShadowMount — together in CALLiONE. By SirenaGoloviy.",
       "version": "v2.0.5",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "1fe399b171345fd69d205d51aa28609db75e94b646fcf281ba6b44ed0181e68b",
       "last_update": "2026-12-16T20:29:11+08:00"
     },
@@ -192,7 +192,7 @@
       "author": "notmaj0r",
       "description": "A web-based Cheats & Patches for PS5!",
       "version": "v0.18.2",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3",
       "last_update": "2026-12-27T10:07:54+08:00"
     },
@@ -205,7 +205,7 @@
       "author": "StonedModder",
       "description": "Payload Updater & autoload.txt manager",
       "version": "0.1",
-      "category": "Loaders",
+      "category": "Utilities & Tools",
       "checksum": "3561120f85e0ec32de5de15cdd61a1fe8d5146eb4c6aa99ee88209914a2774b1",
       "last_update": "2026-04-08T06:29:09+08:00"
     },
@@ -218,7 +218,7 @@
       "author": "b4ckd0orl",
       "description": "DAVVINCI-CORE-PS5-payload",
       "version": "v1.0.1",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "756ab6da634fe148f96d02ec0558a3283cc6304f834f1b90938f4d712ba0c505",
       "last_update": "2026-11-30T05:14:01+08:00"
     },
@@ -244,7 +244,7 @@
       "author": "x-f1reball-x",
       "description": "Home screen and browser ELF payload launcher for a jailbroken PS5.",
       "version": "v2.1.8",
-      "category": "Utilities & Tools",
+      "category": "Loaders",
       "checksum": "ff8baba9c4015418a365c8bef34c3ffd59a4102275a960b3744ee730ef418c61",
       "last_update": "2026-12-25T19:03:36+08:00"
     },
@@ -309,7 +309,7 @@
       "author": "reallesiedd",
       "description": "File manager for jailbroken PS5: browse, copy, move, ZIP / 7z / RAR, game icons and a web UI, with PS5 system files protected.",
       "version": "v0.0.2",
-      "category": "Utilities & Tools",
+      "category": "Files & Saves",
       "checksum": "1a7e8d830cfa1873ac428bfb0b3eccd28e3d4eb354b5c591c8b3fd45056f0509",
       "last_update": "2026-12-26T07:21:57+08:00"
     },
@@ -322,7 +322,7 @@
       "author": "rawalakshay",
       "description": "",
       "version": "v1.0.0",
-      "category": "Utilities & Tools",
+      "category": "Monitoring & Debugging",
       "checksum": "f8b0e972926ffff408e0ebe0fb9e61195c3fdf6a8bd1370fc635cdf5aa3d757f",
       "last_update": "2026-11-11T02:04:34+08:00"
     },
@@ -374,7 +374,7 @@
       "author": "earthonion",
       "description": "A Local Save Manager for your PS5",
       "version": "v2.0.16",
-      "category": "Utilities & Tools",
+      "category": "Files & Saves",
       "checksum": "de64d5e7fca2d226114f93bde49c82c81d44f5457fa943c449943ed86ced3c24",
       "last_update": "2026-12-31T07:35:50+08:00"
     },
@@ -387,7 +387,7 @@
       "author": "earthonion",
       "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
       "version": "v1.7.15",
-      "category": "Utilities & Tools",
+      "category": "Files & Saves",
       "checksum": "a59ec19b23f0812ff7b4b444e3206c2f1f9686ac8fb2766138f49cae4f32887a",
       "last_update": "2026-12-28T02:17:08+08:00"
     },
@@ -400,7 +400,7 @@
       "author": "ps5-payload-dev",
       "description": "A simple GDB server for jailbroken PS4s and PS5s",
       "version": "v0.9",
-      "category": "Networking & Servers",
+      "category": "Monitoring & Debugging",
       "checksum": "80952d75f423768b95385f0944e5a5c2f417dcc10c22c1bb6516a923ad8894e5",
       "last_update": "2026-08-03T00:50:41+08:00"
     },
@@ -426,7 +426,7 @@
       "author": "mixiaodiao",
       "description": "PS5 中文语音加载器 v0.9.26.1214.2：支持警讯/主角/其他语音独立开关，含源码、ELF、构建与 pack 工具。4.00–13.60 指定固件实验适配，详见兼容性说明。不含游戏或配音素材。",
       "version": "v0.9.26.1214.2",
-      "category": "Loaders",
+      "category": "Games",
       "checksum": "ac1ed5ef7ceaa51ce70c9d74a3228a1bbc65c4a4197745718fc9633f8b5b5d12",
       "last_update": "2026-12-14T21:35:48+08:00"
     },
@@ -439,7 +439,7 @@
       "author": "dang3rzone",
       "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use. brewology forum: dang3rzone",
       "version": "v2.4.3",
-      "category": "Utilities & Tools",
+      "category": "Files & Saves",
       "checksum": "d3664dd79c0c3e074773dc01134643a77c9242068b7a01e8d1cd4b0813125bea",
       "last_update": "2026-12-27T03:08:37+08:00"
     },
@@ -491,7 +491,7 @@
       "author": "kacperfr",
       "description": "All-in-one offline PS5 Account Activator & NP Fake Sign-in payload for firmware 14.00-14.42 (14.23 tested)",
       "version": "v2.2.0-14.xx",
-      "category": "Utilities & Tools",
+      "category": "System & Jailbreak",
       "checksum": "5f325eab0167757ed85f38837d016158fd94c754f7879e47d01bc9f61abc20c0",
       "last_update": "2026-12-28T18:36:08+08:00"
     },
@@ -517,7 +517,7 @@
       "author": "ps5-payload-dev",
       "description": "A socket server for jailbroken PS4s and PS5s that redirects /dev/klog to sockets connected on port 3232",
       "version": "v0.9",
-      "category": "Networking & Servers",
+      "category": "Monitoring & Debugging",
       "checksum": "e828ec144231f81547cb58bc7d2c396fa984be0c2295f31364b58017816dcceb",
       "last_update": "2026-08-03T00:37:37+08:00"
     },
@@ -530,7 +530,7 @@
       "author": "quer3q",
       "description": "Minimalist PS5/PS4 game mounter and Library manager",
       "version": "v0.6.5",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "5584b31e0768d5ce2ff32e262fbc3610058c7a87521a5aadfdcb79f6719f7e98",
       "last_update": "2026-12-31T02:45:02+08:00"
     },
@@ -621,7 +621,7 @@
       "author": "Lilpez",
       "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!",
       "version": "v2.0",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
       "last_update": "2026-12-16T10:20:56+08:00"
     },
@@ -634,7 +634,7 @@
       "author": "seregonwar",
       "description": "MemDBG is a high-performance memory debugging and inspection suite designed for PlayStation 4 and PlayStation 5 homebrew research environments.",
       "version": "nightly-20261112-g6e31144",
-      "category": "Utilities & Tools",
+      "category": "Monitoring & Debugging",
       "checksum": "d2d8565c7c83b1d1dfe5d66471b5941b164d21854eee6a1b2e1d945eed383cbb",
       "last_update": "2026-11-13T09:53:22+08:00"
     },
@@ -660,7 +660,7 @@
       "author": "gasb07",
       "description": "Allows PS4 games with no PS4 Pro Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
       "version": "v0.9.1",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "aabe30a0cbce533197b7b9fa7aef742f4faae50db445ba6def5fd1616cfc1300",
       "last_update": "2026-12-31T05:27:09+08:00"
     },
@@ -686,7 +686,7 @@
       "author": "ItsJokerZz",
       "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
       "version": "v1.50",
-      "category": "Utilities & Tools",
+      "category": "System & Jailbreak",
       "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
       "last_update": "2026-12-25T08:31:52+08:00"
     },
@@ -712,7 +712,7 @@
       "author": "earthonion",
       "description": "",
       "version": "v1.4",
-      "category": "Utilities & Tools",
+      "category": "System & Jailbreak",
       "checksum": "",
       "last_update": "2026-10-02T08:58:43+08:00"
     },
@@ -725,7 +725,7 @@
       "author": "earthonion",
       "description": "Sets PSN state to \"signed in\" on PS4/PS5",
       "version": "v1.5",
-      "category": "Utilities & Tools",
+      "category": "System & Jailbreak",
       "checksum": "6033b233b5b8441f4a4271b20333e58251f8c58d8dc4fd4ec557cfc9ce0ba15b",
       "last_update": "2026-12-25T10:41:53+08:00"
     },
@@ -777,7 +777,7 @@
       "author": "jamesst20",
       "description": "",
       "version": "v0.8.0-menu",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "7aea0b4f12e81556925fbd241cbe481cd59e29ee269b42af9479e0d4bdf4e483",
       "last_update": "2026-12-31T03:59:38+08:00"
     },
@@ -803,7 +803,7 @@
       "author": "0xz3n0x",
       "description": "MangoHud-style in-game performance HUD for jailbroken PlayStation 5 consoles.",
       "version": "v1.2.0",
-      "category": "Utilities & Tools",
+      "category": "Monitoring & Debugging",
       "checksum": "d88b6ee16fc81dad6432dca1928b325128c4851601303978c65d332dbaa209b2",
       "last_update": "2026-12-07T04:22:55+08:00"
     },
@@ -816,7 +816,7 @@
       "author": "saawant12",
       "description": "Remote Play for jailbroken PS5s on Mac, Windows and Linux. Play at home without PSN sign-in, or away from home over a direct, encrypted connection. Supports local PS5 accounts and sets up Remote Play for you.",
       "version": "v0.8.1",
-      "category": "Utilities & Tools",
+      "category": "Networking & Servers",
       "checksum": "80147c2c50c68911dd69015785d1096778deefff605b22128a80e5da3213a3f5",
       "last_update": "2026-11-15T04:27:59+08:00"
     },
@@ -868,7 +868,7 @@
       "author": "pLabs5",
       "description": "PS5 Linux for high FW's (8.xx, 9.xx, 10.xx, 11.xx, 12.xx, 13.xx)",
       "version": "v0.1.0",
-      "category": "Utilities & Tools",
+      "category": "Loaders",
       "checksum": "f7f4872dd37d8f497c76a959d2e61a443a3948ca82a608325ed7dd0aa20f7853",
       "last_update": "2026-10-14T12:57:17+08:00"
     },
@@ -894,7 +894,7 @@
       "author": "x1nons",
       "description": "Standalone PS5 Performance Overlay",
       "version": "v0.4.2",
-      "category": "Utilities & Tools",
+      "category": "Monitoring & Debugging",
       "checksum": "14e47720dd657506027e1fc629c6e49107d18dfb5f28d94ee1238106ae6e8b53",
       "last_update": "2026-12-26T19:17:06+08:00"
     },
@@ -920,7 +920,7 @@
       "author": "Darkatek7",
       "description": "Native Sunshine-compatible Moonlight game-stream host for the PS5",
       "version": "v1.0.0",
-      "category": "Utilities & Tools",
+      "category": "Networking & Servers",
       "checksum": "b0a50ad7f43cb6d19ac2c11f7990c24b22f5a4bc0df274310991351f490cac00",
       "last_update": "2026-12-30T02:24:38+08:00"
     },
@@ -933,7 +933,7 @@
       "author": "illusionyy",
       "description": "App patching system for PS4/PS5",
       "version": "48007192576",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "9d0efb2f842ae820b378199269253a008cde8c303dd4494a15c9fc48ad9db489",
       "last_update": "2026-12-08T15:05:21+08:00"
     },
@@ -959,7 +959,7 @@
       "author": "gasb07",
       "description": "Allows for PKG games on USB external devices to mount on jailbroken PS5s without installing on internal storage or PS5 formatted USB storage",
       "version": "v0.8.1",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "0d7bc2af52deb711caaa9bbb8eccfa882acdf72650e224d8b04be4b61ab18bed",
       "last_update": "2026-12-30T04:15:18+08:00"
     },
@@ -972,7 +972,7 @@
       "author": "eladharels",
       "description": "",
       "version": "v1.0.0",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "5331ebf1b69cd272a0491f899b14ca5d59240adee2e69078631473070ddeca9b",
       "last_update": "2026-10-16T13:37:57+08:00"
     },
@@ -985,7 +985,7 @@
       "author": "mangoscango",
       "description": "",
       "version": "v1.4",
-      "category": "Utilities & Tools",
+      "category": "System & Jailbreak",
       "checksum": "a0ab0a3d9e091c408dfe646da66bf1886b2aa290cb929f4d09b871e524ebf407",
       "last_update": "2026-12-30T23:53:54+08:00"
     },
@@ -998,7 +998,7 @@
       "author": "rodri0x",
       "description": "AirPlay screen-mirroring receiver for jailbroken PS5: mirror an iPhone, iPad or Mac to your TV with sound, as a payload (not official)",
       "version": "v0.1.2",
-      "category": "Utilities & Tools",
+      "category": "Networking & Servers",
       "checksum": "70cd44bc1dbba4500ae6a9ff80b39046d8bf858a7ee275afc1b8dd36140824c7",
       "last_update": "2026-10-14T03:03:26+08:00"
     },
@@ -1011,7 +1011,7 @@
       "author": "echostretch",
       "description": "",
       "version": "v2.10",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
       "last_update": "2026-10-03T09:11:22+08:00"
     },
@@ -1024,7 +1024,7 @@
       "author": "owendswang",
       "description": "aria2 for PS5",
       "version": "v1.37.0-3",
-      "category": "Utilities & Tools",
+      "category": "Networking & Servers",
       "checksum": "802d53a201545ea84a86c1a3bc2f9b84446a1d245ea11108b912116ffbc1a8a6",
       "last_update": "2026-10-05T22:00:24+08:00"
     },
@@ -1037,7 +1037,7 @@
       "author": "consolecenterstudio",
       "description": "Back up, compare and sync PS5 games, saves, apps and DLC between two PS5s, USB drives, a NAS, and Switch / Switch 2 emulators — from the TV or any browser. Free, GPL-3.0, 19 languages.",
       "version": "v3.3.0",
-      "category": "Utilities & Tools",
+      "category": "Files & Saves",
       "checksum": "2d7b3e66f0fb05dc0ac36c743bf5cecbcf2164e175d1aafa3c59f4a82cc7826f",
       "last_update": "2026-12-05T10:57:45+08:00"
     },
@@ -1089,7 +1089,7 @@
       "author": "igorwojda",
       "description": "Disk Space Analyzer for PS5",
       "version": "v1.7.0",
-      "category": "Utilities & Tools",
+      "category": "Files & Saves",
       "checksum": "fb2e7e7ce6a8a33ff8e1f86ba65748bfc52063c51b1ff4c80aadb94a8cd5923e",
       "last_update": "2026-12-31T05:15:04+08:00"
     },
@@ -1128,7 +1128,7 @@
       "author": "quer3q",
       "description": "A toolkit for working with PS5/PS4 game dumps. Cross-platform - including the PS5 itself.",
       "version": "v0.7.3",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "a68ceb3d5f9774c907e95bea5aff601c6c438669f9ebcdf4a7f7ddb1c1e914c8",
       "last_update": "2026-12-27T23:38:16+08:00"
     },
@@ -1141,7 +1141,7 @@
       "author": "marice",
       "description": "Prometheus exporter payload for a jailbroken PS5: temperatures, uptime, storage and ShadowMountPlus game state on /metrics",
       "version": "v0.3.2",
-      "category": "Utilities & Tools",
+      "category": "Monitoring & Debugging",
       "checksum": "89f73c67fd9e3ed0c8239bafb9aac89e3c4e3359ed07a5ae8595e44e7883b131",
       "last_update": "2026-12-09T16:00:34+08:00"
     },
@@ -1167,7 +1167,7 @@
       "author": "Swordpdf",
       "description": "FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game's own menu or your phone.",
       "version": "v1.0.0",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
       "last_update": "2026-12-20T03:50:48+08:00"
     },
@@ -1180,7 +1180,7 @@
       "author": "juma-sayeh",
       "description": "Browser-based PS5 file explorer payload",
       "version": "v0.2.1",
-      "category": "Utilities & Tools",
+      "category": "Files & Saves",
       "checksum": "1013c23b12980e1bc97decc150c8cd5abc8447dc03cf86dbd106266dd000a6e1",
       "last_update": "2026-06-19T20:34:09+08:00"
     },
@@ -1193,7 +1193,7 @@
       "author": "gcoding97",
       "description": "Standalone PS5 payload for compressing, unpacking, validating, and repairing ShadowMountPlus-mounted games",
       "version": "v1.1.1",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "5fec05b8a3cb89bafbc97970d5d68d9f31e6fcde873b5523243890e50836592b",
       "last_update": "2026-10-02T14:39:43+08:00"
     },
@@ -1206,7 +1206,7 @@
       "author": "theghostonline",
       "description": "Update your installed PS5 games in a few taps, on the console. Finds the newest official update for each game and installs it, and applies a backport when an update needs a newer firmware than yours. No PC needed.",
       "version": "v1.1.2",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "3a21c41c901c29536e3e1a303861f8d4000c76957f52ea482eff8220d125759c",
       "last_update": "2026-12-12T16:47:41+08:00"
     },
@@ -1219,7 +1219,7 @@
       "author": "phynix88",
       "description": "PS5 payload (jailbroken consoles) that connects the console to Home Assistant: state, apps with covers, launch, play time, notifications, keep awake, rest mode, power off, fan threshold, SoC power, start and stop payloads",
       "version": "v0.4.2",
-      "category": "Utilities & Tools",
+      "category": "Monitoring & Debugging",
       "checksum": "a4ded58303157abe15b33fb27c351b4c2737922a8ff8bb74cb9bfc70bafc5131",
       "last_update": "2026-11-07T22:00:16+08:00"
     },
@@ -1232,7 +1232,7 @@
       "author": "junmoxiaoqiu",
       "description": "Live hardware and game-performance monitor for jailbroken PS5: temperatures, fan, power, clocks, CPU/RAM/storage and FPS metrics in a web dashboard on your local network.",
       "version": "v0.1.1",
-      "category": "Utilities & Tools",
+      "category": "Monitoring & Debugging",
       "checksum": "200c215e28ac98e544d81032fbb31b3717762abc9691cc9f12067412ae461d09",
       "last_update": "2026-11-19T06:18:01+08:00"
     },
@@ -1271,7 +1271,7 @@
       "author": "marice",
       "description": "Your jailbroken PS5 as a Home Assistant device: a payload that publishes temperatures, power, FPS and the game over MQTT, and shows notifications from Home Assistant on the TV",
       "version": "v0.3.0",
-      "category": "Utilities & Tools",
+      "category": "Monitoring & Debugging",
       "checksum": "4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
       "last_update": "2026-10-23T18:00:14+08:00"
     },
@@ -1284,7 +1284,7 @@
       "author": "erickdavestech",
       "description": "PS5 HUD and DualSense Controller Overlay: on-screen performance HUD and DualSense controller overlay for PS5 homebrew (educational)",
       "version": "v1.0.0",
-      "category": "Utilities & Tools",
+      "category": "Monitoring & Debugging",
       "checksum": "616f67eb96b560992689658cd68d10316ff49f68ec246014a487b545869d9e3e",
       "last_update": "2026-10-05T11:14:43+08:00"
     },
@@ -1323,7 +1323,7 @@
       "author": "edigax",
       "description": "100% Offline PS5 homescreen WebKit autoloader (3.00–13.60) with Wobkot Relapse, Poops fallback & Payload Manager",
       "version": "v1.0.3",
-      "category": "Utilities & Tools",
+      "category": "System & Jailbreak",
       "checksum": "b58684ee7e72b81f8da25c0c2ed80276c3f07bfab84722df306085463e48b302",
       "last_update": "2026-12-10T22:34:18+08:00"
     },
@@ -1336,7 +1336,7 @@
       "author": "theghostonline",
       "description": "Shrink PS5 games on the console itself with LZ4 asset packs and .ffpfsc compression.",
       "version": "v1.6.6",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "d4c19c5711b996d1901b72714b8026dbd57c3538e346655289cfb6fd7ddfca1e",
       "last_update": "2026-12-28T00:43:48+08:00"
     },
@@ -1375,7 +1375,7 @@
       "author": "strongt1me",
       "description": "PS5 Medic: check-up, plain-language diagnosis and safe repair for jailbroken PS5 consoles",
       "version": "v0.7.1",
-      "category": "Utilities & Tools",
+      "category": "Monitoring & Debugging",
       "checksum": "18be2dba91eeb1b3fea331913fe267069941b67e373b03a8509ea3f99a56ffd0",
       "last_update": "2026-12-25T09:00:10+08:00"
     },
@@ -1388,7 +1388,7 @@
       "author": "heydemoura",
       "description": "PS5 payload that mirrors every save to a USB drive under /memcard and imports them into any profile from a web page",
       "version": "v0.6.0",
-      "category": "Utilities & Tools",
+      "category": "Files & Saves",
       "checksum": "0bdad040c6b4bd2303863601d932a6583b6ef84360a7f520567ac5b410be912b",
       "last_update": "2026-12-29T20:33:56+08:00"
     },
@@ -1401,7 +1401,7 @@
       "author": "eladharels",
       "description": "",
       "version": "v1.0.0",
-      "category": "Utilities & Tools",
+      "category": "Networking & Servers",
       "checksum": "9b635ff7aacd785ff79c09d17c3734fd0427d0a7c644abb7f8bea4093420c534",
       "last_update": "2026-10-16T13:38:04+08:00"
     },
@@ -1414,7 +1414,7 @@
       "author": "abcde6543",
       "description": "PS5-NTFS-BROWSER",
       "version": "v1.4.0",
-      "category": "Utilities & Tools",
+      "category": "Files & Saves",
       "checksum": "e2e0b1f6b3501edf703a25fdafb0b08b3e1b9568de11c581a42b1fc953d35fb0",
       "last_update": "2026-11-23T06:59:16+08:00"
     },
@@ -1427,7 +1427,7 @@
       "author": "knutwurst",
       "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
       "version": "v0.3.20",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "8489503dbc0f66b966c6083bcec1803e66071834101c80d895334605ddb30cae",
       "last_update": "2026-12-28T17:37:24+08:00"
     },
@@ -1466,7 +1466,7 @@
       "author": "itsplk",
       "description": "A clean and intuitive package manager for PS5",
       "version": "v1.5.2",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "ca0917b574e5ddf9bfc9569e4bbda982486bcb143dd3a0574daa859b555e67d4",
       "last_update": "2026-12-29T07:31:13+08:00"
     },
@@ -1492,7 +1492,7 @@
       "author": "rdx-sci01",
       "description": "A native PlayStation 5 game information and statistics overlay",
       "version": "questLamp-stable",
-      "category": "Utilities & Tools",
+      "category": "Monitoring & Debugging",
       "checksum": "1fde4bfe2cba7282cb29e911aa86b58d223d887635f04491b9237235b297ee48",
       "last_update": "2026-12-31T21:25:43+08:00"
     },
@@ -1505,7 +1505,7 @@
       "author": "Marice",
       "description": "PS5 background payload that plays beep tunes and LED colour patterns for homebrew, through a small HTTP API on 127.0.0.1",
       "version": "v0.2.1",
-      "category": "Networking & Servers",
+      "category": "Utilities & Tools",
       "checksum": "823d0f602b010dd137104f8ccfb08334688b48a8299782c8346dc1ce00620786",
       "last_update": "2026-10-20T01:10:33+08:00"
     },
@@ -1518,7 +1518,7 @@
       "author": "marice",
       "description": "The PS5's /data and /mnt as Windows shares (SMB2/3), from a payload",
       "version": "v0.3.0",
-      "category": "Utilities & Tools",
+      "category": "Networking & Servers",
       "checksum": "577ae81e1e6214d74934b7de39a19bd515f30bf76cb0958233092b5d6dfa8dff",
       "last_update": "2026-11-01T03:42:13+08:00"
     },
@@ -1609,7 +1609,7 @@
       "author": "jlozde",
       "description": "",
       "version": "v0.2.3",
-      "category": "Utilities & Tools",
+      "category": "Monitoring & Debugging",
       "checksum": "85515c794acd32258fcfbeeef55519043f9834fce048497b957a4a6697616210",
       "last_update": "2026-11-08T05:28:29+08:00"
     },
@@ -1635,7 +1635,7 @@
       "author": "windystrife",
       "description": "ViceFX: FSR4 upscaling and frame generation for GTA VI on PS5 (fork of Swordpdf/ps5-mvfg)",
       "version": "v1.1.2",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "cf5eff9bae0304ed0cdcc5754f220e74360007a3027e7c26048a41e4bbafe461",
       "last_update": "2026-12-24T13:41:09+08:00"
     },
@@ -1661,7 +1661,7 @@
       "author": "owendswang",
       "description": "A file manager for PS5 with a web UI.",
       "version": "v1.19",
-      "category": "Utilities & Tools",
+      "category": "Files & Saves",
       "checksum": "c1f6cbbb0d38036cb86cb3e76c82e7bdf47d9cb108df84aca08d91b30db4712c",
       "last_update": "2026-12-30T22:54:21+08:00"
     },
@@ -1700,7 +1700,7 @@
       "author": "griches",
       "description": "Crash reports and memory graphs for homebrew on a jailbroken PS5: a resident payload that records every crash with backtraces and graphs each title's memory, with a dashboard on your network.",
       "version": "v0.1.0",
-      "category": "Utilities & Tools",
+      "category": "Monitoring & Debugging",
       "checksum": "f5289ed268a0549d593ffcdca41ce86312ccaf76995ceea3dd48b076a6c8fc0b",
       "last_update": "2026-10-14T22:51:14+08:00"
     },
@@ -1713,7 +1713,7 @@
       "author": "junleb",
       "description": "PS5 Console 一体化 PS5 本地控制中心，将游戏挂载、存档管理、USB 手柄兼容、FTP、风扇温控和 ELF 管理整合到一个 Payload 与 Web UI 中。  当前项目用于已具备 Payload 运行环境的 PS5。请仅处理你合法拥有的游戏与存档，并自行承担测试第三方 Payload、修改系统数据库和挂载镜像的风险。",
       "version": "6.5.1",
-      "category": "Networking & Servers",
+      "category": "Utilities & Tools",
       "checksum": "95f8d5dbd8e15a1c58d7753d1853395cb2700a8d64f47bd11a816be4cacfa032",
       "last_update": "2026-08-31T19:42:15+08:00"
     },
@@ -1726,7 +1726,7 @@
       "author": "pharaoh2k",
       "description": "PS5 debugger payload - userland TCP wire-protocol server hosted inside SceShellCore. GPL-3.",
       "version": "1.3.5",
-      "category": "Utilities & Tools",
+      "category": "Monitoring & Debugging",
       "checksum": "a71392faca9a02439973f82daac72180f22a1bae1054b6f3d8dae81af22bddf1",
       "last_update": "2026-12-28T00:12:48+08:00"
     },
@@ -1739,7 +1739,7 @@
       "author": "tojala1998",
       "description": "Read-only PlayStation 5 hardware diagnostics, live system monitoring, and DxDiag-style reporting for jailbroken consoles.",
       "version": "v1.0.1",
-      "category": "Utilities & Tools",
+      "category": "Monitoring & Debugging",
       "checksum": "6223f0582937deab5a06ada24c1e3fb5f8261cdfb89708ddf0c16fb6869da084",
       "last_update": "2026-10-25T04:25:14+08:00"
     },
@@ -1765,7 +1765,7 @@
       "author": "heni0xyz",
       "description": "USB save backup utility for jailbroken PS5’s",
       "version": "v4",
-      "category": "Utilities & Tools",
+      "category": "Files & Saves",
       "checksum": "4ad1d8c60e62a0a8a1e55c5241116e9b5a6e7e14f7989e7fa3b62ef862e0e844",
       "last_update": "2026-11-29T22:59:46+08:00"
     },
@@ -1830,7 +1830,7 @@
       "author": "armanate",
       "description": "Unlocks 60 FPS in Red Dead Redemption 2 (PS4, v1.32) on a jailbroken PS5.",
       "version": "v2.0",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "646ecb71e80415ab9d9c651539451d38ee0052a5997f7ef7504a42932c7f8261",
       "last_update": "2026-10-11T01:34:15+08:00"
     },
@@ -1856,7 +1856,7 @@
       "author": "earthonion",
       "description": "",
       "version": "latest-testing",
-      "category": "Utilities & Tools",
+      "category": "Networking & Servers",
       "checksum": "007c5a67d23483477bdc4eaaae831155cb21a3c2928cada9a9d6980530399c6f",
       "last_update": "2026-11-02T04:20:26+08:00"
     },
@@ -1869,7 +1869,7 @@
       "author": "drakmor",
       "description": "Automated background auto-mounter payload for jailbroken PS5 consoles. Detects, mounts, and installs game backups from internal or external storage, with support for UFS, exFAT, PFS, and nested compressed PFS containers.",
       "version": "1.17beta13b",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
       "last_update": "2026-12-24T01:28:46+08:00"
     },
@@ -1882,7 +1882,7 @@
       "author": "Muhammad939",
       "description": "A PS5 homebrew ELF payload to rip game discs and installed titles to an exFAT USB drive with SHA-256 verification and a console-style web UI. Outputs mount-ready backups and burnable disc images for PC Blu-ray burners (PS5 drive is read-only).",
       "version": "v1.0.3",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "71992fd5f8a5cfbcce6defa7b1c02766826d4ef5687ebeccee0962cc9b19db33",
       "last_update": "2026-12-07T18:08:51+08:00"
     },
@@ -1947,7 +1947,7 @@
       "author": "bizkut",
       "description": "PS5 UnRAR payload for extracting homebrew archives",
       "version": "v1.4.0",
-      "category": "Utilities & Tools",
+      "category": "Files & Saves",
       "checksum": "2ef04b0bc8fc1932b29da1a53336c40ed0a3f6a945a0746bef2e5dde52149701",
       "last_update": "2026-06-18T22:24:15+08:00"
     },
@@ -1960,7 +1960,7 @@
       "author": "ZiZc3",
       "description": "VI patches for PS5",
       "version": "v1.9.5",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "last_update": "2026-12-07T02:15:24+08:00"
     },
@@ -1973,7 +1973,7 @@
       "author": "Clippy95",
       "description": "Quick Spectral Super Resolution for Grand Theft Auto VI on PS5.",
       "version": "b12",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "fbcb1f8e3ba0e25fd12bd87abbd3c33448cd9248eaf557f1b90c16eefe58962c",
       "last_update": "2026-12-31T15:33:01+08:00"
     },
@@ -1986,7 +1986,7 @@
       "author": "vyouweiyou",
       "description": "Offline PS5 native 4K HUD & supplementary subtitles for GTA VI: Police Radio, NPC (bar/overhead), Radio DJ & scrolling lyrics, bilingual mode, 4K menu & multi-lang.",
       "version": "v0.13.0",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "c9411d5949255682df510a18b0f6a0407c84cf84d5f26d292418bd939bfeba95",
       "last_update": "2026-12-29T19:39:26+08:00"
     },
@@ -1999,7 +1999,7 @@
       "author": "HSgod",
       "description": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
       "version": "v2.4.4",
-      "category": "Utilities & Tools",
+      "category": "Games",
       "checksum": "ec3637ce619dadb31b15e117c5bb8e8ac5e974dfebf4fa6d5f79ea151549447c",
       "last_update": "2026-12-27T07:55:09+08:00"
     },
@@ -2012,7 +2012,7 @@
       "author": "flashierpeak",
       "description": "Runs PC mods for GTA VI on PS5, as they are. Beta.",
       "version": "beta-0.36",
-      "category": "Loaders",
+      "category": "Games",
       "checksum": "ddf057bb7f48d49d3444daa68f3492b673565fd86933444975a87b6e5fb100a7",
       "last_update": "2026-12-30T23:09:09+08:00"
     },
@@ -2064,7 +2064,7 @@
       "author": "owendswang",
       "description": "A separate extraction helper based on 7zip for PS5 Web File Manager.",
       "version": "v26.06-1",
-      "category": "Utilities & Tools",
+      "category": "Files & Saves",
       "checksum": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e",
       "last_update": "2026-12-23T01:38:27+08:00"
     },
