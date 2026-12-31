@@ -2,6 +2,19 @@
   "name": "lucaszhongsj/ps5-payloads-atlas",
   "payloads": [
     {
+      "id": "007-first-light-ps5",
+      "name": "007-First-Light-PS5",
+      "filename": "bond-server-0.4.1.elf",
+      "url": "https://github.com/theghostonline1/007-First-Light-PS5/releases/download/v0.4.2/bond-server-0.4.1.elf",
+      "source": "https://github.com/theghostonline1/007-first-light-ps5",
+      "author": "theghostonline",
+      "description": "007 First Light online on a jailbroken PS5, with the whole backend inside the payload. No PC needed.",
+      "version": "v0.4.2",
+      "category": "Utilities & Tools",
+      "checksum": "0bc2ba558cc7adfb2d0bd69e268c12125bacb3d2cfe9c7722e01d54da5eca60a",
+      "last_update": "2026-12-28T01:00:18+08:00"
+    },
+    {
       "id": "anypad-ps5",
       "name": "Any-Pad-ps5",
       "filename": "anypad-ps5-0.9.5-beta.elf",
@@ -704,6 +717,19 @@
       "last_update": "2026-12-25T10:41:53+08:00"
     },
     {
+      "id": "nuvio-ps5",
+      "name": "Nuvio-PS5",
+      "filename": "nuvio-ps5.elf",
+      "url": "https://github.com/theghostonline1/Nuvio-PS5/releases/download/v1.9.2/nuvio-ps5.elf",
+      "source": "https://github.com/theghostonline1/nuvio-ps5",
+      "author": "theghostonline",
+      "description": "Nuvio as a PS5 app, with a native 4K HDR player built for the console's own video hardware.",
+      "version": "v1.9.2",
+      "category": "Utilities & Tools",
+      "checksum": "68303080b5054a6c3c4dd983c95a75ea99fac23864c76834fdcd6ad350b2f3d0",
+      "last_update": "2026-12-28T00:49:22+08:00"
+    },
+    {
       "id": "omnipad-ps5",
       "name": "OmniPad-PS5",
       "filename": "omnipad-ps5-1.0.4.elf",
@@ -1146,6 +1172,19 @@
       "last_update": "2026-10-02T14:39:43+08:00"
     },
     {
+      "id": "ps5-game-updater",
+      "name": "PS5-Game-Updater",
+      "filename": "game-updater.elf",
+      "url": "https://github.com/theghostonline1/PS5-Game-Updater/releases/download/v1.1.2/game-updater.elf",
+      "source": "https://github.com/theghostonline1/ps5-game-updater",
+      "author": "theghostonline",
+      "description": "Update your installed PS5 games in a few taps, on the console. Finds the newest official update for each game and installs it, and applies a backport when an update needs a newer firmware than yours. No PC needed.",
+      "version": "v1.1.2",
+      "category": "Utilities & Tools",
+      "checksum": "3a21c41c901c29536e3e1a303861f8d4000c76957f52ea482eff8220d125759c",
+      "last_update": "2026-12-12T16:47:41+08:00"
+    },
+    {
       "id": "ps5-hass-payload",
       "name": "ps5-hass-payload",
       "filename": "ps5-hass.elf",
@@ -1261,6 +1300,19 @@
       "category": "Utilities & Tools",
       "checksum": "b58684ee7e72b81f8da25c0c2ed80276c3f07bfab84722df306085463e48b302",
       "last_update": "2026-12-10T22:34:18+08:00"
+    },
+    {
+      "id": "ps5-lz4-compression",
+      "name": "PS5-LZ4-Compression",
+      "filename": "lz4-compression.elf",
+      "url": "https://github.com/theghostonline1/PS5-LZ4-Compression/releases/download/v1.6.6/lz4-compression.elf",
+      "source": "https://github.com/theghostonline1/ps5-lz4-compression",
+      "author": "theghostonline",
+      "description": "Shrink PS5 games on the console itself with LZ4 asset packs and .ffpfsc compression.",
+      "version": "v1.6.6",
+      "category": "Utilities & Tools",
+      "checksum": "d4c19c5711b996d1901b72714b8026dbd57c3538e346655289cfb6fd7ddfca1e",
+      "last_update": "2026-12-28T00:43:48+08:00"
     },
     {
       "id": "ps5-mcp",
@@ -1872,6 +1924,19 @@
       "category": "Utilities & Tools",
       "checksum": "2ef04b0bc8fc1932b29da1a53336c40ed0a3f6a945a0746bef2e5dde52149701",
       "last_update": "2026-06-18T22:24:15+08:00"
+    },
+    {
+      "id": "vi.qssr",
+      "name": "VI.QSSR",
+      "filename": "vi.qssr.elf",
+      "url": "https://github.com/Clippy95/VI.QSSR/releases/download/b12/VI.QSSR.elf",
+      "source": "https://github.com/clippy95/vi.qssr",
+      "author": "Clippy95",
+      "description": "Quick Spectral Super Resolution for Grand Theft Auto VI on PS5.",
+      "version": "b12",
+      "category": "Utilities & Tools",
+      "checksum": "fbcb1f8e3ba0e25fd12bd87abbd3c33448cd9248eaf557f1b90c16eefe58962c",
+      "last_update": "2026-12-31T15:33:01+08:00"
     },
     {
       "id": "vicehud-native",
