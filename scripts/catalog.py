@@ -889,6 +889,33 @@ def load_observations(settings: Settings) -> dict[str, dict]:
         return {}
 
 
+def known_canon_map(settings: Settings) -> dict[str, str]:
+    """{normalised slot url: canonical repo url} from the last successful observation.
+
+    A repo that redirects (theghostonline.dev -> github.com/theghostonline1)
+    reports its GitHub URL in `canon` on a good run. Keeping that identity
+    mapping across runs lets a later failed run still recognise which published
+    record belongs to this slot, without guessing from URL strings.
+    """
+    canon = {}
+    for key, fact in load_observations(settings).items():
+        value = fact.get("canon") or ""
+        if value:
+            canon[key] = normalize_repo_url(value)
+    return canon
+
+
+def carry_known_canon(facts: dict[str, dict], known: dict[str, str]) -> None:
+    """Fill `canon` on failed observations from prior runs, in place.
+
+    Only `canon` is carried — `reason` and the empty asset fields stay untouched
+    so a failed observation never looks like a successful one.
+    """
+    for key, fact in facts.items():
+        if not fact.get("canon") and known.get(key):
+            fact["canon"] = known[key]
+
+
 # ─── build: shape into the client catalogue ──────────────────────────
 # Pure: no network, no globals. The only section that knows what `payloads.json`
 # looks like. Everything it needs arrives as arguments — slots, facts, and a
@@ -1169,7 +1196,8 @@ def build(settings: Settings, slots: dict, facts: dict) -> tuple[dict, dict]:
         reason = observed.get("reason", "")
 
         if reason:
-            fallback = _fallback(slot, key, reason, previous_records, counters)
+            fallback = _fallback(slot, key, observed.get("canon") or "", reason,
+                                 previous_records, counters)
             if fallback is None:
                 continue
             item, canon = fallback
@@ -1194,19 +1222,21 @@ def build(settings: Settings, slots: dict, facts: dict) -> tuple[dict, dict]:
     return document, counters
 
 
-def _fallback(slot: dict, key: str, reason: str, previous: dict, counters: dict):
+def _fallback(slot: dict, key: str, canon: str, reason: str, previous: dict, counters: dict):
     """What to publish when observation failed: the last good record, if there was one.
 
     A repo that resolved before is republished — its category re-derived under
     the current rules and manual overrides — because a transient fetch failure
     must neither yank an installable payload out of users' catalogues nor
-    freeze an outdated classification. A
-    repo that has never resolved has nothing installable to offer: the client's
-    own spec requires a filename, so publishing an empty-shaped entry would put
-    a broken row into its catalogue. The record lives in the facts instead and
-    returns by itself once the repo resolves.
+    freeze an outdated classification. `canon`, when a prior successful run
+    learned a redirect, locates the previous record even though its `source`
+    differs from this slot's URL. A repo that never resolved has nothing
+    installable to offer: the client's own spec requires a filename, so
+    publishing an empty-shaped entry would put a broken row into its catalogue.
+    The record lives in the facts instead and returns by itself once the repo
+    resolves.
     """
-    reused = previous.get(key)
+    reused = previous.get(key) or (previous.get(canon) if canon else None)
     if reused:
         print(f"  carry-over: {slot['repo_url']} kept from the last published run")
         counters["carried"] += 1

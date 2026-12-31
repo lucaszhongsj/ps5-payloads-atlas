@@ -52,6 +52,15 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.x'
+      # Keep known slot -> canonical repo mappings across runs so a slot that
+      # redirects (and whose previous record is filed under its canonical URL)
+      # can still be carried over when a fetch fails.
+      - name: Cache release observations
+        uses: actions/cache@v4
+        with:
+          path: build/releases.json
+          key: release-observations-${{ github.run_id }}
+          restore-keys: release-observations-
 
       # 0) Unit tests: the pure logic of catalog.py, run before anything touches the network.
       - name: Unit tests

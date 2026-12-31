@@ -893,6 +893,47 @@ class FailurePath(unittest.TestCase):
             self.assertEqual(counters["placeholder"], 1)
             self.assertEqual(counters["carried"], 0)
 
+    def test_redirected_slot_carries_over_via_prior_known_canon(self):
+        # A slot URL differs from the published record's `source` (an upstream
+        # redirect or rename). When a later fetch fails, carry-over must still
+        # find that record through the canon learned on a prior good run,
+        # while two distinct forks of the same repo name never match by guess.
+        with TemporaryDirectory() as tmp:
+            settings = write(Path(tmp),
+                             additional=["https://forgejo.example.org/owner/tool"],
+                             snapshots={"feed.json": ["https://github.com/fork/tool"]})
+            settings.facts_file.parent.mkdir(parents=True)
+            settings.facts_file.write_text(json.dumps({"observations": {
+                "https://forgejo.example.org/owner/tool": {
+                    "repo": "https://forgejo.example.org/owner/tool",
+                    "canon": "https://github.com/new-owner/tool"},
+            }}), encoding="utf-8")
+            settings.catalogue_file.write_text(json.dumps({"name": "x", "payloads": [
+                {"id": "tool", "source": "https://github.com/new-owner/tool", "name": "Tool",
+                 "filename": "tool.elf", "url": "https://example/tool.elf",
+                 "version": "v1.0", "checksum": "a" * 64, "category": "Utilities & Tools"}]}),
+                encoding="utf-8")
+            slot_map, _ = quiet(lambda: slots(settings))
+            facts = {
+                "https://forgejo.example.org/owner/tool":
+                    fact("https://forgejo.example.org/owner/tool",
+                         reason="no release found (or repo unreachable)"),
+                "https://github.com/fork/tool":
+                    fact("https://github.com/fork/tool",
+                         reason="no release found (or repo unreachable)"),
+            }
+            known = catalog.known_canon_map(settings)
+            catalog.carry_known_canon(facts, known)
+            self.assertEqual(facts["https://forgejo.example.org/owner/tool"]["canon"],
+                             "https://github.com/new-owner/tool")
+            self.assertTrue(facts["https://forgejo.example.org/owner/tool"]["reason"])
+            self.assertEqual(facts["https://forgejo.example.org/owner/tool"]["asset_url"], "")
+            document, counters = build(settings, slot_map, facts)
+        self.assertEqual(counters["carried"], 1)
+        self.assertEqual(counters["placeholder"], 1)
+        sources = {p["source"] for p in document["payloads"]}
+        self.assertEqual(sources, {"https://github.com/new-owner/tool"})
+
 
 # ─── icons: owner avatars ────────────────────────────────────────────
 

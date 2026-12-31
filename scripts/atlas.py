@@ -49,7 +49,9 @@ def cmd_build(settings: Settings, argv: list[str]) -> None:
                      "run once without it first")
         print(f"Reusing {len(facts)} observations from {settings.facts_file.name}")
     else:
+        known_canon = catalog.known_canon_map(settings)
         facts = catalog.observe(active)
+        catalog.carry_known_canon(facts, known_canon)
         catalog.save_observations(settings, facts)
 
     document, counters = catalog.build(settings, slots, facts)
