@@ -14,6 +14,10 @@ body:
         - scripts/ (catalogue pipeline)
         - CI workflow (.github/workflows/)
         - Rendered pages (https://lucaszhongsj.github.io/ps5-payloads-atlas/)
+        - Catalogue icons (icons.json, icon_key)
+        - Payload categories
+        - Catalogue format & CN mirror (payloads.json, payloads-cn.json)
+        - Issue templates & contribution channels
         - Documentation (README, AGENTS.md)
         - Other
     validations:
