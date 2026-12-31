@@ -1133,6 +1133,7 @@ class SitePackaging(unittest.TestCase):
                          'data-copy="https://cdn.jsdelivr.net/gh/lucaszhongsj/ps5-payloads-atlas@main/payloads-cn.json"'):
             self.assertIn(expected, page)
         # catalogue text is rendered as text nodes, never as HTML
+        self.assertIn("issues/new?template=add-repo.yml", page)
         self.assertNotIn("innerHTML", page)
 
     def test_site_packs_page_catalogues_and_icons(self):
