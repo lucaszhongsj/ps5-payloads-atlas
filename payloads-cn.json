@@ -2131,14 +2131,14 @@
       "id": "vicehud-native",
       "name": "ViceHUD-Native",
       "filename": "vicehud-native.elf",
-      "url": "https://gh-proxy.com/https://github.com/vyouweiyou/ViceHUD-Native/releases/download/v0.13.0/ViceHUD-Native.elf",
+      "url": "https://gh-proxy.com/https://github.com/vyouweiyou/ViceHUD-Native/releases/download/v0.14.0/ViceHUD-Native.elf",
       "source": "https://github.com/vyouweiyou/vicehud-native",
       "author": "vyouweiyou",
       "description": "Offline PS5 native 4K HUD & supplementary subtitles for GTA VI: Police Radio, NPC (bar/overhead), Radio DJ & scrolling lyrics, bilingual mode, 4K menu & multi-lang.",
-      "version": "v0.13.0",
+      "version": "v0.14.0",
       "category": "Games",
-      "checksum": "c9411d5949255682df510a18b0f6a0407c84cf84d5f26d292418bd939bfeba95",
-      "last_update": "2026-12-29T19:39:26+08:00",
+      "checksum": "fb637ed70a80085a55aba4b20f5939ef6e7163fa2ffd507e8ffabadea315e9c1",
+      "last_update": "2027-01-01T01:53:11+08:00",
       "icon_key": "6423f257261af0dc3d128aed41294144493ff03ae8347774f3a1205ce8793158"
     },
     {

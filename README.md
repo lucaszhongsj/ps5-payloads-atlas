@@ -198,7 +198,7 @@ The full catalogue as of the last scheduled build:
 | [bizkut/unrar-ps5](https://github.com/bizkut/unrar-ps5) | `v1.4.0` | Files & Saves | PS5 UnRAR payload for extracting homebrew archives | `2026-06-18` |
 | [zizc3/vi-patch](https://github.com/zizc3/vi-patch) | `v1.9.5` | Games | VI patches for PS5 | `2026-12-07` |
 | [clippy95/vi.qssr](https://github.com/clippy95/vi.qssr) | `b12` | Games | Quick Spectral Super Resolution for Grand Theft Auto VI on PS5. | `2026-12-31` |
-| [vyouweiyou/vicehud-native](https://github.com/vyouweiyou/vicehud-native) | `v0.13.0` | Games | Offline PS5 native 4K HUD & supplementary subtitles for GTA VI: Police Radio, NPC (bar/overhead), Radio DJ &… | `2026-12-29` |
+| [vyouweiyou/vicehud-native](https://github.com/vyouweiyou/vicehud-native) | `v0.14.0` | Games | Offline PS5 native 4K HUD & supplementary subtitles for GTA VI: Police Radio, NPC (bar/overhead), Radio DJ &… | `2027-01-01` |
 | [hsgod/vicetuner](https://github.com/hsgod/vicetuner) | `v2.4.4` | Games | Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever befo… | `2026-12-27` |
 | [flashierpeak/vimodloader](https://github.com/flashierpeak/vimodloader) | `beta-0.36` | Games | Runs PC mods for GTA VI on PS5, as they are. Beta. | `2026-12-30` |
 | [ps5-payload-dev/websrv](https://github.com/ps5-payload-dev/websrv) | `v0.34` | Networking & Servers | A web server for jailbroken PS5s that accepts connections on port 8080 | `2026-08-03` |
