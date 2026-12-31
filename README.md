@@ -41,12 +41,11 @@ A CI job rebuilds the catalogue from upstream releases every 6 hours.
 The full catalogue as of the last scheduled build:
 
 <!-- STATS_START -->
-**165 records** — Categories: Utilities & Tools 63, Games 32, Networking & Servers 21, Monitoring & Debugging 18, Files & Saves 14, System & Jailbreak 9, Loaders 8.
+**162 records** — Categories: Utilities & Tools 62, Games 30, Networking & Servers 21, Monitoring & Debugging 18, Files & Saves 14, System & Jailbreak 9, Loaders 8.
 <!-- STATS_END -->
 <!-- PAYLOADS_START -->
 | Source | Version | Category | Description | Updated |
 | --- | --- | --- | --- | --- |
-| [theghostonline1/007-first-light-ps5](https://github.com/theghostonline1/007-first-light-ps5) | `v0.4.2` | Games | 007 First Light online on a jailbroken PS5, with the whole backend inside the payload. No PC needed. | `2026-12-28` |
 | [elmonomalva0/any-pad-ps5](https://codeberg.org/elmonomalva0/any-pad-ps5) | `v0.9.5-beta` | Utilities & Tools | Free your PS5 from the DualSense | `2026-10-15` |
 | [blitzaceking-ux/anyace-ps5](https://github.com/blitzaceking-ux/anyace-ps5) | `v0.9.3-beta` | Utilities & Tools | Any controller on a jailbroken PS5: DualShock 4, Xbox, Switch Pro, 8BitDo, 2.4G dongles and any Bluetooth/USB… | `2026-11-17` |
 | [porhe911/app-title](https://github.com/porhe911/app-title) | `v0.2.17` | Utilities & Tools | Standalone PS5 ELF payload for game and application title IDs, configurable placement and colours, and a Medi… | `2026-11-26` |
@@ -102,7 +101,6 @@ The full catalogue as of the last scheduled build:
 | [zerodayofficial/noupdate](https://github.com/zerodayofficial/noupdate) | `v1.0.0` | Utilities & Tools | — | `2026-11-21` |
 | [earthonion/np-fake-signin](https://git.etawen.dev/earthonion/np-fake-signin) | `v1.4` | Utilities & Tools | — | `2026-10-02` |
 | [earthonion/np-fake-signin](https://github.com/earthonion/np-fake-signin) | `v1.5` | Utilities & Tools | Sets PSN state to "signed in" on PS4/PS5 | `2026-12-25` |
-| [theghostonline1/nuvio-ps5](https://github.com/theghostonline1/nuvio-ps5) | `v1.9.2` | Utilities & Tools | Nuvio as a PS5 app, with a native 4K HDR player built for the console's own video hardware. | `2026-12-28` |
 | [diegobarbosaa/omnipad-ps5](https://github.com/diegobarbosaa/omnipad-ps5) | `v1.0.4-hotfix1` | Utilities & Tools | Universal controller engine & Web Dashboard for PlayStation 5 (FW 7.00 - 13.60) | `2026-10-06` |
 | [aydencharles/onionhen](https://github.com/aydencharles/onionhen) | `v1.1.0` | System & Jailbreak | Yet another toolbox for jailbroken PS5 | `2026-12-29` |
 | [jamesst20/openleonidamenu](https://github.com/jamesst20/openleonidamenu) | `v0.8.0-menu` | Games | — | `2026-12-31` |
@@ -138,7 +136,6 @@ The full catalogue as of the last scheduled build:
 | [swordpdf/ps5-fgng](https://github.com/swordpdf/ps5-fgng) | `v1.0.0` | Games | FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set fro… | `2026-12-20` |
 | [juma-sayeh/ps5-file-explorer](https://github.com/juma-sayeh/ps5-file-explorer) | `v0.2.1` | Files & Saves | Browser-based PS5 file explorer payload | `2026-06-19` |
 | [gcoding97/ps5-game-compressor](https://github.com/gcoding97/ps5-game-compressor) | `v1.1.1` | Games | Standalone PS5 payload for compressing, unpacking, validating, and repairing ShadowMountPlus-mounted games | `2026-10-02` |
-| [theghostonline1/ps5-game-updater](https://github.com/theghostonline1/ps5-game-updater) | `v1.1.2` | Games | Update your installed PS5 games in a few taps, on the console. Finds the newest official update for each game… | `2026-12-12` |
 | [phynix88/ps5-hass-payload](https://github.com/phynix88/ps5-hass-payload) | `v0.4.2` | Monitoring & Debugging | PS5 payload (jailbroken consoles) that connects the console to Home Assistant: state, apps with covers, launc… | `2026-11-07` |
 | [junmoxiaoqiu/ps5-heatline](https://github.com/junmoxiaoqiu/ps5-heatline) | `v0.1.1` | Monitoring & Debugging | Live hardware and game-performance monitor for jailbroken PS5: temperatures, fan, power, clocks, CPU/RAM/stor… | `2026-11-19` |
 | [heydemoura/ps5-hltb](https://github.com/heydemoura/ps5-hltb) | `v0.3.0` | Utilities & Tools | PS5 native home-screen HowLongToBeat Main Story completion times | `2026-12-30` |

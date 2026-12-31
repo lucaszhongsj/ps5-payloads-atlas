@@ -2,19 +2,6 @@
   "name": "lucaszhongsj/ps5-payloads-atlas",
   "payloads": [
     {
-      "id": "007-first-light-ps5",
-      "name": "007-First-Light-PS5",
-      "filename": "bond-server-0.4.1.elf",
-      "url": "https://github.com/theghostonline1/007-First-Light-PS5/releases/download/v0.4.2/bond-server-0.4.1.elf",
-      "source": "https://github.com/theghostonline1/007-first-light-ps5",
-      "author": "theghostonline",
-      "description": "007 First Light online on a jailbroken PS5, with the whole backend inside the payload. No PC needed.",
-      "version": "v0.4.2",
-      "category": "Games",
-      "checksum": "0bc2ba558cc7adfb2d0bd69e268c12125bacb3d2cfe9c7722e01d54da5eca60a",
-      "last_update": "2026-12-28T01:00:18+08:00"
-    },
-    {
       "id": "anypad-ps5",
       "name": "Any-Pad-ps5",
       "filename": "anypad-ps5-0.9.5-beta.elf",
@@ -150,7 +137,7 @@
       "filename": "breeze.elf",
       "url": "https://github.com/MiladRTX/Breeze/releases/download/v1.9.2/breeze.elf",
       "source": "https://github.com/miladrtx/breeze",
-      "author": "MiladRTX",
+      "author": "miladrtx",
       "description": "Custom fan curve for the PS5: a payload with a web panel and a home screen app. Live CPU and GPU temps, 24-hour history and presets.",
       "version": "v1.9.2",
       "category": "Utilities & Tools",
@@ -579,7 +566,7 @@
       "filename": "kstuff-ng-p2k-1.06.4.elf",
       "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff-ng-p2k-1.06.4.elf",
       "source": "https://github.com/pharaoh2k/kstuff-ng-p2k",
-      "author": "Pharaoh2k",
+      "author": "pharaoh2k",
       "description": "",
       "version": "v1.06-p2k.4",
       "category": "System & Jailbreak",
@@ -683,7 +670,7 @@
       "filename": "nexhen-ps5.elf",
       "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
       "source": "https://github.com/itsjokerzz/nexhen",
-      "author": "ItsJokerZz",
+      "author": "itsjokerzz",
       "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
       "version": "v1.50",
       "category": "System & Jailbreak",
@@ -728,19 +715,6 @@
       "category": "Utilities & Tools",
       "checksum": "6033b233b5b8441f4a4271b20333e58251f8c58d8dc4fd4ec557cfc9ce0ba15b",
       "last_update": "2026-12-25T10:41:53+08:00"
-    },
-    {
-      "id": "nuvio-ps5",
-      "name": "Nuvio-PS5",
-      "filename": "nuvio-ps5.elf",
-      "url": "https://github.com/theghostonline1/Nuvio-PS5/releases/download/v1.9.2/nuvio-ps5.elf",
-      "source": "https://github.com/theghostonline1/nuvio-ps5",
-      "author": "theghostonline",
-      "description": "Nuvio as a PS5 app, with a native 4K HDR player built for the console's own video hardware.",
-      "version": "v1.9.2",
-      "category": "Utilities & Tools",
-      "checksum": "68303080b5054a6c3c4dd983c95a75ea99fac23864c76834fdcd6ad350b2f3d0",
-      "last_update": "2026-12-28T00:49:22+08:00"
     },
     {
       "id": "omnipad-ps5",
@@ -1196,19 +1170,6 @@
       "category": "Games",
       "checksum": "5fec05b8a3cb89bafbc97970d5d68d9f31e6fcde873b5523243890e50836592b",
       "last_update": "2026-10-02T14:39:43+08:00"
-    },
-    {
-      "id": "ps5-game-updater",
-      "name": "PS5-Game-Updater",
-      "filename": "game-updater.elf",
-      "url": "https://github.com/theghostonline1/PS5-Game-Updater/releases/download/v1.1.2/game-updater.elf",
-      "source": "https://github.com/theghostonline1/ps5-game-updater",
-      "author": "theghostonline",
-      "description": "Update your installed PS5 games in a few taps, on the console. Finds the newest official update for each game and installs it, and applies a backport when an update needs a newer firmware than yours. No PC needed.",
-      "version": "v1.1.2",
-      "category": "Games",
-      "checksum": "3a21c41c901c29536e3e1a303861f8d4000c76957f52ea482eff8220d125759c",
-      "last_update": "2026-12-12T16:47:41+08:00"
     },
     {
       "id": "ps5-hass-payload",
