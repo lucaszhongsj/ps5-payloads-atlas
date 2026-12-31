@@ -11,7 +11,6 @@ import contextlib
 import hashlib
 import io
 import json
-import os
 import subprocess
 import sys
 import unittest
@@ -1044,39 +1043,43 @@ class Write(unittest.TestCase):
 # ─── site packaging (pure functions) ─────────────────────────────────
 
 class SitePackaging(unittest.TestCase):
-    def test_title_is_extracted_from_the_first_heading(self):
-        page = catalog.page_html("<h1>My Atlas</h1><p>x</p>")
-        self.assertIn("<title>My Atlas</title>", page)
-        self.assertIn("<h1>My Atlas</h1>", page)
+    def test_page_is_a_catalogue_app_with_direct_file_links(self):
+        page = catalog.page_html()
+        self.assertIn("<!DOCTYPE html>", page)
+        self.assertIn("<title>PS5 Payloads Atlas</title>", page)
+        for expected in ('href="payloads.json"', 'href="payloads-cn.json"', 'href="icons.json"',
+                         "fetch('payloads.json')", "fetch('icons.json')", 'id="search"',
+                         'id="filters"',
+                         'data-copy="https://lucaszhongsj.github.io/ps5-payloads-atlas/payloads.json"',
+                         'data-copy="https://cdn.jsdelivr.net/gh/lucaszhongsj/ps5-payloads-atlas@main/payloads-cn.json"'):
+            self.assertIn(expected, page)
+        # catalogue text is rendered as text nodes, never as HTML
+        self.assertNotIn("innerHTML", page)
 
-    def test_markdown_without_heading_falls_back_to_default_title(self):
-        page = catalog.page_html("<p>no heading</p>")
-        self.assertIn("<title>ps5-payloads-atlas</title>", page)
-
-    def test_site_packs_the_cn_catalogue_when_present(self):
+    def test_site_packs_page_catalogues_and_icons(self):
         with TemporaryDirectory() as tmp:
             settings = Settings(root=Path(tmp))
-            settings.readme_file.write_text("# Atlas\n", encoding="utf-8")
-            settings.catalogue_file.write_text('{"name": "x", "payloads": []}', encoding="utf-8")
+            settings.catalogue_file.write_text(
+                '{"name": "x", "icons_url": "icons.json", "payloads": []}', encoding="utf-8")
             settings.cn_catalogue_file.write_text(
                 '{"name": "x (CN proxy)", "payloads": []}', encoding="utf-8")
-            with mock.patch.object(catalog, "render_markdown", return_value="<h1>Atlas</h1>"), \
-                    mock.patch.dict(os.environ, {"GH_TOKEN": "test"}):
-                quiet(lambda: atlas.cmd_site(settings, []))
+            settings.icons_file.write_text('{"icons": {}}', encoding="utf-8")
+            quiet(lambda: atlas.cmd_site(settings, []))
+            self.assertEqual((settings.site_dir / "index.html").read_text(encoding="utf-8"),
+                             catalog.page_html())
             self.assertTrue((settings.site_dir / "payloads.json").exists())
             self.assertTrue((settings.site_dir / "payloads-cn.json").exists())
-
-    def test_site_packs_icons_file_when_present(self):
-        with TemporaryDirectory() as tmp:
-            settings = Settings(root=Path(tmp))
-            settings.readme_file.write_text("# Atlas\n", encoding="utf-8")
-            settings.catalogue_file.write_text('{"name": "x", "payloads": []}', encoding="utf-8")
-            settings.icons_file.write_text('{"icons": {}}', encoding="utf-8")
-            with mock.patch.object(catalog, "render_markdown", return_value="<h1>Atlas</h1>"), \
-                    mock.patch.dict(os.environ, {"GH_TOKEN": "test"}):
-                quiet(lambda: atlas.cmd_site(settings, []))
             self.assertEqual((settings.site_dir / "icons.json").read_text(encoding="utf-8"),
                              '{"icons": {}}')
+
+    def test_site_packs_without_optional_files(self):
+        with TemporaryDirectory() as tmp:
+            settings = Settings(root=Path(tmp))
+            settings.catalogue_file.write_text('{"name": "x", "payloads": []}', encoding="utf-8")
+            quiet(lambda: atlas.cmd_site(settings, []))
+            self.assertTrue((settings.site_dir / "index.html").exists())
+            self.assertFalse((settings.site_dir / "payloads-cn.json").exists())
+            self.assertFalse((settings.site_dir / "icons.json").exists())
 
 
 # ─── CN proxy view ──────────────────────────────────────────────────

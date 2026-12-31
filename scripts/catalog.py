@@ -219,16 +219,6 @@ def forgejo_api(host: str, endpoint: str):
         return None
 
 
-def render_markdown(text: str, token: str) -> str:
-    """GitHub renders GFM for us, so the page matches the repository exactly."""
-    request = urllib.request.Request(
-        "https://api.github.com/markdown",
-        data=json.dumps({"text": text, "mode": "gfm"}).encode(),
-        headers={"Authorization": f"bearer {token}", "Content-Type": "application/json"},
-    )
-    return urllib.request.urlopen(request, timeout=30).read().decode("utf-8")
-
-
 def atomic_write_json(path, document) -> None:
     """Write via a sibling temp file so a crash never truncates a valid artifact."""
     path = str(path)
@@ -1703,35 +1693,520 @@ def write_cn_catalogue(settings: Settings, base: str) -> None:
           f"{urllib.parse.urlparse(base).netloc})")
 
 
-# ─── site: package into a standalone page ────────────────────────────
-# The pure half of packaging: wrap GitHub-rendered markdown in a standalone
-# page. The token/env/network half lives in the CLI (cmd_site).
+# ─── site: the browse page -------------------------------------------
+# Packaging is pure: the page is a static shell that fetches the sibling
+# payloads.json and icons.json at runtime, so the published catalogue stays
+# the one source of data and the page never repeats the README prose.
 
-PAGE_TEMPLATE = """<!DOCTYPE html>
+PAGE_TEMPLATE = r"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title}</title>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-light.css">
+<title>PS5 Payloads Atlas</title>
 <style>
-body {{ box-sizing: border-box; max-width: 980px; margin: 0 auto; padding: 32px 16px; }}
-@media (max-width: 767px) {{ body {{ padding: 16px; }} }}
+:root {
+  --bg: #ffffff;
+  --surface: #f5f5f7;
+  --surface-raised: #ffffff;
+  --ink: #1d1d1f;
+  --muted: #626267;
+  --hairline: rgba(0, 0, 0, .1);
+  --accent: #0071e3;
+  --accent-hover: #0066cc;
+  --link: #0066cc;
+  --nav-bg: rgba(251, 251, 253, .8);
+  --chip-bg: rgba(0, 0, 0, .04);
+  --focus: #0071e3;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000000;
+    --surface: #111111;
+    --surface-raised: #1d1d1f;
+    --ink: #f5f5f7;
+    --muted: #a1a1a6;
+    --hairline: rgba(255, 255, 255, .12);
+    --accent: #0071e3;
+    --accent-hover: #0077ed;
+    --link: #2997ff;
+    --nav-bg: rgba(22, 22, 23, .8);
+    --chip-bg: rgba(255, 255, 255, .1);
+    --focus: #2997ff;
+  }
+}
+* { box-sizing: border-box; }
+::selection { background: rgba(0, 113, 227, .22); }
+html { color-scheme: light dark; scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 16px; line-height: 1.47; font-weight: 400;
+  letter-spacing: -0.02em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-variant-numeric: tabular-nums;
+}
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 8px; }
+button, input { font: inherit; color: inherit; letter-spacing: inherit; }
+code { font-family: ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: -0.01em; }
+
+.nav {
+  position: sticky; top: 0; z-index: 20;
+  background: var(--nav-bg);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid var(--hairline);
+}
+.nav-inner {
+  max-width: 1024px; margin: 0 auto; height: 52px; padding: 0 24px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.nav-brand { font-weight: 600; font-size: 15px; color: var(--ink); letter-spacing: -0.01em; }
+.nav-brand:hover { text-decoration: none; opacity: .8; }
+.nav-links { display: flex; align-items: center; gap: 26px; font-size: 12px; letter-spacing: -0.01em; }
+.nav-links a { color: var(--ink); opacity: .85; }
+.nav-links a:hover { opacity: 1; color: var(--link); text-decoration: none; }
+.nav-cta { background: var(--accent); color: #fff !important; padding: 5px 12px; border-radius: 980px; font-weight: 500; }
+.nav-cta:hover { background: var(--accent-hover); }
+
+.hero { padding: 68px 24px 56px; text-align: center; background: var(--bg); }
+.hero h1 {
+  margin: 0 auto 14px; max-width: 920px;
+  font-size: clamp(42px, 6.4vw, 76px); line-height: 1.05; font-weight: 700; letter-spacing: -0.03em;
+}
+.hero .sub {
+  margin: 0 auto 24px; max-width: 640px;
+  font-size: clamp(19px, 2.2vw, 25px); line-height: 1.3; font-weight: 500; letter-spacing: -0.018em; color: var(--muted);
+}
+.hero-meta { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; font-size: 14px; color: var(--muted); }
+.hero-meta strong { color: var(--ink); font-weight: 600; }
+
+.sources-band { background: var(--surface); padding: 64px 24px; }
+.band-inner { max-width: 860px; margin: 0 auto; }
+.band-head { text-align: center; margin-bottom: 30px; }
+.band-head h2 { margin: 0 0 10px; font-size: clamp(28px, 3.8vw, 44px); line-height: 1.1; letter-spacing: -0.025em; font-weight: 700; }
+.band-head p { margin: 0 auto; color: var(--muted); font-size: 18px; max-width: 620px; }
+
+.segmented { display: flex; justify-content: center; margin: 0 auto 24px; }
+.seg-control { display: inline-flex; padding: 3px; border-radius: 12px; background: var(--chip-bg); }
+.seg-btn {
+  border: 0; background: transparent; padding: 8px 22px; border-radius: 9px;
+  font-size: 14px; font-weight: 500; cursor: pointer; color: var(--muted);
+  transition: background-color 200ms ease, color 200ms ease, box-shadow 200ms ease;
+}
+.seg-btn[aria-pressed="true"] {
+  background: var(--surface-raised); color: var(--ink);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .1), 0 1px 2px rgba(0, 0, 0, .06);
+}
+
+.source-card { background: var(--surface-raised); border-radius: 24px; padding: 28px 30px 26px; text-align: center; }
+.source-card h3 { margin: 0 0 4px; font-size: 20px; font-weight: 600; letter-spacing: -0.018em; }
+.source-card .desc { margin: 0 0 18px; font-size: 14px; color: var(--muted); }
+.url-pill {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  background: var(--bg); border: 1px solid var(--hairline); border-radius: 12px;
+  padding: 10px 10px 10px 16px; margin: 0 auto 18px; text-align: left;
+}
+.url-pill code { font-size: 13px; line-height: 1.45; overflow-wrap: anywhere; color: var(--ink); }
+.icon-btn {
+  flex: 0 0 auto; width: 36px; height: 36px; border-radius: 980px; border: 0; cursor: pointer;
+  background: var(--chip-bg); color: var(--ink); display: grid; place-items: center;
+  transition: transform 120ms ease, background-color 200ms ease;
+}
+.icon-btn:hover { background: rgba(0, 113, 227, .12); color: var(--accent); }
+.icon-btn:active { transform: scale(.94); }
+.icon-btn svg { width: 16px; height: 16px; }
+.pill-row { display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; align-items: center; }
+.btn-blue {
+  display: inline-flex; align-items: center; gap: 6px; background: var(--accent); color: #fff;
+  border: 0; border-radius: 980px; padding: 9px 18px; font-size: 14px; font-weight: 500; cursor: pointer;
+  text-decoration: none; transition: background-color 180ms ease, transform 120ms ease;
+}
+.btn-blue:hover { background: var(--accent-hover); text-decoration: none; color: #fff; }
+.btn-blue:active { transform: scale(.98); }
+.btn-outline {
+  display: inline-flex; align-items: center; gap: 6px; border-radius: 980px; padding: 8px 16px; font-size: 14px; font-weight: 500;
+  text-decoration: none; color: var(--link); box-shadow: inset 0 0 0 1px rgba(0, 113, 227, .35);
+}
+.btn-outline:hover { background: rgba(0, 113, 227, .06); text-decoration: none; }
+
+.howto-line { text-align: center; margin: 18px 0 0; font-size: 14px; color: var(--muted); }
+.howto-line strong { color: var(--ink); font-weight: 600; }
+.files-strip { text-align: center; margin-top: 18px; font-size: 13px; color: var(--muted); }
+.files-strip a { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 12.5px; margin: 0 6px; }
+
+.catalogue { padding: 64px 24px 72px; background: var(--bg); }
+.cat-inner { max-width: 1024px; margin: 0 auto; }
+.cat-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 22px; }
+.cat-head h2 { margin: 0; font-size: clamp(28px, 3.4vw, 40px); font-weight: 700; letter-spacing: -0.025em; }
+.cat-head .count { color: var(--muted); font-size: 14px; }
+
+.search-bar { position: relative; margin-bottom: 16px; }
+.search-bar svg { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; color: var(--muted); pointer-events: none; }
+#search {
+  width: 100%; height: 44px; border: 0; border-radius: 980px; background: var(--surface);
+  padding: 0 44px 0 40px; font-size: 15px; outline: none;
+  transition: box-shadow 180ms ease;
+}
+#search::placeholder { color: var(--muted); }
+#search:focus { box-shadow: 0 0 0 4px rgba(0, 113, 227, .24); }
+.chips { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 18px; }
+.chip {
+  border: 0; border-radius: 980px; background: var(--surface); padding: 6px 14px;
+  font-size: 13px; font-weight: 500; color: var(--ink); cursor: pointer;
+  transition: background-color 180ms ease, color 180ms ease, transform 120ms ease;
+}
+.chip:hover { background: var(--chip-bg); }
+.chip:active { transform: scale(.97); }
+.chip[aria-pressed="true"] { background: var(--accent); color: #fff; }
+.chip span { opacity: .65; margin-left: 4px; font-size: 11.5px; }
+
+.list {
+  background: var(--surface); border-radius: 20px; overflow: hidden;
+  padding: 0 4px;
+}
+.list-head {
+  display: grid; grid-template-columns: minmax(0, 1fr) 112px 138px 92px 26px;
+  gap: 14px; padding: 12px 20px 10px; font-size: 12px; font-weight: 600; color: var(--muted);
+  border-bottom: 1px solid var(--hairline);
+}
+.list-head button { background: none; border: 0; padding: 0; text-align: left; font: inherit; color: inherit; cursor: pointer; }
+.list-head button:hover { color: var(--ink); }
+.rows { }
+.item { border-bottom: 1px solid var(--hairline); }
+.item:last-child { border-bottom: 0; }
+.row {
+  display: grid; grid-template-columns: minmax(0, 1fr) 112px 138px 92px 26px;
+  gap: 14px; align-items: center; padding: 10px 20px; cursor: pointer;
+  width: 100%; background: transparent; border: 0; text-align: left;
+  transition: background-color 150ms ease;
+}
+.row:hover { background: rgba(0, 113, 227, .045); }
+.row[aria-expanded="true"] { background: rgba(0, 113, 227, .06); }
+.r-main { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.r-icon {
+  width: 36px; height: 36px; flex: 0 0 36px; border-radius: 8px; overflow: hidden;
+  background: var(--surface-raised); display: grid; place-items: center; font-weight: 600; font-size: 14px; color: var(--muted);
+}
+.r-icon img { width: 36px; height: 36px; object-fit: cover; display: block; }
+.r-text { min-width: 0; }
+.r-name { font-size: 14.5px; font-weight: 600; letter-spacing: -0.012em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.r-sub { font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.r-cat { font-size: 12.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.r-ver { font-size: 12.5px; font-family: ui-monospace, "SF Mono", Menlo, monospace; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.r-date { font-size: 12px; color: var(--muted); white-space: nowrap; }
+.r-chev { color: var(--muted); display: grid; place-items: center; }
+.r-chev svg { width: 12px; height: 12px; transition: transform 180ms ease; }
+.row[aria-expanded="true"] .r-chev svg { transform: rotate(90deg); color: var(--accent); }
+
+.expand { padding: 2px 20px 16px 68px; background: rgba(0, 113, 227, .03); }
+.expand-desc { margin: 4px 0 12px; font-size: 13.5px; color: var(--ink); max-width: 70ch; }
+.expand-meta { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 12px; color: var(--muted); margin-bottom: 14px; }
+.expand-meta code { font-size: 11.5px; color: var(--ink); }
+.expand-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.expand-actions .btn-blue { padding: 6px 14px; font-size: 13px; }
+.expand-actions .btn-outline { padding: 5px 13px; font-size: 13px; }
+
+.state { text-align: center; color: var(--muted); padding: 40px 20px; font-size: 15px; background: var(--surface); border-radius: 20px; }
+[hidden] { display: none !important; }
+
+.foot { background: var(--surface); border-top: 1px solid var(--hairline); padding: 24px 24px 32px; font-size: 12px; color: var(--muted); }
+.foot-inner { max-width: 1024px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
+.foot a { color: var(--ink); opacity: .75; }
+
+@media (max-width: 760px) {
+  .nav-links { gap: 14px; }
+  .nav-links a.hide-sm { display: none; }
+  .hero { padding: 48px 20px 44px; }
+  .sources-band, .catalogue { padding: 48px 18px; }
+  .source-card { padding: 24px 18px 22px; border-radius: 20px; }
+  .url-pill { flex-wrap: wrap; padding: 12px; }
+  .url-pill .icon-btn { display: none; }
+  .list-head { display: none; }
+  .row { grid-template-columns: minmax(0, 1fr) 24px; padding: 11px 14px; gap: 10px; }
+  .r-cat, .r-ver, .r-date { display: none; }
+  .expand { padding: 0 14px 14px; }
+  .expand-actions .btn-blue, .expand-actions .btn-outline { width: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
 </style>
 </head>
-<body class="markdown-body">
-{body}
+<body>
+<nav class="nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="nav-brand" href="#top">Payloads Atlas</a>
+    <div class="nav-links">
+      <a href="#add">Add Source</a>
+      <a class="hide-sm" href="#catalogue">Catalogue</a>
+      <a href="https://github.com/lucaszhongsj/ps5-payloads-atlas">GitHub</a>
+      <a class="nav-cta" href="payloads.json">payloads.json</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <h1>PS5 Payloads Atlas</h1>
+  <p class="sub">One source URL. The whole community, linked directly from upstream.</p>
+  <div class="hero-meta" id="hero-meta">Loading catalogue…</div>
+</header>
+
+<section class="sources-band" id="add">
+  <div class="band-inner">
+    <div class="band-head">
+      <h2>Add once. Updated every six hours.</h2>
+      <p>Paste a source address into Payload Manager. Every release links straight to the author’s build.</p>
+    </div>
+    <div class="segmented">
+      <div class="seg-control" role="group" aria-label="Choose source">
+        <button type="button" class="seg-btn" data-tab="main" aria-pressed="true">Standard</button>
+        <button type="button" class="seg-btn" data-tab="cn" aria-pressed="false">Mainland China Mirror</button>
+      </div>
+    </div>
+    <div class="source-card" id="card-main">
+      <h3>Standard Source</h3>
+      <p class="desc">Hosted on GitHub Pages. Direct connection, always in sync with the repository.</p>
+      <div class="url-pill">
+        <code>https://lucaszhongsj.github.io/ps5-payloads-atlas/payloads.json</code>
+        <button type="button" class="icon-btn" data-copy="https://lucaszhongsj.github.io/ps5-payloads-atlas/payloads.json" aria-label="Copy standard source URL" title="Copy">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        </button>
+      </div>
+      <div class="pill-row">
+        <button type="button" class="btn-blue" data-copy="https://lucaszhongsj.github.io/ps5-payloads-atlas/payloads.json">Copy Source URL</button>
+        <a class="btn-outline" href="payloads.json">Open payloads.json</a>
+      </div>
+    </div>
+    <div class="source-card" id="card-cn" hidden>
+      <h3>Mainland China Mirror</h3>
+      <p class="desc">Distributed via jsDelivr with release downloads routed through a public proxy. SHA-256 is still verified on every install.</p>
+      <div class="url-pill">
+        <code>https://cdn.jsdelivr.net/gh/lucaszhongsj/ps5-payloads-atlas@main/payloads-cn.json</code>
+        <button type="button" class="icon-btn" data-copy="https://cdn.jsdelivr.net/gh/lucaszhongsj/ps5-payloads-atlas@main/payloads-cn.json" aria-label="Copy mirror URL" title="Copy">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        </button>
+      </div>
+      <div class="pill-row">
+        <button type="button" class="btn-blue" data-copy="https://cdn.jsdelivr.net/gh/lucaszhongsj/ps5-payloads-atlas@main/payloads-cn.json">Copy Mirror URL</button>
+        <a class="btn-outline" href="payloads-cn.json">Open payloads-cn.json</a>
+      </div>
+    </div>
+    <p class="howto-line">In Payload Manager: <strong>Settings → Manage Sources → Add Source</strong>. If the list stays empty, enable third-party repositories in Settings.</p>
+    <div class="files-strip">
+      Raw files: <a href="payloads.json">payloads.json</a> · <a href="payloads-cn.json">payloads-cn.json</a> · <a href="icons.json">icons.json</a>
+    </div>
+  </div>
+</section>
+
+<section class="catalogue" id="catalogue">
+  <div class="cat-inner">
+    <div class="cat-head">
+      <h2>Catalogue</h2>
+      <span class="count" id="count" aria-live="polite">Loading…</span>
+    </div>
+    <div class="search-bar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+      <input id="search" type="search" placeholder="Search name, author, repository or description" aria-label="Search payloads" autocomplete="off">
+    </div>
+    <div class="chips" id="filters" role="group" aria-label="Filter by category"></div>
+    <div id="error" class="state" hidden></div>
+    <div id="list-wrap" class="list" hidden>
+      <div class="list-head">
+        <span>Payload</span>
+        <button type="button" data-sort="category">Category</button>
+        <button type="button" data-sort="version">Version</button>
+        <button type="button" data-sort="last_update">Updated</button>
+        <span></span>
+      </div>
+      <div id="rows"></div>
+    </div>
+    <div id="empty" class="state" hidden>No payloads match your filter. Try another keyword or category.</div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <span>Catalogue data is MIT licensed. Each payload belongs to its author and keeps its upstream license. No binaries are hosted here.</span>
+    <span><a href="https://github.com/lucaszhongsj/ps5-payloads-atlas">GitHub repository</a> · <a href="https://github.com/lucaszhongsj/ps5-payloads-atlas/blob/main/README.md">README</a></span>
+  </div>
+</footer>
+
+<script>
+const CATEGORY_ORDER = ['Games', 'System & Jailbreak', 'Loaders', 'Files & Saves', 'Networking & Servers', 'Monitoring & Debugging', 'Utilities & Tools'];
+const state = { payloads: [], icons: {}, query: '', category: 'All', sort: 'name', open: new Set() };
+const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text !== undefined) n.textContent = text; return n; };
+const rowsEl = document.getElementById('rows'), listWrap = document.getElementById('list-wrap');
+const filters = document.getElementById('filters'), searchEl = document.getElementById('search');
+const countEl = document.getElementById('count'), emptyEl = document.getElementById('empty'), errorEl = document.getElementById('error');
+
+function safeUrl(v) {
+  try { const u = new URL(String(v || ''), window.location.href); return (u.protocol === 'https:' || u.protocol === 'http:') ? u.href : ''; }
+  catch (_) { return ''; }
+}
+function iconNode(p) {
+  const box = el('div', 'r-icon');
+  const uri = p.icon_key && state.icons[p.icon_key];
+  if (typeof uri === 'string' && uri.startsWith('data:image/')) {
+    const img = el('img');
+    img.src = uri; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
+    box.append(img);
+  } else {
+    box.textContent = String(p.name || p.author || '?').trim().charAt(0).toUpperCase();
+  }
+  return box;
+}
+function matches(p) {
+  if (state.category !== 'All' && p.category !== state.category) return false;
+  if (!state.query) return true;
+  const hay = [p.name, p.id, p.author, p.description, p.source, p.filename].join(' ').toLowerCase();
+  return state.query.toLowerCase().split(/\s+/).filter(Boolean).every(t => hay.includes(t));
+}
+function visibleList() {
+  const key = state.sort;
+  return state.payloads.filter(matches).sort((a, b) => {
+    const av = String(a[key] || '').toLowerCase(), bv = String(b[key] || '').toLowerCase();
+    const cmp = av.localeCompare(bv, undefined, { numeric: true });
+    return (key === 'last_update' ? -cmp : cmp) || String(a.name || '').localeCompare(String(b.name || ''));
+  });
+}
+function renderFilters() {
+  const counts = new Map();
+  state.payloads.forEach(p => counts.set(p.category, (counts.get(p.category) || 0) + 1));
+  const ordered = ['All', ...CATEGORY_ORDER.filter(c => counts.has(c)), ...Array.from(counts.keys()).filter(c => !CATEGORY_ORDER.includes(c)).sort()];
+  filters.replaceChildren();
+  ordered.forEach(cat => {
+    const b = el('button', 'chip');
+    b.type = 'button';
+    b.setAttribute('aria-pressed', String(state.category === cat));
+    b.append(document.createTextNode(cat === 'All' ? 'All' : cat));
+    b.append(el('span', '', String(cat === 'All' ? state.payloads.length : counts.get(cat))));
+    b.addEventListener('click', () => { state.category = cat; renderFilters(); renderRows(); });
+    filters.append(b);
+  });
+}
+function buildExpand(p) {
+  const box = el('div', 'expand');
+  if (p.description) box.append(el('p', 'expand-desc', p.description));
+  const meta = el('div', 'expand-meta');
+  const add = (label, val) => { if (!val) return; const s = el('span'); s.append(document.createTextNode(label + ' '), el('code', '', val)); meta.append(s); };
+  add('File:', p.filename);
+  add('ID:', p.id);
+  if (p.checksum) { const s = el('span'); s.append(document.createTextNode('SHA-256 '), el('code', '', p.checksum)); meta.append(s); }
+  box.append(meta);
+  const act = el('div', 'expand-actions');
+  const u = safeUrl(p.url);
+  if (u) { const a = el('a', 'btn-blue', 'Download .elf'); a.href = u; a.rel = 'noopener noreferrer'; act.append(a); }
+  const src = safeUrl(p.source);
+  if (src) { const a = el('a', 'btn-outline', 'Source repository'); a.href = src; a.rel = 'noopener noreferrer'; act.append(a); }
+  box.append(act);
+  return box;
+}
+function renderRows() {
+  const list = visibleList();
+  countEl.textContent = (state.category === 'All' && !state.query) ? list.length + ' payloads' : list.length + ' of ' + state.payloads.length + ' payloads';
+  listWrap.hidden = list.length === 0;
+  emptyEl.hidden = list.length !== 0;
+  rowsEl.replaceChildren();
+  const frag = document.createDocumentFragment();
+  list.forEach(p => {
+    const id = p.id || p.source;
+    const isOpen = state.open.has(id);
+    const item = el('div', 'item');
+    const row = el('button', 'row');
+    row.type = 'button';
+    row.setAttribute('aria-expanded', String(isOpen));
+    const main = el('div', 'r-main');
+    const txt = el('div', 'r-text');
+    txt.append(el('div', 'r-name', p.name || p.id || ''));
+    txt.append(el('div', 'r-sub', (p.author || '') + (p.filename ? '  ·  ' + p.filename : '')));
+    main.append(iconNode(p), txt);
+    const chev = el('span', 'r-chev');
+    const svgNS = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24'); svg.setAttribute('fill', 'none');
+    svg.setAttribute('stroke', 'currentColor'); svg.setAttribute('stroke-width', '2.2');
+    svg.setAttribute('stroke-linecap', 'round'); svg.setAttribute('stroke-linejoin', 'round');
+    const poly = document.createElementNS(svgNS, 'polyline');
+    poly.setAttribute('points', '9 18 15 12 9 6');
+    svg.append(poly); chev.append(svg);
+    row.append(main, el('div', 'r-cat', p.category || ''), el('div', 'r-ver', p.version || ''), el('div', 'r-date', String(p.last_update || '').slice(0, 10)), chev);
+    row.addEventListener('click', () => {
+      if (state.open.has(id)) state.open.delete(id); else state.open.add(id);
+      renderRows();
+    });
+    item.append(row);
+    if (isOpen) item.append(buildExpand(p));
+    frag.append(item);
+  });
+  rowsEl.append(frag);
+}
+
+document.querySelectorAll('.seg-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const tab = btn.getAttribute('data-tab');
+    document.querySelectorAll('.seg-btn').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+    document.getElementById('card-main').hidden = tab !== 'main';
+    document.getElementById('card-cn').hidden = tab !== 'cn';
+  });
+});
+document.querySelectorAll('.list-head button[data-sort]').forEach(btn => {
+  btn.addEventListener('click', () => { state.sort = btn.getAttribute('data-sort'); renderRows(); });
+});
+document.addEventListener('click', async e => {
+  const btn = e.target.closest('[data-copy]');
+  if (!btn) return;
+  const text = btn.getAttribute('data-copy') || '';
+  let ok = false;
+  try { await navigator.clipboard.writeText(text); ok = true; } catch (_) {}
+  if (btn.classList.contains('btn-blue')) {
+    const old = btn.textContent;
+    btn.textContent = ok ? 'Copied' : 'Select and copy';
+    setTimeout(() => { btn.textContent = old; }, 1500);
+  } else if (ok) {
+    const prev = Array.from(btn.childNodes).map(n => n.cloneNode(true));
+    btn.replaceChildren(Object.assign(document.createElement('span'), { textContent: 'Copied', style: 'font-size:11px;color:#0071e3;font-weight:700' }));
+    setTimeout(() => btn.replaceChildren(...prev), 1400);
+  }
+});
+searchEl.addEventListener('input', () => { state.query = searchEl.value.trim(); renderRows(); });
+document.addEventListener('keydown', e => {
+  if (e.key === '/' && document.activeElement !== searchEl) { e.preventDefault(); searchEl.focus(); }
+});
+
+async function init() {
+  try {
+    const r = await fetch('payloads.json');
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const doc = await r.json();
+    state.payloads = Array.isArray(doc) ? doc : (doc.payloads || []);
+  } catch (err) {
+    countEl.textContent = '';
+    errorEl.hidden = false;
+    errorEl.textContent = 'Could not load payloads.json (' + err.message + '). You can open it directly from the raw file links above.';
+    return;
+  }
+  try {
+    const ri = await fetch('icons.json');
+    if (ri.ok) { const d = await ri.json(); state.icons = (d && d.icons) || {}; }
+  } catch (_) {}
+  const cats = new Set(state.payloads.map(p => p.category).filter(Boolean)).size;
+  const hm = document.getElementById('hero-meta');
+  hm.replaceChildren();
+  hm.append(el('strong', '', String(state.payloads.length)), document.createTextNode(' payloads  ·  ' + cats + ' categories  ·  No binaries hosted'));
+  renderFilters();
+  renderRows();
+}
+init();
+</script>
 </body>
 </html>
 """
 
 
-def page_html(markdown_html: str) -> str:
-    """Wrap GitHub-rendered markdown in the standalone page shell.
-
-    The page title comes from the first `<h1>`; a document without one falls
-    back to the bare repo name.
-    """
-    heading = re.search(r"<h1[^>]*>(.*?)</h1>", markdown_html, re.S)
-    title = re.sub(r"<[^>]+>", "", heading.group(1)).strip() if heading else "ps5-payloads-atlas"
-    return PAGE_TEMPLATE.format(title=title, body=markdown_html)
+def page_html() -> str:
+    """The standalone catalogue page; it reads the sibling JSON files at runtime."""
+    return PAGE_TEMPLATE

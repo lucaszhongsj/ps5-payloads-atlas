@@ -7,14 +7,13 @@
     python scripts/atlas.py icons               # attach GitHub owner avatar icons (network)
     python scripts/atlas.py render              # refresh the README page (idempotent)
     python scripts/atlas.py mirror              # pick a live proxy, refresh payloads-cn.json (network)
-    python scripts/atlas.py site                # package _site/ for Pages (needs GH_TOKEN)
+    python scripts/atlas.py site                # package _site/ for Pages
 
 All pipeline logic lives in scripts/catalog.py; this file is only the CLI
 surface: argv, env vars, exit codes.
 """
 
 import json
-import os
 import sys
 from pathlib import Path
 
@@ -103,13 +102,9 @@ def cmd_mirror(settings: Settings, argv: list[str]) -> None:
 
 
 def cmd_site(settings: Settings, argv: list[str]) -> None:
-    """Stage 6 — package `_site/` for Pages: the rendered README, catalogues and icons."""
-    token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
-    if not token:
-        sys.exit("error: site needs GH_TOKEN (the markdown API is authenticated)")
-    body = catalog.render_markdown(settings.readme_file.read_text(encoding="utf-8"), token)
+    """Stage 6 — package `_site/` for Pages: the browse page, catalogues and icons."""
     settings.site_dir.mkdir(exist_ok=True)
-    (settings.site_dir / "index.html").write_text(catalog.page_html(body), encoding="utf-8")
+    (settings.site_dir / "index.html").write_text(catalog.page_html(), encoding="utf-8")
     (settings.site_dir / "payloads.json").write_bytes(settings.catalogue_file.read_bytes())
     packed = f"index.html + {settings.catalogue_file.name}"
     if settings.cn_catalogue_file.exists():

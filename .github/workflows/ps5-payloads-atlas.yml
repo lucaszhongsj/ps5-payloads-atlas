@@ -152,8 +152,6 @@ jobs:
 
       # 7) Package + publish. The worktree already holds the pushed content, so the Pages deployment needs no second checkout or runner.
       - name: Package site
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/atlas.py site
 
       - uses: actions/configure-pages@v6
