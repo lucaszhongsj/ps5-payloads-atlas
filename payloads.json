@@ -1249,15 +1249,15 @@
     {
       "id": "ps5-fgng",
       "name": "ps5-fgng",
-      "filename": "ps5-fg-ng-1.0.0.elf",
-      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
+      "filename": "ps5-fg-ng-1.0.1.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1.elf",
       "source": "https://github.com/swordpdf/ps5-fgng",
       "author": "Swordpdf",
       "description": "FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game's own menu or your phone.",
-      "version": "v1.0.0",
+      "version": "v1.0.1",
       "category": "Games",
-      "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
-      "last_update": "2026-12-20T03:50:48+08:00",
+      "checksum": "b0c908816b1eb69a176b6e890b55debd07c4fa62d721468c072d7680b0b4ff22",
+      "last_update": "2027-01-01T06:06:31+08:00",
       "icon_key": "e4f6d1d88e181125f908130979fec972473ee322ccff7040ab7d97b5f60acfdd"
     },
     {
@@ -1599,15 +1599,15 @@
     {
       "id": "ps5-questlamp",
       "name": "ps5-questLamp",
-      "filename": "questlamp_v0.2.0.elf",
-      "url": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.2.0/questlamp_v0.2.0.elf",
+      "filename": "questlamp_v0.3.1.elf",
+      "url": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.3.1/questlamp_v0.3.1.elf",
       "source": "https://github.com/rdx-sci01/ps5-questlamp",
       "author": "rdx-sci01",
       "description": "A native PlayStation 5 game information and statistics overlay",
-      "version": "v0.2.0",
+      "version": "v0.3.1",
       "category": "Utilities & Tools",
-      "checksum": "d3e7b7fb3af8156cb98d3a3cbd8937fa79e48d2ea3dc7cb97da1835879e0df6f",
-      "last_update": "2027-01-01T03:53:10+08:00",
+      "checksum": "acda295666c2d744fe2218db56e8b823e136bbadd7c56c2dcd34f90d472b2c88",
+      "last_update": "2027-01-01T06:52:51+08:00",
       "icon_key": "8e5820f804f933563400bcfd96db060d9a27f42fafc7d2eb2bff066da0b20c9a"
     },
     {

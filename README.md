@@ -135,7 +135,7 @@ The full catalogue as of the last scheduled build:
 | [quer3q/ps5-dump-forge](https://github.com/quer3q/ps5-dump-forge) | `v0.7.3` | Games | A toolkit for working with PS5/PS4 game dumps. Cross-platform - including the PS5 itself. | `2026-12-27` |
 | [marice/ps5-exporter](https://github.com/marice/ps5-exporter) | `v0.3.2` | Monitoring & Debugging | Prometheus exporter payload for a jailbroken PS5: temperatures, uptime, storage and ShadowMountPlus game stat… | `2026-12-09` |
 | [owendswang/ps5-fan-control](https://github.com/owendswang/ps5-fan-control) | `v0.3` | Utilities & Tools | Small PS5 daemon keeps applying fan temperature threshold. | `2026-08-09` |
-| [swordpdf/ps5-fgng](https://github.com/swordpdf/ps5-fgng) | `v1.0.0` | Games | FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set fro… | `2026-12-20` |
+| [swordpdf/ps5-fgng](https://github.com/swordpdf/ps5-fgng) | `v1.0.1` | Games | FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set fro… | `2027-01-01` |
 | [juma-sayeh/ps5-file-explorer](https://github.com/juma-sayeh/ps5-file-explorer) | `v0.2.1` | Files & Saves | Browser-based PS5 file explorer payload | `2026-06-19` |
 | [gcoding97/ps5-game-compressor](https://github.com/gcoding97/ps5-game-compressor) | `v1.1.1` | Games | Standalone PS5 payload for compressing, unpacking, validating, and repairing ShadowMountPlus-mounted games | `2026-10-02` |
 | [theghostonline1/ps5-game-updater](https://github.com/theghostonline1/ps5-game-updater) | `v1.1.2` | Games | Update your installed PS5 games in a few taps, on the console. Finds the newest official update for each game… | `2026-12-12` |
@@ -160,7 +160,7 @@ The full catalogue as of the last scheduled build:
 | [itsplk/ps5-payload-manager](https://github.com/itsplk/ps5-payload-manager) | `v0.6.7` | Utilities & Tools | A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5. | `2026-12-29` |
 | [itsplk/ps5-pkg-manager](https://github.com/itsplk/ps5-pkg-manager) | `v1.5.2` | Games | A clean and intuitive package manager for PS5 | `2026-12-29` |
 | [gowithme-club/ps5-playtime-tracker](https://github.com/gowithme-club/ps5-playtime-tracker) | `v1.7.0` | Utilities & Tools | PS5 playtime and trophy tracker for jailbroken consoles: hours played and sessions in PS5, PS4 and homebrew g… | `2026-12-31` |
-| [rdx-sci01/ps5-questlamp](https://github.com/rdx-sci01/ps5-questlamp) | `v0.2.0` | Utilities & Tools | A native PlayStation 5 game information and statistics overlay | `2027-01-01` |
+| [rdx-sci01/ps5-questlamp](https://github.com/rdx-sci01/ps5-questlamp) | `v0.3.1` | Utilities & Tools | A native PlayStation 5 game information and statistics overlay | `2027-01-01` |
 | [marice/ps5-signal](https://github.com/marice/ps5-signal) | `v0.2.1` | Utilities & Tools | PS5 background payload that plays beep tunes and LED colour patterns for homebrew, through a small HTTP API o… | `2026-10-20` |
 | [marice/ps5-smbd](https://github.com/marice/ps5-smbd) | `v0.3.0` | Networking & Servers | The PS5's /data and /mnt as Windows shares (SMB2/3), from a payload | `2026-11-01` |
 | [maksio2019/ps5-spotify-card](https://github.com/maksio2019/ps5-spotify-card) | `v0.7.0` | Utilities & Tools | Spotify in the PS5's own music card on jailbroken consoles, no PSN needed | `2026-12-30` |
