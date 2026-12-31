@@ -574,6 +574,19 @@
       "last_update": "2026-12-27T06:21:05+08:00"
     },
     {
+      "id": "kstuff-ng-p2k",
+      "name": "kstuff-ng-p2k",
+      "filename": "kstuff-ng-p2k.elf",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff.elf",
+      "source": "https://github.com/pharaoh2k/kstuff-ng-p2k",
+      "author": "pharaoh2k",
+      "description": "",
+      "version": "v1.06-p2k.4",
+      "category": "System & Jailbreak",
+      "checksum": "0e1b1097e49b51db41ab5c0ecfa62b7b36c64f1e89eca4a83be5c038034e3b31",
+      "last_update": "2026-12-31T11:48:14+08:00"
+    },
+    {
       "id": "kylin-core",
       "name": "kylin-core-release",
       "filename": "kylin-core.elf",
@@ -1733,15 +1746,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.20.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.20/ps5upload-14.0.20.elf",
+      "filename": "ps5upload-14.0.21.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/ps5upload-14.0.21.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v14.0.20",
+      "version": "v14.0.21",
       "category": "Networking & Servers",
-      "checksum": "d9efdabdc67588c9b36e39859689a1963049617b3e25e66e797c536fe7b75b71",
-      "last_update": "2026-12-30T21:52:06+08:00"
+      "checksum": "390b682c869a2cb849260e53b3c6bfdb977c2f93f4eb5e91f9ef0eb4f804b9f4",
+      "last_update": "2026-12-31T12:07:58+08:00"
     },
     {
       "id": "psstats",
