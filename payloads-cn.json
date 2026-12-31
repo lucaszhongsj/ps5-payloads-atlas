@@ -1,6 +1,6 @@
 {
   "name": "lucaszhongsj/ps5-payloads-atlas (CN proxy)",
-  "icons_url": "icons.json?v=73edbe79c2e4",
+  "icons_url": "icons.json?v=6326a138e2c6",
   "payloads": [
     {
       "id": "007-first-light-ps5",
@@ -14,7 +14,7 @@
       "category": "Games",
       "checksum": "0bc2ba558cc7adfb2d0bd69e268c12125bacb3d2cfe9c7722e01d54da5eca60a",
       "last_update": "2026-12-28T01:00:18+08:00",
-      "icon_key": "a6b05ffbcfb450b61dabb9aeec95e33237ca3a659b8221c784440f31ce9c1ded"
+      "icon_key": "58df07180d31719a9616f553dcc19e293b463176636c3f69dba0c1b683fe3860"
     },
     {
       "id": "anypad-ps5",
@@ -41,7 +41,7 @@
       "category": "Utilities & Tools",
       "checksum": "bdfe6133be9bba4d85d5ed4763874fa1a6b7c1982c6f6379919be3e29b6c6207",
       "last_update": "2026-11-17T08:13:20+08:00",
-      "icon_key": "98b9c0fe11416a3296e835c98446edc28bfbffdc36ddc89d874158516289c8a3"
+      "icon_key": "57cadc5e59dcdfa04c53055613571469a77f915cd8779e8599ffaa2281127408"
     },
     {
       "id": "app-title",
@@ -55,7 +55,7 @@
       "category": "Utilities & Tools",
       "checksum": "b16392c6f53398f053bddf01026bde723aff46fe285e7ca616a819de4dc2f7cf",
       "last_update": "2026-11-26T03:14:11+08:00",
-      "icon_key": "21a41aa8f9e3727b9a48d2ccd4727b8466cd8e9af3f31fc8d6e06e37ebfc790e"
+      "icon_key": "d3b6d323ce54d7ad12a0250a7adeea46909877d98ee11b350f6638ffe928b3a8"
     },
     {
       "id": "apr-emu-updater",
@@ -69,7 +69,7 @@
       "category": "Games",
       "checksum": "4f04464283a6a551883e40e36b59134ecad0e38ecbb7ea89cbec3f91a3bd9122",
       "last_update": "2026-08-29T17:54:19+08:00",
-      "icon_key": "55a68cbdfde355c5d7210dbf73d72b04b4db89fa34b7f72fe7e105ebfed4ce8c"
+      "icon_key": "db850408c78179f677b306b871080a1075ca8ecc41b29014fd5691f64d3ff20a"
     },
     {
       "id": "backpork-backport-helper",
@@ -83,7 +83,7 @@
       "category": "Games",
       "checksum": "d74e4cd119b2bb1fd423f2f5b1c9a7f096b3e588c753af1ab48b983d56216a52",
       "last_update": "2026-05-01T00:34:19+08:00",
-      "icon_key": "22b356dbeb02b17068e3a87e205b0d5546f7c756f3bec70593272eab09d562ee"
+      "icon_key": "b4431c1161e6efaed2a3be0eb99564fa43ea894905737f7571b5585e0dc75bcf"
     },
     {
       "id": "bfpilot",
@@ -97,7 +97,7 @@
       "category": "Files & Saves",
       "checksum": "de742a41ce2ead97e3648345e77fcffe9860aeb9b28e6cd1102eabd5513058cf",
       "last_update": "2026-12-27T00:33:54+08:00",
-      "icon_key": "114dad2c69de85bf0214baddea6cae211ba80b3ddfa10125fd698ae952d1ad4f"
+      "icon_key": "a70cf8ec24e00969dc832395bd378be25ae43e54e3537450e3b599da68ad74a4"
     },
     {
       "id": "bfplayer",
@@ -111,7 +111,7 @@
       "category": "Utilities & Tools",
       "checksum": "0d028deb145d6fc9a5b55d43a45e072919178fbb261c66cd914ebcfb0b3b05c0",
       "last_update": "2026-07-31T08:54:17+08:00",
-      "icon_key": "114dad2c69de85bf0214baddea6cae211ba80b3ddfa10125fd698ae952d1ad4f"
+      "icon_key": "d8ca9e5490409dae47fda19e6d827c00496dd2baa15521c8794acc8127ab5b15"
     },
     {
       "id": "blackwiresmb",
@@ -125,7 +125,7 @@
       "category": "Networking & Servers",
       "checksum": "8cebe80fa2510b581df5fa2602ce42bacdccc61cae82a21b3e699954248352a7",
       "last_update": "2026-10-29T01:48:19+08:00",
-      "icon_key": "0e439d8eece306a264998796d089c8eb76fdc06b4392197231e82206c8f6562c"
+      "icon_key": "2a9b19d4c599be39d496e5983fe88e3b3ff33622823fec84f64c13fc8ea5d510"
     },
     {
       "id": "bluebird",
@@ -139,7 +139,7 @@
       "category": "Utilities & Tools",
       "checksum": "bcedf725dc07f28f7195d197f01723f54ac6b329e6a0e39872b61b136a20a13f",
       "last_update": "2026-11-13T21:44:49+08:00",
-      "icon_key": "b36fca79dc388ed7797f3cb77081aa9241b9a5d67d430ce5ac4ced8e999c2404"
+      "icon_key": "0197c1c11353304dbb69db2b1e7783bff114f8a34167207edb9b252b32f2938f"
     },
     {
       "id": "bluev",
@@ -153,7 +153,7 @@
       "category": "Utilities & Tools",
       "checksum": "16b9912160119eb3a6561738a29aad03d4e549594a802734f61edbeed60358e8",
       "last_update": "2026-11-10T04:20:32+08:00",
-      "icon_key": "7a865b9f9db964c2e5c273d89d670b658204ae48f83c55e774dd1628bcac3488"
+      "icon_key": "4c0c9b25786287d876a97876c337127414fb6611f7436bb0c57c7c7bc5813816"
     },
     {
       "id": "breeze",
@@ -167,7 +167,7 @@
       "category": "Utilities & Tools",
       "checksum": "8c8c79a4776d136809e133a426c132d65451c56e1f5d8ca9802f881fca4eb50c",
       "last_update": "2026-12-25T21:25:48+08:00",
-      "icon_key": "509525322af957d2d2809f84d271b0a368934e23c3f4578044ba3e7cc5c844ad"
+      "icon_key": "fb98fa1e4836b05400a0069ebc63084c7fd0ba2dc299368b48bd9acfaf9548b8"
     },
     {
       "id": "browserps5",
@@ -181,7 +181,7 @@
       "category": "Utilities & Tools",
       "checksum": "61a5cb6848dcb3c145c22e24a1433b66801d7770b8331f00b25a2fea3f80a575",
       "last_update": "2026-11-19T04:21:40+08:00",
-      "icon_key": "a78c6ccc160efe094f5f62117de641c16a76be787acf19eee69b5493c294d9aa"
+      "icon_key": "c70b59bcd2c983540f72a88359db83be023c678fd5f1c9db8ab94e13b12de927"
     },
     {
       "id": "callione",
@@ -195,7 +195,7 @@
       "category": "Games",
       "checksum": "1fe399b171345fd69d205d51aa28609db75e94b646fcf281ba6b44ed0181e68b",
       "last_update": "2026-12-16T20:29:11+08:00",
-      "icon_key": "84bb62f67147e517b2fd8b0eabb0dbfa36a318f1ae10c4666a4e113292b2c180"
+      "icon_key": "190f1bf8be37f95d0851e1936d962e662ff2239f08b3bf8ec69c95231d7198ff"
     },
     {
       "id": "cheatrunner",
@@ -209,7 +209,7 @@
       "category": "Games",
       "checksum": "48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3",
       "last_update": "2026-12-27T10:07:54+08:00",
-      "icon_key": "09efa0b622e1c09c04cc04f9feb0392c2889feb9bdac5e286fbd75b41dc22390"
+      "icon_key": "cd5e7d7e5060bdb039975dae43a41c2790eb2681424495052c6348876d71f8f9"
     },
     {
       "id": "chronicloader-ps5-payload",
@@ -223,7 +223,7 @@
       "category": "Utilities & Tools",
       "checksum": "3561120f85e0ec32de5de15cdd61a1fe8d5146eb4c6aa99ee88209914a2774b1",
       "last_update": "2026-04-08T06:29:09+08:00",
-      "icon_key": "509b64d654dd6a22e0e87b4bc43c23d850b33e0f3d94ba307869c81617dfc2de"
+      "icon_key": "f79b10881af145a6a8ac954ee00d228d3065c6e03389803d4c16d36e8ec9d616"
     },
     {
       "id": "davinci-core",
@@ -237,7 +237,7 @@
       "category": "Games",
       "checksum": "756ab6da634fe148f96d02ec0558a3283cc6304f834f1b90938f4d712ba0c505",
       "last_update": "2026-11-30T05:14:01+08:00",
-      "icon_key": "c4c043f621af0c52bf6f0e00ba11e99626e6ecff509c49bfc0dc10b10fda9619"
+      "icon_key": "6322fcca578ccf8d5dc861bad7bf95b5cccce6c1afe5ae4311f4cdbcb901906f"
     },
     {
       "id": "dualsense-turbo",
@@ -251,7 +251,7 @@
       "category": "Utilities & Tools",
       "checksum": "aa230372fabf735f3e707ef1144ec67d775c5717fd79c0b2fb075f6b54af31c4",
       "last_update": "2026-11-06T17:30:06+08:00",
-      "icon_key": "d3b4125fa7c8de4ddc2118e9d53faf0c21d9565c5ef784c5b220dffd01dab534"
+      "icon_key": "b34bec5f16c4284b3a81d418da82fb347ecfc4b1f2a2f25d2be2a28d6e4ebc75"
     },
     {
       "id": "elf-launcher",
@@ -265,7 +265,7 @@
       "category": "Loaders",
       "checksum": "ff8baba9c4015418a365c8bef34c3ffd59a4102275a960b3744ee730ef418c61",
       "last_update": "2026-12-25T19:03:36+08:00",
-      "icon_key": "d3b4125fa7c8de4ddc2118e9d53faf0c21d9565c5ef784c5b220dffd01dab534"
+      "icon_key": "b34bec5f16c4284b3a81d418da82fb347ecfc4b1f2a2f25d2be2a28d6e4ebc75"
     },
     {
       "id": "elfldr",
@@ -279,7 +279,7 @@
       "category": "Loaders",
       "checksum": "66968bae6159d8fb06125fcd43fb99cf64d6bfdf730c70f37a6f5d056ff63458",
       "last_update": "2026-11-20T06:44:29+08:00",
-      "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
+      "icon_key": "1975056922657afee345da1a3885334f107de0443b7d2698476eae1a56db99e9"
     },
     {
       "id": "etahen-2",
@@ -293,7 +293,7 @@
       "category": "System & Jailbreak",
       "checksum": "dabe95f9c0fa91871bfbbafadc018eb7ce9ec049d612f4e9cb697c4fd2d122bb",
       "last_update": "2026-12-21T05:09:20+08:00",
-      "icon_key": "e4f80fb0fb7759430191fb5dc22337bb9a6a1b01dfd1760e6ebc9d9a95b90790"
+      "icon_key": "3185a30a5ef16a56c5d755248ac26a7cf66ad4bea61506826238c472a7075fc1"
     },
     {
       "id": "fgg-playpods",
@@ -307,7 +307,7 @@
       "category": "Utilities & Tools",
       "checksum": "9ee1958ec24e4a927992fea9ee202f5a173756091bd3abc02ebf4d2d686211a4",
       "last_update": "2026-09-26T23:59:57+08:00",
-      "icon_key": "6e9d24e1f915bbacaaca4c0deeb942c814500d409574518945ee3c9c19560250"
+      "icon_key": "42107caf60707044ebc91e0b768e3ed58dcad2b9010ffddfd9b8ca12d196a86e"
     },
     {
       "id": "fgg-playpods-gui",
@@ -321,7 +321,7 @@
       "category": "Utilities & Tools",
       "checksum": "af438dbd138d34ea452db94057d6594b61eafb0692a1bc95d029adfbdc9a61fa",
       "last_update": "2026-10-06T03:17:39+08:00",
-      "icon_key": "b5fc04c9cdf317e7449b03891bcfae73437e00547d891fba29b242277bd13b14"
+      "icon_key": "29e3afcc2e87fc5237cc5e053debea7c826dc4790ca81fa4a41ec5b99d831d8c"
     },
     {
       "id": "fileden",
@@ -335,7 +335,7 @@
       "category": "Files & Saves",
       "checksum": "1a7e8d830cfa1873ac428bfb0b3eccd28e3d4eb354b5c591c8b3fd45056f0509",
       "last_update": "2026-12-26T07:21:57+08:00",
-      "icon_key": "07a311a9f5d1596e4b1a7310529b13eb53329ea4711044224a320bf1c7b6eff0"
+      "icon_key": "0dfb10095e6eb1145177a46f24f4ea0fa8ef04e539a6da1f710ff3f744d12b7a"
     },
     {
       "id": "fps-monitor-panel",
@@ -349,7 +349,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "f8b0e972926ffff408e0ebe0fb9e61195c3fdf6a8bd1370fc635cdf5aa3d757f",
       "last_update": "2026-11-11T02:04:34+08:00",
-      "icon_key": "1fb526adc9de5f528d81d8ad5bf587a60279a82ae393aa45fd8a055d3319085e"
+      "icon_key": "833ad793560b1c73aaa68e944ba599384f49be7d61e5c2ca87325694a05761ca"
     },
     {
       "id": "ftpsrv-drakmor",
@@ -363,7 +363,7 @@
       "category": "Networking & Servers",
       "checksum": "e3763a66c5a91bb90a7a90d00bed7e701aa94828fb42451eb1beb8c0dc4ee0f4",
       "last_update": "2026-12-23T00:47:50+08:00",
-      "icon_key": "2605eb549c87f9bef1e8e165d80224acf27eef90fb3cd82c1a02228fb4624b5b"
+      "icon_key": "21bf548315a3ae9fdbbcd949f1f700339cf70a7b86bea14bbd867f74272db6e2"
     },
     {
       "id": "ftpsrv",
@@ -377,7 +377,7 @@
       "category": "Networking & Servers",
       "checksum": "93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9",
       "last_update": "2026-12-17T04:57:02+08:00",
-      "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
+      "icon_key": "1975056922657afee345da1a3885334f107de0443b7d2698476eae1a56db99e9"
     },
     {
       "id": "ftpsrv-streamextract",
@@ -391,7 +391,7 @@
       "category": "Networking & Servers",
       "checksum": "771cdf86d89ec3b4cd115411fc82919b55a0adb9107e1b6540494f0a5ca1d15f",
       "last_update": "2026-10-21T20:27:11+08:00",
-      "icon_key": "23fc1eb7613f4b02a5178867040fdcfe88b9f479f9f1d722692f60e7b3dca7df"
+      "icon_key": "6d9d7081ab4d35c6d7dd3a77257826f83da5f063d2eff19f75ecf95825c36186"
     },
     {
       "id": "garlic-savemgr",
@@ -405,7 +405,7 @@
       "category": "Files & Saves",
       "checksum": "de64d5e7fca2d226114f93bde49c82c81d44f5457fa943c449943ed86ced3c24",
       "last_update": "2026-12-31T07:35:50+08:00",
-      "icon_key": "09e832353501effcb061d07854ac5d4b4919774390e16883abaadba8177dad87"
+      "icon_key": "6da621fc2809b5aaa2e57aa7529c2e9f5319c56e9e5ad8c89c7b574921726e7f"
     },
     {
       "id": "garlic-worker",
@@ -419,7 +419,7 @@
       "category": "Files & Saves",
       "checksum": "a59ec19b23f0812ff7b4b444e3206c2f1f9686ac8fb2766138f49cae4f32887a",
       "last_update": "2026-12-28T02:17:08+08:00",
-      "icon_key": "09e832353501effcb061d07854ac5d4b4919774390e16883abaadba8177dad87"
+      "icon_key": "6da621fc2809b5aaa2e57aa7529c2e9f5319c56e9e5ad8c89c7b574921726e7f"
     },
     {
       "id": "gdbsrv-ps5",
@@ -433,7 +433,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "80952d75f423768b95385f0944e5a5c2f417dcc10c22c1bb6516a923ad8894e5",
       "last_update": "2026-08-03T00:50:41+08:00",
-      "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
+      "icon_key": "1975056922657afee345da1a3885334f107de0443b7d2698476eae1a56db99e9"
     },
     {
       "id": "ghostcontrol-8bitdo",
@@ -447,7 +447,7 @@
       "category": "Utilities & Tools",
       "checksum": "5909824650b0d2c056751fba254c4abbe5a7f90ec61b5bb93f0216fe7553e30e",
       "last_update": "2026-12-29T11:27:44+08:00",
-      "icon_key": "9b45f20bc198d86f35b48cb5031892f25f741fc7895ce544005aa33dc17f3a98"
+      "icon_key": "34d9c45885fb5449c8287674bc45ffba80111e6c10e619d3c32a408079bf14fe"
     },
     {
       "id": "gta6-voice-loader",
@@ -461,7 +461,7 @@
       "category": "Games",
       "checksum": "ac1ed5ef7ceaa51ce70c9d74a3228a1bbc65c4a4197745718fc9633f8b5b5d12",
       "last_update": "2026-12-14T21:35:48+08:00",
-      "icon_key": "d5ce69da080abdd86cba5a6226865f0dadd47d0253c188dfbc34667ef3f34b7f"
+      "icon_key": "51fbc231ba65532c3404d2c8e8e43d4df5bfe03bd68d1ca3e17ed2990919fbd0"
     },
     {
       "id": "haul",
@@ -475,7 +475,7 @@
       "category": "Files & Saves",
       "checksum": "d3664dd79c0c3e074773dc01134643a77c9242068b7a01e8d1cd4b0813125bea",
       "last_update": "2026-12-27T03:08:37+08:00",
-      "icon_key": "1d74cfdc4965bb72a0db8965279eb234323360106b45bcf38d38e1b2e9de9ca6"
+      "icon_key": "f1530fd54803f2453ccc7b65f3d6f525d6d38743d679364e96af5b8d08937668"
     },
     {
       "id": "hearbridge-ps5",
@@ -489,7 +489,7 @@
       "category": "Utilities & Tools",
       "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
       "last_update": "2026-12-25T17:28:31+08:00",
-      "icon_key": "d3b4125fa7c8de4ddc2118e9d53faf0c21d9565c5ef784c5b220dffd01dab534"
+      "icon_key": "cc34cc096ba6e53246b559a489ce9b8f6cf4c07d182e6ed152beefab9128f0b8"
     },
     {
       "id": "hush",
@@ -503,7 +503,7 @@
       "category": "Utilities & Tools",
       "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
       "last_update": "2026-11-04T00:28:41+08:00",
-      "icon_key": "051a43960c2989e8609c89d823c8954262af906994725e73d92317241eb89977"
+      "icon_key": "b635d4a28efadfa22cb627dd81eeb33223611d151097f39d61366839525ccf72"
     },
     {
       "id": "kabuki-ps5",
@@ -517,7 +517,7 @@
       "category": "Utilities & Tools",
       "checksum": "26419aa77b22c177b42032fb0af2c139823c4918ae046395e5a7eb50ee4ac0c6",
       "last_update": "2026-10-17T17:16:57+08:00",
-      "icon_key": "86b721d52bfd80df3886a4951fa039a090ba9d1b62c583ec323d040515d43be9"
+      "icon_key": "54aec710fe659ee37466134f96facbd509be5efa201dafef7185a45f7ce812dd"
     },
     {
       "id": "kacpers-ps5-account-activator",
@@ -531,7 +531,7 @@
       "category": "Utilities & Tools",
       "checksum": "5f325eab0167757ed85f38837d016158fd94c754f7879e47d01bc9f61abc20c0",
       "last_update": "2026-12-28T18:36:08+08:00",
-      "icon_key": "f0fb2147c7c85ae898e6ecc8f032bdbe3272a71cf0e69abbe04e64d6f72ccff4"
+      "icon_key": "aaf6343908518657e5839db9050500a716f6a7fe12a472b746b94dfdd496e29c"
     },
     {
       "id": "keepawake",
@@ -545,7 +545,7 @@
       "category": "Utilities & Tools",
       "checksum": "5ae99eb18cfdc452b93f0d36ab51b3773794014023e9ffd5557263a3a33e7014",
       "last_update": "2026-10-10T05:28:26+08:00",
-      "icon_key": "653b1ff64803eba950348f9a3761a91373c6d9a7dff456cef0917bf857c31704"
+      "icon_key": "5296dab404eb7a43ca4beec7a20f31cf1c8d6d6a7da0913a9322093039ea0522"
     },
     {
       "id": "klogsrv",
@@ -559,7 +559,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "e828ec144231f81547cb58bc7d2c396fa984be0c2295f31364b58017816dcceb",
       "last_update": "2026-08-03T00:37:37+08:00",
-      "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
+      "icon_key": "1975056922657afee345da1a3885334f107de0443b7d2698476eae1a56db99e9"
     },
     {
       "id": "kraken-mount",
@@ -573,7 +573,7 @@
       "category": "Games",
       "checksum": "5584b31e0768d5ce2ff32e262fbc3610058c7a87521a5aadfdcb79f6719f7e98",
       "last_update": "2026-12-31T02:45:02+08:00",
-      "icon_key": "0ccf68732f34bddafac2d2f4dbeb857c58dd5ff37eeb653e4a3323c37067e66f"
+      "icon_key": "226ebd48bd0d4613c11c933a069ac86359d00e89864458bd718b746b140c1a3d"
     },
     {
       "id": "kstuff-lite-drakmor-fpkg-optimized",
@@ -587,7 +587,7 @@
       "category": "System & Jailbreak",
       "checksum": "9c1b242eaed3704ef18be45d001a2c4ebf2d9222cfe3cbb0f0c3db33309abac9",
       "last_update": "2026-05-31T21:18:16+08:00",
-      "icon_key": "2605eb549c87f9bef1e8e165d80224acf27eef90fb3cd82c1a02228fb4624b5b"
+      "icon_key": "21bf548315a3ae9fdbbcd949f1f700339cf70a7b86bea14bbd867f74272db6e2"
     },
     {
       "id": "kstuff-lite-echostretch",
@@ -601,7 +601,7 @@
       "category": "System & Jailbreak",
       "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779",
       "last_update": "2026-09-21T03:08:36+08:00",
-      "icon_key": "f34cd55bb55d7cf8afdb71d3895961181b9641f598dbf1585a5c03c4fba2e21a"
+      "icon_key": "3f12216facc7935dc1c4a22faf24746d359cfa6bd4e867b0ad942f79c95fb3e5"
     },
     {
       "id": "kstuff-ng",
@@ -615,7 +615,7 @@
       "category": "System & Jailbreak",
       "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
       "last_update": "2026-12-27T06:21:05+08:00",
-      "icon_key": "f34cd55bb55d7cf8afdb71d3895961181b9641f598dbf1585a5c03c4fba2e21a"
+      "icon_key": "3f12216facc7935dc1c4a22faf24746d359cfa6bd4e867b0ad942f79c95fb3e5"
     },
     {
       "id": "kstuff-ng-p2k",
@@ -629,7 +629,7 @@
       "category": "System & Jailbreak",
       "checksum": "641ddeeef7ba2db8627874e73d2392121690eeed76d84ee203a7d26092cd6838",
       "last_update": "2026-12-31T11:48:14+08:00",
-      "icon_key": "0db430020d06c4a20624ce8cfa20a69660c307f0216827a708805102be367d24"
+      "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1"
     },
     {
       "id": "kylin-core",
@@ -643,7 +643,7 @@
       "category": "Games",
       "checksum": "7f5245f2db67b131c6f9e991b731117c2c730923a9dd65a2d82b36f2e2b91545",
       "last_update": "2026-10-01T21:29:25+08:00",
-      "icon_key": "64b85cc0218b632ecc89c969a132116528e85eb343bf05725d864ea26d15e741"
+      "icon_key": "171cb14b4bd7df4a9d86565e3b79cc64dc1662b0b7f8a7e033a15b11fbb6e10c"
     },
     {
       "id": "liveshell",
@@ -657,7 +657,7 @@
       "category": "Utilities & Tools",
       "checksum": "c16ddbdf5e84698281a5a18b48be4b1d3d9e153e704bcb6b8eaabe2c27fe95eb",
       "last_update": "2026-11-11T02:03:09+08:00",
-      "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
+      "icon_key": "cb8b2fb1e5095105ee0ad5b20351d18aefd47e2203b31f79fcc6f4cf4dca838c"
     },
     {
       "id": "lpz-framegen",
@@ -671,7 +671,7 @@
       "category": "Games",
       "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
       "last_update": "2026-12-16T10:20:56+08:00",
-      "icon_key": "f4a94c18d769293b2e323eaa1382c5f05358e26e786337c675b80942a48a3250"
+      "icon_key": "19a7786f8684602b9a8d9e1e75345e3ceca7203653db678ffa1fd5e27bd8e6d7"
     },
     {
       "id": "memdbg",
@@ -685,7 +685,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "d2d8565c7c83b1d1dfe5d66471b5941b164d21854eee6a1b2e1d945eed383cbb",
       "last_update": "2026-11-13T09:53:22+08:00",
-      "icon_key": "15f17fe74c06b981a96f2b73622d7b5a36d44d3b8ebfc9a3cd0239cdf6b34686"
+      "icon_key": "751604ddb02f13918c1bea889d8c46fcbf084dfe836225f578cfceee21bd3cc9"
     },
     {
       "id": "nanodns",
@@ -699,7 +699,7 @@
       "category": "Networking & Servers",
       "checksum": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464",
       "last_update": "2026-12-25T03:27:05+08:00",
-      "icon_key": "2605eb549c87f9bef1e8e165d80224acf27eef90fb3cd82c1a02228fb4624b5b"
+      "icon_key": "21bf548315a3ae9fdbbcd949f1f700339cf70a7b86bea14bbd867f74272db6e2"
     },
     {
       "id": "neoenabler",
@@ -713,7 +713,7 @@
       "category": "Games",
       "checksum": "aabe30a0cbce533197b7b9fa7aef742f4faae50db445ba6def5fd1616cfc1300",
       "last_update": "2026-12-31T05:27:09+08:00",
-      "icon_key": "6c40a2627059516cf703b0f26abee891e489cc606d83aa83dde53568cf4e7b53"
+      "icon_key": "1a135d2f890d4824461bdaed73cc71df034599cf468d86b090601e6715b04613"
     },
     {
       "id": "netblocker",
@@ -727,7 +727,7 @@
       "category": "Networking & Servers",
       "checksum": "1c421bc53a6ae3451966d96bd74bf4422f3ae4761a475d76cad7dce03cb75058",
       "last_update": "2026-12-31T06:22:06+08:00",
-      "icon_key": "094c8d448adb926bc51ce985800beb0716fdbcc9e1dca9c61b2c794c1ea06fff"
+      "icon_key": "bce58bc07269c6ef1ebb7dbba5f7aeb074f583f32ad6fa71a941a80a59544c26"
     },
     {
       "id": "nexhen",
@@ -741,7 +741,7 @@
       "category": "System & Jailbreak",
       "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
       "last_update": "2026-12-25T08:31:52+08:00",
-      "icon_key": "91e4d3c9b33acc17c1a0f95515beff9d42ec358999c7885c831b2303309dcb7c"
+      "icon_key": "55510c7433cb8df2655de1b01b11ccf3296521079a2aa0d13262d4467db00247"
     },
     {
       "id": "noupdate",
@@ -768,7 +768,7 @@
       "category": "Utilities & Tools",
       "checksum": "",
       "last_update": "2026-10-02T08:58:43+08:00",
-      "icon_key": "09e832353501effcb061d07854ac5d4b4919774390e16883abaadba8177dad87"
+      "icon_key": "6da621fc2809b5aaa2e57aa7529c2e9f5319c56e9e5ad8c89c7b574921726e7f"
     },
     {
       "id": "np-fake-signin-2",
@@ -782,7 +782,7 @@
       "category": "Utilities & Tools",
       "checksum": "6033b233b5b8441f4a4271b20333e58251f8c58d8dc4fd4ec557cfc9ce0ba15b",
       "last_update": "2026-12-25T10:41:53+08:00",
-      "icon_key": "09e832353501effcb061d07854ac5d4b4919774390e16883abaadba8177dad87"
+      "icon_key": "6da621fc2809b5aaa2e57aa7529c2e9f5319c56e9e5ad8c89c7b574921726e7f"
     },
     {
       "id": "nuvio-ps5",
@@ -796,7 +796,7 @@
       "category": "Utilities & Tools",
       "checksum": "68303080b5054a6c3c4dd983c95a75ea99fac23864c76834fdcd6ad350b2f3d0",
       "last_update": "2026-12-28T00:49:22+08:00",
-      "icon_key": "a6b05ffbcfb450b61dabb9aeec95e33237ca3a659b8221c784440f31ce9c1ded"
+      "icon_key": "58df07180d31719a9616f553dcc19e293b463176636c3f69dba0c1b683fe3860"
     },
     {
       "id": "omnipad-ps5",
@@ -810,7 +810,7 @@
       "category": "Utilities & Tools",
       "checksum": "00677d6cfac752f1da395d2aeddfee1b5f8f3a3175c524bb0ca90afd9ea0d624",
       "last_update": "2026-10-06T03:51:02+08:00",
-      "icon_key": "929b65f2f4a2ec5f6f80fcb6fdded53a26cc4505d60a5aafbefaecedb18f0205"
+      "icon_key": "e7583a9e56cdd2a89d30df6cda0ca7cce12d812f973b7a00cd41bd51c83e6cfe"
     },
     {
       "id": "onionhen",
@@ -824,21 +824,21 @@
       "category": "System & Jailbreak",
       "checksum": "a88f144b6b4b9c034ed54589be2193dcfa05c913f7391f5071ed78d5b5c36b67",
       "last_update": "2026-12-29T21:34:09+08:00",
-      "icon_key": "64b85cc0218b632ecc89c969a132116528e85eb343bf05725d864ea26d15e741"
+      "icon_key": "6a1eed4efce2f5baee0e4583a013131110ebc978a3a15c35295a48b942f2fd4d"
     },
     {
       "id": "openleonidamenu",
       "name": "OpenLeonidaMenu",
-      "filename": "openleonidamenu-v0.8.0-7f296527.elf",
-      "url": "https://gh-proxy.com/https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.8.0-menu/OpenLeonidaMenu-v0.8.0-7f296527.elf",
+      "filename": "openleonidamenu-v0.8.1-f03d22a82.elf",
+      "url": "https://gh-proxy.com/https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.8.1-menu/OpenLeonidaMenu-v0.8.1-f03d22a82.elf",
       "source": "https://github.com/jamesst20/openleonidamenu",
       "author": "jamesst20",
       "description": "",
-      "version": "v0.8.0-menu",
+      "version": "v0.8.1-menu",
       "category": "Games",
-      "checksum": "7aea0b4f12e81556925fbd241cbe481cd59e29ee269b42af9479e0d4bdf4e483",
-      "last_update": "2026-12-31T03:59:38+08:00",
-      "icon_key": "e32001dbc09f5f6f497163be0b3552c5e68587e7fc669d230f7687ae6ad4ddd6"
+      "checksum": "8162cce0c0c7d6e8f9bb1ab5b58c80441ddc3098c2b109f1feacadf328d121b1",
+      "last_update": "2027-01-01T02:36:25+08:00",
+      "icon_key": "853b52bdd436ffdde279b72c8a68c9993a172c7c0fc5a0733f0c1da87661de81"
     },
     {
       "id": "openpsapp",
@@ -852,7 +852,7 @@
       "category": "Utilities & Tools",
       "checksum": "44914a8bb79b8e083eccad4b2ed43bbb3d79a311cb6cfc95583f922cb10f78ac",
       "last_update": "2026-12-30T12:38:32+08:00",
-      "icon_key": "b01a31c9d5b77f5f948aaa6d09d0f151177c17762d9e7185366f287ddc887d8d"
+      "icon_key": "d78f8d3aa1942062cc56806308cc687099a67094671dd7aab7aca72a153c2347"
     },
     {
       "id": "orangehud",
@@ -866,7 +866,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "d88b6ee16fc81dad6432dca1928b325128c4851601303978c65d332dbaa209b2",
       "last_update": "2026-12-07T04:22:55+08:00",
-      "icon_key": "7a865b9f9db964c2e5c273d89d670b658204ae48f83c55e774dd1628bcac3488"
+      "icon_key": "2d0ea247f6333bc7ff4f91ad60f9d390da9672d688da54c1ac5f584e732acf9b"
     },
     {
       "id": "orbit-play-ps5",
@@ -880,7 +880,7 @@
       "category": "Networking & Servers",
       "checksum": "80147c2c50c68911dd69015785d1096778deefff605b22128a80e5da3213a3f5",
       "last_update": "2026-11-15T04:27:59+08:00",
-      "icon_key": "b06c6fd1b0cf643120eefe11b75526eb8a0f520fe6aeded58f2dd193eb6e5c12"
+      "icon_key": "978b773aaaddebc834d85fb2fd7ad32b25b6252aa1d23f5d2e4ae68c3dac2cb2"
     },
     {
       "id": "pizza-hen",
@@ -894,7 +894,7 @@
       "category": "System & Jailbreak",
       "checksum": "8535d399612d61c50a528b2ae416f2fc3ccfb7480296df99c17302583fb3e345",
       "last_update": "2026-08-25T07:53:04+08:00",
-      "icon_key": "84d53d9f2787aeb027aab193eab0cfdf1b779ae9e6958015df7e38af0a0dd3f9"
+      "icon_key": "fd0d27ff0866eba6add5d9f6c2b8e5a614fae47751aae35ff4693368ffd74236"
     },
     {
       "id": "plancia",
@@ -908,7 +908,7 @@
       "category": "Utilities & Tools",
       "checksum": "04f5d99a9119de20324d04dc8f0109358eb39e07c5e5face98edc5f14d499b9b",
       "last_update": "2026-12-31T03:22:07+08:00",
-      "icon_key": "541a3bc940da0b8678ed6fde238f690c60b8af0d61a9af34bd1e7d7a55bb3591"
+      "icon_key": "28cd0fdf1d1588ad0be977eefbd004ac6d21bd766fe9b23cc82f917932d2e445"
     },
     {
       "id": "playtime",
@@ -922,7 +922,7 @@
       "category": "Utilities & Tools",
       "checksum": "69cc6df2296c9a1fe5f9099700f362e99ca56c5da38496c0b27ceab2beb4d4d5",
       "last_update": "2026-10-24T03:59:18+08:00",
-      "icon_key": "2ab93cf343327dfbe0eba46ef52300d054ac0543bf99169479acaf13cf9f827a"
+      "icon_key": "c056a87a3134ccd14cecb017514c0cfe39d75b66518bd1f22e4309f427ef6d8e"
     },
     {
       "id": "plinux5-ng",
@@ -936,7 +936,7 @@
       "category": "Loaders",
       "checksum": "f7f4872dd37d8f497c76a959d2e61a443a3948ca82a608325ed7dd0aa20f7853",
       "last_update": "2026-10-14T12:57:17+08:00",
-      "icon_key": "3d6e666635cf1c5aaa559d7ff9fe26995be1397339fab7a739ec97dd61e54974"
+      "icon_key": "c0a5c8d0aff5d0420a279eeba841ed34254aa6dd44e946ca48fc6f34d5891418"
     },
     {
       "id": "poords4",
@@ -950,7 +950,7 @@
       "category": "Utilities & Tools",
       "checksum": "713ccc43852b30c9b4022b82cad0c13a1abf0802c8b8079f0df9687392a2c194",
       "last_update": "2026-12-20T08:09:56+08:00",
-      "icon_key": "114dad2c69de85bf0214baddea6cae211ba80b3ddfa10125fd698ae952d1ad4f"
+      "icon_key": "23e1e6faa5eb2cfe038510ce8999c746cde8d83d05c171044da5fbdb3b3fd5fd"
     },
     {
       "id": "perfbar",
@@ -964,7 +964,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "14e47720dd657506027e1fc629c6e49107d18dfb5f28d94ee1238106ae6e8b53",
       "last_update": "2026-12-26T19:17:06+08:00",
-      "icon_key": "62f35870d1914c8fe8540a2e82e45011e22e360bdbca38ccc0edc6bb5cee8767"
+      "icon_key": "e41683c4487710368d64d82350458e7303c3d15f03d40887cf873f227be4305c"
     },
     {
       "id": "prosperomgr",
@@ -978,7 +978,7 @@
       "category": "Utilities & Tools",
       "checksum": "642e132dbd4323a259a42278d32fd4f6ff8d3d74058b339ac689b5df998fb1b1",
       "last_update": "2026-12-27T09:55:56+08:00",
-      "icon_key": "09efa0b622e1c09c04cc04f9feb0392c2889feb9bdac5e286fbd75b41dc22390"
+      "icon_key": "cd5e7d7e5060bdb039975dae43a41c2790eb2681424495052c6348876d71f8f9"
     },
     {
       "id": "prosperosunshine",
@@ -992,7 +992,7 @@
       "category": "Networking & Servers",
       "checksum": "b0a50ad7f43cb6d19ac2c11f7990c24b22f5a4bc0df274310991351f490cac00",
       "last_update": "2026-12-30T02:24:38+08:00",
-      "icon_key": "c9e7e7bbceedd329877a232e43a3ce052413acc1424df7b993087749d372905b"
+      "icon_key": "bfd23b41e74a7cf44bf753e5cb2d96e846fc9c5a97949843e611d8c220bd9b47"
     },
     {
       "id": "ps-patch-system",
@@ -1006,7 +1006,7 @@
       "category": "Games",
       "checksum": "9d0efb2f842ae820b378199269253a008cde8c303dd4494a15c9fc48ad9db489",
       "last_update": "2026-12-08T15:05:21+08:00",
-      "icon_key": "192b65acfd4f9bf35bb39ac4714fffa3d651275f9db8d126a955a521648d5edc"
+      "icon_key": "ab52d7d50f08caf2a18b0e8f001aa243ca4b81930a7576183fcb40491d9dac62"
     },
     {
       "id": "ps-play",
@@ -1020,7 +1020,7 @@
       "category": "Utilities & Tools",
       "checksum": "e3392379d5bc6ca4e44cb0d2a1d8921083b2c3ea480725f68378831874542d8d",
       "last_update": "2026-08-15T02:58:51+08:00",
-      "icon_key": "5c0d46198f6004c3d52755204fb2d87eb084967e6e8c85f6a7d96e6c7fa2852d"
+      "icon_key": "64eb8b6718faae4282321068f998c7bb60e6c8e97508ca9f7eef0f2c6eb36cd6"
     },
     {
       "id": "ps4mount",
@@ -1034,7 +1034,7 @@
       "category": "Games",
       "checksum": "0d7bc2af52deb711caaa9bbb8eccfa882acdf72650e224d8b04be4b61ab18bed",
       "last_update": "2026-12-30T04:15:18+08:00",
-      "icon_key": "6c40a2627059516cf703b0f26abee891e489cc606d83aa83dde53568cf4e7b53"
+      "icon_key": "1037539e490b52b486f994389c9030548b58eec0fa380bb1ecdaa6b71ae99154"
     },
     {
       "id": "ps5-60fps",
@@ -1048,7 +1048,7 @@
       "category": "Games",
       "checksum": "5331ebf1b69cd272a0491f899b14ca5d59240adee2e69078631473070ddeca9b",
       "last_update": "2026-10-16T13:37:57+08:00",
-      "icon_key": "4c15ddb7e03de85fd7aeba0a100a9eb6ba01651e7366af70efbd770ce74ea59f"
+      "icon_key": "ed4deefc2d1b3904b33994b6566aa9ab9ff6c74341c4a11b25af6eacb4d91882"
     },
     {
       "id": "ps5-account-tools",
@@ -1062,7 +1062,7 @@
       "category": "Utilities & Tools",
       "checksum": "a0ab0a3d9e091c408dfe646da66bf1886b2aa290cb929f4d09b871e524ebf407",
       "last_update": "2026-12-30T23:53:54+08:00",
-      "icon_key": "42f743c69cb27f4b4b8fa0d11093d2306a7e88bd6861d2de187c818a39b105b3"
+      "icon_key": "e79368e84a90180277899550249891a08ae36e88df1fe209e5988a963c060a50"
     },
     {
       "id": "ps5-airplay",
@@ -1076,7 +1076,7 @@
       "category": "Networking & Servers",
       "checksum": "70cd44bc1dbba4500ae6a9ff80b39046d8bf858a7ee275afc1b8dd36140824c7",
       "last_update": "2026-10-14T03:03:26+08:00",
-      "icon_key": "066de1aefa450d4612084c2725e149ab8037bbd5b5ea766a97612750a98da5b2"
+      "icon_key": "8a6b715f9f06cad670ecde61472bbfb60b3d6e6316159d26114ac803c840f463"
     },
     {
       "id": "ps5-app-dumper",
@@ -1090,7 +1090,7 @@
       "category": "Games",
       "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
       "last_update": "2026-10-03T09:11:22+08:00",
-      "icon_key": "f34cd55bb55d7cf8afdb71d3895961181b9641f598dbf1585a5c03c4fba2e21a"
+      "icon_key": "3f12216facc7935dc1c4a22faf24746d359cfa6bd4e867b0ad942f79c95fb3e5"
     },
     {
       "id": "ps5-aria2",
@@ -1104,7 +1104,7 @@
       "category": "Networking & Servers",
       "checksum": "802d53a201545ea84a86c1a3bc2f9b84446a1d245ea11108b912116ffbc1a8a6",
       "last_update": "2026-10-05T22:00:24+08:00",
-      "icon_key": "2db1d73040229be87ad26449c3e8fd0d3100c808460a420a07f1b2df148d0154"
+      "icon_key": "76e00bdc3d05a426c899841ec3f896d0fbc1159da3e06df5e88b1329811d67db"
     },
     {
       "id": "ps5-backup-center",
@@ -1118,7 +1118,7 @@
       "category": "Files & Saves",
       "checksum": "2d7b3e66f0fb05dc0ac36c743bf5cecbcf2164e175d1aafa3c59f4a82cc7826f",
       "last_update": "2026-12-05T10:57:45+08:00",
-      "icon_key": "205d0ef1722ed4a083ce42d77b3e03f80940fdec2efc1deac7799ca754f3f203"
+      "icon_key": "5122f81f1f22b879b870b5400391522c1d42626c16f47753e64a22ff327d5008"
     },
     {
       "id": "ps5-cleanup",
@@ -1132,7 +1132,7 @@
       "category": "Utilities & Tools",
       "checksum": "de7a7ba7d8ca40ddbb5da025023ae659acf7b33e5bcc019642bdbd511aa83369",
       "last_update": "2026-12-31T20:07:11+08:00",
-      "icon_key": "dd113947be7ac093860f044f9a0735247747335df08042867af5de73605f3149"
+      "icon_key": "b417111d584ac03b693e8e2a20bfff2aa0b01a16ace061505c6b2741cbec44b6"
     },
     {
       "id": "ps5-control-hub",
@@ -1146,7 +1146,7 @@
       "category": "Utilities & Tools",
       "checksum": "5b59387aa351688c4f8e7a93dd31b6ed605016600ced5e067903684d2286f984",
       "last_update": "2026-12-31T23:20:19+08:00",
-      "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
+      "icon_key": "bead297f657ffaf22749ea0b63941ab39058e98bee17fb28e789af7ebcd81d75"
     },
     {
       "id": "ps5-date-time-sync",
@@ -1160,7 +1160,7 @@
       "category": "Utilities & Tools",
       "checksum": "c6c9633615f0d6b1bdaae9195b3eefac8df5f3c7f1179117c92ac93f2c329357",
       "last_update": "2026-12-29T22:22:36+08:00",
-      "icon_key": "c7912e8bb2ffebcdf9e58fea07adfc0ed1a5370ceda83897586e96bb1f77f06d"
+      "icon_key": "3f9f4e5f28aecc9ab889d33c42c9c15f9b0545ad6f75d36debdeb39a3c1abc61"
     },
     {
       "id": "ps5-disk-space-analyzer",
@@ -1174,7 +1174,7 @@
       "category": "Files & Saves",
       "checksum": "fb2e7e7ce6a8a33ff8e1f86ba65748bfc52063c51b1ff4c80aadb94a8cd5923e",
       "last_update": "2026-12-31T05:15:04+08:00",
-      "icon_key": "96129d427fd612953ab6e4f7235649f2960d73982be2b9d7c6f311608340be1e"
+      "icon_key": "634192e5f1d53229292f7ebc3778738a0645cf8d258f787b10c97fd398598fe7"
     },
     {
       "id": "ps5-dualsense-deadzone",
@@ -1188,7 +1188,7 @@
       "category": "Utilities & Tools",
       "checksum": "a9ea11297b58f66d1ba693c53c4a4e4bbad37ec455fc9bb0b56dc16e2c6ddbfa",
       "last_update": "2026-10-14T05:20:00+08:00",
-      "icon_key": "d2b1fe1586c2631797f9a6c211762d5896c6b54a591793ff95e14280a5fc6990"
+      "icon_key": "35675abf3d719e794efca55d100bf0798d54c5369f6ca8b09f0af63f3e65a135"
     },
     {
       "id": "ps5-dualsense-overlay",
@@ -1202,7 +1202,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "3790c590088b275a8d803c7c46394af6c7e0d8ede2546c0507a05a246fbf9747",
       "last_update": "2026-10-04T22:53:02+08:00",
-      "icon_key": "1938b44f8652407c21616391c2ff39cf8ae9c58220d79bf23f8dba2a293c4739"
+      "icon_key": "4f39cb1f24b4afc1b005294adecb1986cf3a17b0f35a5a584949ef32fea28b98"
     },
     {
       "id": "ps5-dump-forge",
@@ -1216,7 +1216,7 @@
       "category": "Games",
       "checksum": "a68ceb3d5f9774c907e95bea5aff601c6c438669f9ebcdf4a7f7ddb1c1e914c8",
       "last_update": "2026-12-27T23:38:16+08:00",
-      "icon_key": "0ccf68732f34bddafac2d2f4dbeb857c58dd5ff37eeb653e4a3323c37067e66f"
+      "icon_key": "226ebd48bd0d4613c11c933a069ac86359d00e89864458bd718b746b140c1a3d"
     },
     {
       "id": "ps5-exporter",
@@ -1230,7 +1230,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "89f73c67fd9e3ed0c8239bafb9aac89e3c4e3359ed07a5ae8595e44e7883b131",
       "last_update": "2026-12-09T16:00:34+08:00",
-      "icon_key": "7074e130f966a22ec3bacd45af5531b567158a11d27d4570d5bf583e456871b8"
+      "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
       "id": "ps5-fan-control",
@@ -1244,7 +1244,7 @@
       "category": "Utilities & Tools",
       "checksum": "b10b6b9b9c00efed8bf9202a83b6cb762345d1f84130a419eff7139250026b36",
       "last_update": "2026-08-09T00:39:00+08:00",
-      "icon_key": "2db1d73040229be87ad26449c3e8fd0d3100c808460a420a07f1b2df148d0154"
+      "icon_key": "76e00bdc3d05a426c899841ec3f896d0fbc1159da3e06df5e88b1329811d67db"
     },
     {
       "id": "ps5-fgng",
@@ -1258,7 +1258,7 @@
       "category": "Games",
       "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156",
       "last_update": "2026-12-20T03:50:48+08:00",
-      "icon_key": "92b862fd6434f37ebb70d8a0c492672c5ab4786beb02391bb370682b76a23042"
+      "icon_key": "e4f6d1d88e181125f908130979fec972473ee322ccff7040ab7d97b5f60acfdd"
     },
     {
       "id": "ps5-file-explorer",
@@ -1272,7 +1272,7 @@
       "category": "Files & Saves",
       "checksum": "1013c23b12980e1bc97decc150c8cd5abc8447dc03cf86dbd106266dd000a6e1",
       "last_update": "2026-06-19T20:34:09+08:00",
-      "icon_key": "0e014a3cae5896d9c96a9a906031b1dce1724b9201acf8c847e9407bb4c4ae0b"
+      "icon_key": "6c3492b35da1115fd781eff976ca4abaea61c69259508c26c5fae3cf38e61266"
     },
     {
       "id": "ps5-game-compressor",
@@ -1286,7 +1286,7 @@
       "category": "Games",
       "checksum": "5fec05b8a3cb89bafbc97970d5d68d9f31e6fcde873b5523243890e50836592b",
       "last_update": "2026-10-02T14:39:43+08:00",
-      "icon_key": "c063c99b1a721e89c39ea1c35eae35c9938aa3958559f029ed0e80518f5b6b47"
+      "icon_key": "0a2dcc2fcc49f8078ccf4365c1c258e7ed8325a5d68f0f0fa62ee5577edb55e4"
     },
     {
       "id": "ps5-game-updater",
@@ -1300,7 +1300,7 @@
       "category": "Games",
       "checksum": "3a21c41c901c29536e3e1a303861f8d4000c76957f52ea482eff8220d125759c",
       "last_update": "2026-12-12T16:47:41+08:00",
-      "icon_key": "a6b05ffbcfb450b61dabb9aeec95e33237ca3a659b8221c784440f31ce9c1ded"
+      "icon_key": "58df07180d31719a9616f553dcc19e293b463176636c3f69dba0c1b683fe3860"
     },
     {
       "id": "ps5-hass-payload",
@@ -1314,7 +1314,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "a4ded58303157abe15b33fb27c351b4c2737922a8ff8bb74cb9bfc70bafc5131",
       "last_update": "2026-11-07T22:00:16+08:00",
-      "icon_key": "5413400e8e7d16fecbae807d50a16d556611ea2da9786e934b66fe0283e519cb"
+      "icon_key": "8fb78f7de768259d47fe51234f3778ba757a3bd23510a41e80359ec2d2a3be4a"
     },
     {
       "id": "ps5-heatline",
@@ -1328,21 +1328,21 @@
       "category": "Monitoring & Debugging",
       "checksum": "200c215e28ac98e544d81032fbb31b3717762abc9691cc9f12067412ae461d09",
       "last_update": "2026-11-19T06:18:01+08:00",
-      "icon_key": "4177f894898a4b4c06dc3832f68f5a2e6e96ab11d526e3d52c4fccd43160b152"
+      "icon_key": "f60ce3d0e39f9584e90fd1e3d6de9e9cd3ddb15ae9ece73218cb4e94d36746c7"
     },
     {
       "id": "ps5-hltb",
       "name": "ps5-hltb",
       "filename": "hltb.elf",
-      "url": "https://gh-proxy.com/https://github.com/heydemoura/ps5-hltb/releases/download/v0.3.0/hltb.elf",
+      "url": "https://gh-proxy.com/https://github.com/heydemoura/ps5-hltb/releases/download/v0.3.1/hltb.elf",
       "source": "https://github.com/heydemoura/ps5-hltb",
       "author": "heydemoura",
       "description": "PS5 native home-screen HowLongToBeat Main Story completion times",
-      "version": "v0.3.0",
+      "version": "v0.3.1",
       "category": "Utilities & Tools",
-      "checksum": "42130381e5e9c82c2a924bf8b819810f9cd10c750b65d778b20951ff1ae30264",
-      "last_update": "2026-12-30T09:40:43+08:00",
-      "icon_key": "211d1ac888840d6a490767119ff744d02bd85069ce41dc50b51c09b0b62cfcee"
+      "checksum": "3d5f09d8cb5fd0e5282398f4c2dc2c26f8203e5aebce62450ab1548b7c0c0252",
+      "last_update": "2027-01-01T04:07:25+08:00",
+      "icon_key": "8ada9933ca4f12f7ff729a0eb0e54759cd145b29e3624dac6c9b0432b0b3ca0a"
     },
     {
       "id": "ps5-hltb-2",
@@ -1356,7 +1356,7 @@
       "category": "Utilities & Tools",
       "checksum": "33d738ab8f3e935e2bb35d90ba80bd7952323492d5d3682381b84fa90f6f9219",
       "last_update": "2026-12-06T07:34:48+08:00",
-      "icon_key": "96e87b4a33a3b9f2e944029e2620e8b0cbaf985876af407b07df30315db3de3a"
+      "icon_key": "d167ebacd9ccc499426d8dadffe081e8d1c2f5df6a37b9c1bc115459244c8dbe"
     },
     {
       "id": "ps5-homeassistant",
@@ -1370,7 +1370,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "4716f2e9f13bce2f914b1603ec37b175a6e2505c02201037c5f36bbbfbddb6c2",
       "last_update": "2026-10-23T18:00:14+08:00",
-      "icon_key": "7074e130f966a22ec3bacd45af5531b567158a11d27d4570d5bf583e456871b8"
+      "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
       "id": "ps5-hud-dualsense-overlay",
@@ -1384,7 +1384,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "616f67eb96b560992689658cd68d10316ff49f68ec246014a487b545869d9e3e",
       "last_update": "2026-10-05T11:14:43+08:00",
-      "icon_key": "1938b44f8652407c21616391c2ff39cf8ae9c58220d79bf23f8dba2a293c4739"
+      "icon_key": "4f39cb1f24b4afc1b005294adecb1986cf3a17b0f35a5a584949ef32fea28b98"
     },
     {
       "id": "lapy-jb-daemon",
@@ -1398,7 +1398,7 @@
       "category": "System & Jailbreak",
       "checksum": "13559b858fc33cc7fa3dc89e10dccf139070d99ee5d378dd75c969293700799e",
       "last_update": "2026-06-02T02:26:02+08:00",
-      "icon_key": "2f7dfdc56bfd10443e34603f7f206ff0d95b65d0008ad38bbb8107b357b15c19"
+      "icon_key": "7c7ec1edc6020e2381726dfdba9f4ab0f3b8d01267baee0ee220dc1129179191"
     },
     {
       "id": "ps5-linux-loader",
@@ -1412,7 +1412,7 @@
       "category": "Loaders",
       "checksum": "914e5a52c95953eb760b468b4880bd58dfa81dbd3a619fdad16097ffc0cb4d36",
       "last_update": "2026-12-28T11:54:51+08:00",
-      "icon_key": "55af4b48cc38f9c93f27bb6c1891b1fd86ede49ac44bc7c1c9fba4dccf7909fe"
+      "icon_key": "07195d5123983d814a3cae39cb2750b424f88f0f1dce4723633144ac8997e496"
     },
     {
       "id": "ps5-litejb",
@@ -1426,7 +1426,7 @@
       "category": "Loaders",
       "checksum": "b58684ee7e72b81f8da25c0c2ed80276c3f07bfab84722df306085463e48b302",
       "last_update": "2026-12-10T22:34:18+08:00",
-      "icon_key": "67e24c79fc5656f8218631cd329536be142ee58394fd07074104440915afca30"
+      "icon_key": "cc28326a2e0e761738c7ff8c7ed1349240ad026141018baa9eceee4451f03f56"
     },
     {
       "id": "ps5-lz4-compression",
@@ -1440,7 +1440,7 @@
       "category": "Games",
       "checksum": "d4c19c5711b996d1901b72714b8026dbd57c3538e346655289cfb6fd7ddfca1e",
       "last_update": "2026-12-28T00:43:48+08:00",
-      "icon_key": "a6b05ffbcfb450b61dabb9aeec95e33237ca3a659b8221c784440f31ce9c1ded"
+      "icon_key": "58df07180d31719a9616f553dcc19e293b463176636c3f69dba0c1b683fe3860"
     },
     {
       "id": "ps5-mcp",
@@ -1454,7 +1454,7 @@
       "category": "Utilities & Tools",
       "checksum": "4e52424adc6c9468db8a5178d4666031227222b199997e8510642d8acb3368b6",
       "last_update": "2026-12-25T18:47:35+08:00",
-      "icon_key": "c9e7e7bbceedd329877a232e43a3ce052413acc1424df7b993087749d372905b"
+      "icon_key": "bfd23b41e74a7cf44bf753e5cb2d96e846fc9c5a97949843e611d8c220bd9b47"
     },
     {
       "id": "ps5-media-gallery-payload",
@@ -1468,7 +1468,7 @@
       "category": "Utilities & Tools",
       "checksum": "6caa76171fd8c50bcb6d98f44b4e3b065910700d171afa4e045f991cb5e56686",
       "last_update": "2026-10-14T05:20:47+08:00",
-      "icon_key": "5cf99b5d5c4be1b34ff6b9063d1794a46817d3e4d144f287697efc9f32c5b5cb"
+      "icon_key": "b47da2344fa4676270a93a94281337b90aee02645f4d07e4457700b130cb6ff0"
     },
     {
       "id": "ps5-medic-ui-tool",
@@ -1482,7 +1482,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "18be2dba91eeb1b3fea331913fe267069941b67e373b03a8509ea3f99a56ffd0",
       "last_update": "2026-12-25T09:00:10+08:00",
-      "icon_key": "05a17f0df67171f0f31c9c532d864a7cf40c4af6e6c9fb70b39e01195e2e0cd2"
+      "icon_key": "cdc9e7e581e26ab63d1ce08fa31a9160472bef90915898fae7a3630ee664d609"
     },
     {
       "id": "ps5-memcard",
@@ -1496,7 +1496,7 @@
       "category": "Files & Saves",
       "checksum": "0bdad040c6b4bd2303863601d932a6583b6ef84360a7f520567ac5b410be912b",
       "last_update": "2026-12-29T20:33:56+08:00",
-      "icon_key": "211d1ac888840d6a490767119ff744d02bd85069ce41dc50b51c09b0b62cfcee"
+      "icon_key": "51d9695b57758c46a86086b7115688e62ab393ae429f3b1cf0619a496ddf9b60"
     },
     {
       "id": "ps5-netdis",
@@ -1510,7 +1510,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "9b635ff7aacd785ff79c09d17c3734fd0427d0a7c644abb7f8bea4093420c534",
       "last_update": "2026-10-16T13:38:04+08:00",
-      "icon_key": "4c15ddb7e03de85fd7aeba0a100a9eb6ba01651e7366af70efbd770ce74ea59f"
+      "icon_key": "ed4deefc2d1b3904b33994b6566aa9ab9ff6c74341c4a11b25af6eacb4d91882"
     },
     {
       "id": "ps5-ntfs-browser",
@@ -1524,7 +1524,7 @@
       "category": "Files & Saves",
       "checksum": "e2e0b1f6b3501edf703a25fdafb0b08b3e1b9568de11c581a42b1fc953d35fb0",
       "last_update": "2026-11-23T06:59:16+08:00",
-      "icon_key": "770b59ec9c9477cb4bdf22b8af6c78c118ca1a11ebb415102714806d6fd29d0c"
+      "icon_key": "b4ba32877862215f4cbc56bd3d2fcefed2d2bdb82ef0240238d1a83ca1a0c228"
     },
     {
       "id": "ps5-patchdl",
@@ -1538,7 +1538,7 @@
       "category": "Games",
       "checksum": "8a1d995a10119e8832abff99a115b5024a0dda89e3d907e0eee9fae5e8513c97",
       "last_update": "2027-01-01T00:19:39+08:00",
-      "icon_key": "e734e9b7b148f7d26915374bdcc3eb6df7e3496ad9937c1427f727f5045e76f5"
+      "icon_key": "125bd0ea1497b21c6826d4ded5e87cbbc9e23a31cfd93abf4450a841e4b1e01b"
     },
     {
       "id": "ps5-payload-manager-2",
@@ -1552,7 +1552,7 @@
       "category": "Utilities & Tools",
       "checksum": "51d2048c2cb21637759525e18423a967e1aaea33f39a04b8b816dc6201c3ed80",
       "last_update": "2026-12-12T05:54:24+08:00",
-      "icon_key": "544f5c9ebb89c54ea23739455e58d351c187b9a0b65ca0739d02345f8b522283"
+      "icon_key": "e68aa3e0f3aab74e73750db40ac0ccfeb4571bdf8f3425614725f4cfce7f694b"
     },
     {
       "id": "ps5-payload-manager",
@@ -1566,7 +1566,7 @@
       "category": "Utilities & Tools",
       "checksum": "08a7d721f2f266f292cbb13d64d6b1e21f671b75e8d7c87b2cb098e9ccb844fb",
       "last_update": "2026-12-29T07:28:38+08:00",
-      "icon_key": "2f7dfdc56bfd10443e34603f7f206ff0d95b65d0008ad38bbb8107b357b15c19"
+      "icon_key": "43856f4e4b1d4a8353b7b00f9bbbfa02202a055fcbbe15e3cb3e4801a7b8fe86"
     },
     {
       "id": "pkg-manager",
@@ -1580,7 +1580,7 @@
       "category": "Games",
       "checksum": "ca0917b574e5ddf9bfc9569e4bbda982486bcb143dd3a0574daa859b555e67d4",
       "last_update": "2026-12-29T07:31:13+08:00",
-      "icon_key": "2f7dfdc56bfd10443e34603f7f206ff0d95b65d0008ad38bbb8107b357b15c19"
+      "icon_key": "85c92b313ec0c388ba388ec2519193db80e0410a8f69f362d4fb1137e95fb2ab"
     },
     {
       "id": "ps5-playtime-tracker",
@@ -1594,21 +1594,21 @@
       "category": "Utilities & Tools",
       "checksum": "de9b447dd5fc93e55e06849bc0b9257c94a3a79a1d78e105d84e6c00307ce4d2",
       "last_update": "2026-12-31T20:22:22+08:00",
-      "icon_key": "1f64f9daea06b386bdfce8adfa46debecbad05bd5c0eab189988fd4b1ebb68ca"
+      "icon_key": "140683f9832dc8f9295fdb50e10da050ab25d57eab6e76aa70dbc665ecb31472"
     },
     {
       "id": "ps5-questlamp",
       "name": "ps5-questLamp",
-      "filename": "questlamp-v1.00.elf",
-      "url": "https://gh-proxy.com/https://github.com/RDX-Sci01/ps5-questLamp/releases/download/questLamp-stable/questLamp-v1.00.elf",
+      "filename": "questlamp_v0.2.0.elf",
+      "url": "https://gh-proxy.com/https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.2.0/questlamp_v0.2.0.elf",
       "source": "https://github.com/rdx-sci01/ps5-questlamp",
       "author": "rdx-sci01",
       "description": "A native PlayStation 5 game information and statistics overlay",
-      "version": "questLamp-stable",
+      "version": "v0.2.0",
       "category": "Utilities & Tools",
-      "checksum": "1fde4bfe2cba7282cb29e911aa86b58d223d887635f04491b9237235b297ee48",
-      "last_update": "2026-12-31T21:25:43+08:00",
-      "icon_key": "a802ffad1660fc9e298fa9eeb3f0c1cc7fe8acfbf014a80bc9df5ddaf415313c"
+      "checksum": "d3e7b7fb3af8156cb98d3a3cbd8937fa79e48d2ea3dc7cb97da1835879e0df6f",
+      "last_update": "2027-01-01T03:53:10+08:00",
+      "icon_key": "8e5820f804f933563400bcfd96db060d9a27f42fafc7d2eb2bff066da0b20c9a"
     },
     {
       "id": "ps5-signal",
@@ -1622,7 +1622,7 @@
       "category": "Utilities & Tools",
       "checksum": "823d0f602b010dd137104f8ccfb08334688b48a8299782c8346dc1ce00620786",
       "last_update": "2026-10-20T01:10:33+08:00",
-      "icon_key": "7074e130f966a22ec3bacd45af5531b567158a11d27d4570d5bf583e456871b8"
+      "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
       "id": "ps5-smbd",
@@ -1636,7 +1636,7 @@
       "category": "Networking & Servers",
       "checksum": "577ae81e1e6214d74934b7de39a19bd515f30bf76cb0958233092b5d6dfa8dff",
       "last_update": "2026-11-01T03:42:13+08:00",
-      "icon_key": "7074e130f966a22ec3bacd45af5531b567158a11d27d4570d5bf583e456871b8"
+      "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
     },
     {
       "id": "ps5-spotify-card",
@@ -1650,7 +1650,7 @@
       "category": "Utilities & Tools",
       "checksum": "c53e50432af235c8fd55d45d5ec7052d68867748881302fbf30243d3a40f94e7",
       "last_update": "2026-12-30T10:13:52+08:00",
-      "icon_key": "95e2111091118a4f7eadfc851fa1b77edf32df573f81be77733a43cb0b07e1a4"
+      "icon_key": "81ab5e68566b88bba33129b1fb25b01b3c96f2ab24cfb397844f85afec99bbb3"
     },
     {
       "id": "ps5-syslang",
@@ -1664,7 +1664,7 @@
       "category": "Utilities & Tools",
       "checksum": "9a5c270219aae9e3df64f03f487da2c3f1c5613026fb04ee6077cf75881874ba",
       "last_update": "2026-10-19T00:22:59+08:00",
-      "icon_key": "2db1d73040229be87ad26449c3e8fd0d3100c808460a420a07f1b2df148d0154"
+      "icon_key": "76e00bdc3d05a426c899841ec3f896d0fbc1159da3e06df5e88b1329811d67db"
     },
     {
       "id": "ps5-tabshifter",
@@ -1678,7 +1678,7 @@
       "category": "Utilities & Tools",
       "checksum": "f687372160a2ae564b2c401c5378fa5ae0902e9815f2f13fc6a07b9c34c1630f",
       "last_update": "2026-11-13T08:27:16+08:00",
-      "icon_key": "66e1f1cfe262067e9d7f606856c77e7486e5788fd5f64cf55fa1668b1ae42fd5"
+      "icon_key": "82f0f9bde83c44dfcb174fc58cb538a15b33c78e19c6e3f1b1108f5ffc39061d"
     },
     {
       "id": "ps5-tailscale",
@@ -1692,7 +1692,7 @@
       "category": "Networking & Servers",
       "checksum": "00bfee616f4969ed8dbbb456c43111a3ceac4929148da42130498dbe3de1f66a",
       "last_update": "2026-12-03T04:53:23+08:00",
-      "icon_key": "94dcdd8b028152b8cecb90150910521b08b1e1d21fe454c022807acf011cebb9"
+      "icon_key": "6545a710664c8e94edc20949d1d0f91b05cf30d04a5f0ed0eedae3bbca0545ab"
     },
     {
       "id": "ps5-tailscale-2",
@@ -1706,7 +1706,7 @@
       "category": "Networking & Servers",
       "checksum": "77a1df19da8c269c4738dd9cffa054ce0a0a3993a8f3d8b3b9a10ea1f22d4d36",
       "last_update": "2026-10-10T01:12:13+08:00",
-      "icon_key": "3a2ae494e0780ceec6ed7add4de674b2a8502bee4f8d1bdf50787be2bb4ff870"
+      "icon_key": "34fcb052cc60aefc45d1f2c46b179e95a44dad6e838d6a7401e934e5fd408331"
     },
     {
       "id": "ps5-theme",
@@ -1720,7 +1720,7 @@
       "category": "Utilities & Tools",
       "checksum": "954a9df6543a95e64cab7e18c8d5820a94b88700d5b0681a7b917fffc87b7a66",
       "last_update": "2026-12-17T11:56:49+08:00",
-      "icon_key": "b44b1e9640fad0c54f3375ccf54f54e2e17efa5bb109095fca213c6b01977fc1"
+      "icon_key": "1c2a1e8d79289bb5e94e8437140e1146829d70c3da8c6ea0e5dd3358e62d03c9"
     },
     {
       "id": "ps5-thermal-doctor",
@@ -1734,7 +1734,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "85515c794acd32258fcfbeeef55519043f9834fce048497b957a4a6697616210",
       "last_update": "2026-11-08T05:28:29+08:00",
-      "icon_key": "3185990ab941b389b5944d4074776b60a70d7fcb7f0e7781598798a3d3c1bf40"
+      "icon_key": "d9faf285a6a4b50317c06bafb6a2b5fc2b3e52ff5a612251d5405e0af3279f52"
     },
     {
       "id": "ps5-unicontroller",
@@ -1748,7 +1748,7 @@
       "category": "Utilities & Tools",
       "checksum": "433d9073dbb6ebbe4203fcef970cc00195ead6977db47450256b2cfb5e603f4f",
       "last_update": "2026-11-22T23:42:58+08:00",
-      "icon_key": "4d026df0d0acd758bc49af60f240f4d7621b4f32f6d8475637beed82cc163ced"
+      "icon_key": "7674c4f8623f3c1ee3ac75e27ed361538685b25f342cb8aa67a4cbe14d51f8b4"
     },
     {
       "id": "ps5-vicefx",
@@ -1762,7 +1762,7 @@
       "category": "Games",
       "checksum": "cf5eff9bae0304ed0cdcc5754f220e74360007a3027e7c26048a41e4bbafe461",
       "last_update": "2026-12-24T13:41:09+08:00",
-      "icon_key": "c77eb0bc837c89b507af70e679617668699938e8acbaa829d9d8c6b390a52e5b"
+      "icon_key": "c2d38dff6fe4e0c63b4daf4b042f898eb96eab813022df65509575eb2569f97d"
     },
     {
       "id": "ps5-web-browser-fullscreen",
@@ -1776,7 +1776,7 @@
       "category": "Utilities & Tools",
       "checksum": "520977607a22ecdf51c8d8b75360486026e0bd8780ded8026c3456fac7997a97",
       "last_update": "2026-11-10T15:54:49+08:00",
-      "icon_key": "2db1d73040229be87ad26449c3e8fd0d3100c808460a420a07f1b2df148d0154"
+      "icon_key": "76e00bdc3d05a426c899841ec3f896d0fbc1159da3e06df5e88b1329811d67db"
     },
     {
       "id": "ps5-web-file-manager",
@@ -1790,7 +1790,7 @@
       "category": "Files & Saves",
       "checksum": "c1f6cbbb0d38036cb86cb3e76c82e7bdf47d9cb108df84aca08d91b30db4712c",
       "last_update": "2026-12-30T22:54:21+08:00",
-      "icon_key": "2db1d73040229be87ad26449c3e8fd0d3100c808460a420a07f1b2df148d0154"
+      "icon_key": "46e33ca099f395a8581b00a6585703bc6ca8d6c01829d949c21b93f37cb39f13"
     },
     {
       "id": "ps5-webkit-autoloader",
@@ -1804,7 +1804,7 @@
       "category": "Loaders",
       "checksum": "ef36d77f5bc83fca3a580326c6cef74820b96321578d7d344ec246f858271904",
       "last_update": "2026-12-29T08:12:14+08:00",
-      "icon_key": "2f7dfdc56bfd10443e34603f7f206ff0d95b65d0008ad38bbb8107b357b15c19"
+      "icon_key": "7c7ec1edc6020e2381726dfdba9f4ab0f3b8d01267baee0ee220dc1129179191"
     },
     {
       "id": "ps5_appcache_remove",
@@ -1818,7 +1818,7 @@
       "category": "Utilities & Tools",
       "checksum": "f0bd183b7bc92000c64562915c29dd297641f85226aa2da5cad70608652ac6fa",
       "last_update": "2026-12-23T05:59:34+08:00",
-      "icon_key": "924d3e3f8f89d2d710415f778bff196169f0c84b94ea19234cf05ee1eab3fe1e"
+      "icon_key": "c9e96b5707ee234dd4fa31208a959da48f2e548736c94c530fe0282471e34e5c"
     },
     {
       "id": "ps5_devtools",
@@ -1832,7 +1832,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "f5289ed268a0549d593ffcdca41ce86312ccaf76995ceea3dd48b076a6c8fc0b",
       "last_update": "2026-10-14T22:51:14+08:00",
-      "icon_key": "c27e68a8ee70c3d018fe2076558ac86429a9488680c10bf25b6b10788bc7b448"
+      "icon_key": "b157035a3766021e15d38adac7bffe72e72fd2e2795fabe96d9ec449f37ba3e5"
     },
     {
       "id": "ps5-console",
@@ -1846,7 +1846,7 @@
       "category": "Utilities & Tools",
       "checksum": "95f8d5dbd8e15a1c58d7753d1853395cb2700a8d64f47bd11a816be4cacfa032",
       "last_update": "2026-08-31T19:42:15+08:00",
-      "icon_key": "49cacb7a14401b52bb896b115f47fdd8cdfd90ca9dcd3821cde6797e778f06b3"
+      "icon_key": "e5d82ec5c60f10d4559174a24384130f67e972d69d82f88e6462e7398deaea32"
     },
     {
       "id": "ps5debug-ng",
@@ -1860,7 +1860,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "a71392faca9a02439973f82daac72180f22a1bae1054b6f3d8dae81af22bddf1",
       "last_update": "2026-12-28T00:12:48+08:00",
-      "icon_key": "0db430020d06c4a20624ce8cfa20a69660c307f0216827a708805102be367d24"
+      "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1"
     },
     {
       "id": "ps5diag",
@@ -1874,7 +1874,7 @@
       "category": "Monitoring & Debugging",
       "checksum": "6223f0582937deab5a06ada24c1e3fb5f8261cdfb89708ddf0c16fb6869da084",
       "last_update": "2026-10-25T04:25:14+08:00",
-      "icon_key": "a7bfa10bba699e1ef5833b43d1e8e7013421486cfefd14a8eabaf2ca64777bf9"
+      "icon_key": "56c0f6340227c4361ba816efe1c36913cf36009de8b881ec1dfecf79b1794f8f"
     },
     {
       "id": "ps5homescreenmanager",
@@ -1888,7 +1888,7 @@
       "category": "Utilities & Tools",
       "checksum": "d181ee545d858c277e49df56b4fc52fd3e9b7b2f9efafc034c6453292b10fc54",
       "last_update": "2026-12-24T18:09:46+08:00",
-      "icon_key": "c2b2648c1bca7e1a20048eb1658e8a2d9780fb0b163a223f110135c7edf81fb9"
+      "icon_key": "690d305f31a8797597df5086a70f04f436ef56350bf5ea3a16381359ab8ec609"
     },
     {
       "id": "ps5save",
@@ -1902,7 +1902,7 @@
       "category": "Files & Saves",
       "checksum": "4ad1d8c60e62a0a8a1e55c5241116e9b5a6e7e14f7989e7fa3b62ef862e0e844",
       "last_update": "2026-11-29T22:59:46+08:00",
-      "icon_key": "e58b2cac4f95e1aa223a42ac695ae9c853323cace88089a85dffc667def204c6"
+      "icon_key": "1ee8d2211b2ac6e594f24b22e3a5dc5d359ecf81448e83b25400714d5d30054c"
     },
     {
       "id": "ps5tailscale",
@@ -1916,21 +1916,21 @@
       "category": "Networking & Servers",
       "checksum": "ecfbb8fb8bdc0047f196753e3562d249087f8fcdeaa283a778c56ef75ca3a956",
       "last_update": "2026-10-08T09:26:07+08:00",
-      "icon_key": "3fe20f54ba5dbc06f9ac2a38bb53579aaa4184f44303cb0554e529ab3909ccb4"
+      "icon_key": "f28dca2b7034691fb1e3678075566810be50cedb615554376c26fe6f0e1a5b5b"
     },
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.21.elf",
-      "url": "https://gh-proxy.com/https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/ps5upload-14.0.21.elf",
+      "filename": "ps5upload-14.0.22.elf",
+      "url": "https://gh-proxy.com/https://github.com/phantomptr/ps5upload/releases/download/v14.0.22/ps5upload-14.0.22.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v14.0.21",
+      "version": "v14.0.22",
       "category": "Networking & Servers",
-      "checksum": "390b682c869a2cb849260e53b3c6bfdb977c2f93f4eb5e91f9ef0eb4f804b9f4",
-      "last_update": "2026-12-31T12:07:58+08:00",
-      "icon_key": "510f9eda2731540a314dfeea531ce4616f6d1cdb16bf1929469be0f9de57927c"
+      "checksum": "f86e3c8f85964f105003bba343457b43890cb2ed99760a65c52ebf49049a49cb",
+      "last_update": "2027-01-01T04:11:21+08:00",
+      "icon_key": "5ded8dc4ee907d7017b65ae17b25e13660f2d7e844b87a515f04fad059961fcb"
     },
     {
       "id": "psstats",
@@ -1944,7 +1944,7 @@
       "category": "Utilities & Tools",
       "checksum": "7cf59143a686e2ff1670615930d8c8b4463aafbdc931b60b25c3c7a4f71c1a55",
       "last_update": "2026-12-31T02:13:29+08:00",
-      "icon_key": "e51aff1ff69a260493ecdbd518fa49e4f7c2605355c2c6b30aff701b42ac3463"
+      "icon_key": "234644890da450157b216faff3b2ea83c5f50fdfd91dced83ad74260584e936b"
     },
     {
       "id": "pswloader",
@@ -1958,7 +1958,7 @@
       "category": "Loaders",
       "checksum": "86d89ba5c9e125020a0dc596cd27b4ad00f05a6ceac1ae2c8bf54f33808471e2",
       "last_update": "2027-01-01T00:12:05+08:00",
-      "icon_key": "d9a9d71a7c39b0e269beaa2cb0efd68926873bb4ab98f3739e5155ac29104a99"
+      "icon_key": "72136df4b87ffb51a19a61533a3953dc3932cddc1d08dc59ac506dac1a100f93"
     },
     {
       "id": "rdr2-60fps-ps5-runtime-patcher",
@@ -1972,7 +1972,7 @@
       "category": "Games",
       "checksum": "646ecb71e80415ab9d9c651539451d38ee0052a5997f7ef7504a42932c7f8261",
       "last_update": "2026-10-11T01:34:15+08:00",
-      "icon_key": "028491c311cc5d292a57544d186b72137a8dc97baae0032800a55134191638e8"
+      "icon_key": "41961726f94f4338aa686e21fdd629c2578175d45808ba95862581c28a9e5856"
     },
     {
       "id": "recompstore",
@@ -1986,7 +1986,7 @@
       "category": "Utilities & Tools",
       "checksum": "4180618c2e6e360cb20d09be7902ef5c01cf4690e1ec0ea3e56b27bbd9cee230",
       "last_update": "2026-12-28T07:21:12+08:00",
-      "icon_key": "86d377a494f101ed587a02cd751b5cc8465105fc60df6ea8f3807a06c6e81981"
+      "icon_key": "8604f7f216a744c1fe724672b945392019a64369bf5a751b76d60943f6149ecc"
     },
     {
       "id": "remoteplay_unlock",
@@ -2000,7 +2000,7 @@
       "category": "Networking & Servers",
       "checksum": "007c5a67d23483477bdc4eaaae831155cb21a3c2928cada9a9d6980530399c6f",
       "last_update": "2026-11-02T04:20:26+08:00",
-      "icon_key": "09e832353501effcb061d07854ac5d4b4919774390e16883abaadba8177dad87"
+      "icon_key": "6da621fc2809b5aaa2e57aa7529c2e9f5319c56e9e5ad8c89c7b574921726e7f"
     },
     {
       "id": "shadowmount",
@@ -2014,7 +2014,7 @@
       "category": "Games",
       "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
       "last_update": "2026-12-24T01:28:46+08:00",
-      "icon_key": "2605eb549c87f9bef1e8e165d80224acf27eef90fb3cd82c1a02228fb4624b5b"
+      "icon_key": "21bf548315a3ae9fdbbcd949f1f700339cf70a7b86bea14bbd867f74272db6e2"
     },
     {
       "id": "shadowripper",
@@ -2028,7 +2028,7 @@
       "category": "Games",
       "checksum": "71992fd5f8a5cfbcce6defa7b1c02766826d4ef5687ebeccee0962cc9b19db33",
       "last_update": "2026-12-07T18:08:51+08:00",
-      "icon_key": "fd869186ea1d487d0c953fecaface5a82bd2d3934f990e9d6531dff11fa3b346"
+      "icon_key": "9b8108eda56790b350e1cedfa135f472173945214010bc8830e2227d4a3c6080"
     },
     {
       "id": "shsrv",
@@ -2042,7 +2042,7 @@
       "category": "Networking & Servers",
       "checksum": "fa4ccb2587bb61be317df0d001f668b17ebf9b4aafad87acf691b1fb8da0bd2d",
       "last_update": "2026-08-03T00:41:01+08:00",
-      "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
+      "icon_key": "1975056922657afee345da1a3885334f107de0443b7d2698476eae1a56db99e9"
     },
     {
       "id": "spotless",
@@ -2056,7 +2056,7 @@
       "category": "Utilities & Tools",
       "checksum": "6ba14304946055f556adc1e495ebc3439bab7b9b66376f59b6c2c33618c6ad16",
       "last_update": "2026-10-20T04:58:20+08:00",
-      "icon_key": "6d9995d117b31e8e7d5a6fe1c85a99690e5751e56a65637ff17d67f2b6bdef80"
+      "icon_key": "27f764470426aac928f8267b24b1289f66ed7c6aa4f480186a1d49b4d25daf20"
     },
     {
       "id": "store-autoloader",
@@ -2070,7 +2070,7 @@
       "category": "Loaders",
       "checksum": "0c7ac61594ae3f9fb161d137b38c04e3be7669fca0ecb89566ccee74b74fe4aa",
       "last_update": "2026-12-28T21:55:04+08:00",
-      "icon_key": "96e87b4a33a3b9f2e944029e2620e8b0cbaf985876af407b07df30315db3de3a"
+      "icon_key": "d167ebacd9ccc499426d8dadffe081e8d1c2f5df6a37b9c1bc115459244c8dbe"
     },
     {
       "id": "tailscale-ps5",
@@ -2084,7 +2084,7 @@
       "category": "Networking & Servers",
       "checksum": "8e6fd4548a3a2324955554e3eb39812ac3415b010a8782c114072454c3a453b6",
       "last_update": "2026-11-04T16:45:56+08:00",
-      "icon_key": "3cf275cb01c25389e4f103f24ac75c3684ed56f72ab1518ff5253a6b414dc58d"
+      "icon_key": "df9fa1bb5fba40a9d34fee7effa11902bf981ef3c79e14c787a393f1d634b91d"
     },
     {
       "id": "unrar_ps5",
@@ -2098,7 +2098,7 @@
       "category": "Files & Saves",
       "checksum": "2ef04b0bc8fc1932b29da1a53336c40ed0a3f6a945a0746bef2e5dde52149701",
       "last_update": "2026-06-18T22:24:15+08:00",
-      "icon_key": "cf53562e7f6a4917c8ed7bcecde26e3f06a32335210aa1677a76602a2a529593"
+      "icon_key": "dc9b2a07815e98d78d39c0ddfe701a318e05fe7c09d6b4ebb340e76c4ee62568"
     },
     {
       "id": "vi-patch",
@@ -2112,7 +2112,7 @@
       "category": "Games",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "last_update": "2026-12-07T02:15:24+08:00",
-      "icon_key": "4dfdfbdb514cbed193ed26712f4e1f395e04999c244390bf0d1b4fcd080a7c26"
+      "icon_key": "79fbc24e8590b97bfd02c15bf2ee44dcceb47baff7575010a1582d9f87a2f0bd"
     },
     {
       "id": "vi.qssr",
@@ -2126,7 +2126,7 @@
       "category": "Games",
       "checksum": "fbcb1f8e3ba0e25fd12bd87abbd3c33448cd9248eaf557f1b90c16eefe58962c",
       "last_update": "2026-12-31T15:33:01+08:00",
-      "icon_key": "d12687e9789a2eca5b5c48456b5d00ef72f33a0e191911af9392267a0a9aba86"
+      "icon_key": "6f68562ee2307b671e34b1d7ae4e7a54c62b72e85cffbe9ad0499ca6c552c6de"
     },
     {
       "id": "vicehud-native",
@@ -2140,7 +2140,7 @@
       "category": "Games",
       "checksum": "fb637ed70a80085a55aba4b20f5939ef6e7163fa2ffd507e8ffabadea315e9c1",
       "last_update": "2027-01-01T01:53:11+08:00",
-      "icon_key": "6423f257261af0dc3d128aed41294144493ff03ae8347774f3a1205ce8793158"
+      "icon_key": "d7ac86d030d6499482288c87eac93d80180bbad9bb7f607c44e33a2315c1720a"
     },
     {
       "id": "vicetuner",
@@ -2154,7 +2154,7 @@
       "category": "Games",
       "checksum": "ec3637ce619dadb31b15e117c5bb8e8ac5e974dfebf4fa6d5f79ea151549447c",
       "last_update": "2026-12-27T07:55:09+08:00",
-      "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
+      "icon_key": "4e729062bfd22b1c4f630ad4b054a912b3ba5ad9f0a8f92b88d374fed67fd41c"
     },
     {
       "id": "vimodloader",
@@ -2168,7 +2168,7 @@
       "category": "Games",
       "checksum": "ddf057bb7f48d49d3444daa68f3492b673565fd86933444975a87b6e5fb100a7",
       "last_update": "2026-12-30T23:09:09+08:00",
-      "icon_key": "964e7695f8f9e19c4e45b718ceb0e18ad015de6f07f5d2f68972bcafe0218221"
+      "icon_key": "c2f9be78c1a646d5e259886e0795f982a76c5b34a9b203bd6aba73dce6d58787"
     },
     {
       "id": "websrv",
@@ -2182,7 +2182,7 @@
       "category": "Networking & Servers",
       "checksum": "54730c867c6e1148536fdcb370e63a7762d989ea87b62488ad4caff64d43f263",
       "last_update": "2026-08-03T03:51:42+08:00",
-      "icon_key": "c354c366b06a7d91f6b4f2b99cab17801c107c1a1493232955c4cb24380707a9"
+      "icon_key": "1975056922657afee345da1a3885334f107de0443b7d2698476eae1a56db99e9"
     },
     {
       "id": "welcomehub",
@@ -2196,7 +2196,7 @@
       "category": "Utilities & Tools",
       "checksum": "97120eb0268d72562a0ee33b3a59cb4d9b92199b77667223d8111f9f83d30ed6",
       "last_update": "2026-12-16T03:24:40+08:00",
-      "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
+      "icon_key": "3b69dd97b0ecb56f2b0acf51cb65d20a00ede9f8709189fd4a38649aa349ce29"
     },
     {
       "id": "welcomehubactivator",
@@ -2210,7 +2210,7 @@
       "category": "Utilities & Tools",
       "checksum": "27424ca517d3fa3de37cb54a38e1df406198b0b2b39b5d4be4c23860cc7f6720",
       "last_update": "2026-12-26T15:43:07+08:00",
-      "icon_key": "2ab93cf343327dfbe0eba46ef52300d054ac0543bf99169479acaf13cf9f827a"
+      "icon_key": "c056a87a3134ccd14cecb017514c0cfe39d75b66518bd1f22e4309f427ef6d8e"
     },
     {
       "id": "wfm-7-zip-helper",
@@ -2224,7 +2224,7 @@
       "category": "Files & Saves",
       "checksum": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e",
       "last_update": "2026-12-23T01:38:27+08:00",
-      "icon_key": "2db1d73040229be87ad26449c3e8fd0d3100c808460a420a07f1b2df148d0154"
+      "icon_key": "76e00bdc3d05a426c899841ec3f896d0fbc1159da3e06df5e88b1329811d67db"
     },
     {
       "id": "y2jb-update-blocker",
@@ -2238,7 +2238,7 @@
       "category": "Utilities & Tools",
       "checksum": "6ab006d92685e1ef67f9984549a5d4e8df24f6f59b2452e77c2737be6ed7df5a",
       "last_update": "2026-10-18T23:39:55+08:00",
-      "icon_key": "365065268a6e93b0ce3656d4e5e5269ce85096de0588dc7c37dd3f86a7fa2293"
+      "icon_key": "86b0723447885897ddf2ec4d9c3ad9ac79b885a287bdecbed09e9dc40a2b50b9"
     },
     {
       "id": "yetanothercontrollerenabler",
@@ -2252,7 +2252,7 @@
       "category": "Utilities & Tools",
       "checksum": "77cdae56b7d965f7e26d15ffc5841c064e0785067d98dc9e3be20e1ab5cb1b5e",
       "last_update": "2026-10-04T00:32:11+08:00",
-      "icon_key": "00db451ed3670ba72cb634f5e044afa7a4cd3b918dd61283f47872e2091587f9"
+      "icon_key": "1724baa146933808641c5d5ca3e9f0e25739a1e87d471c27941b3660fe668982"
     },
     {
       "id": "ytps5-sponsorblock",
@@ -2266,7 +2266,7 @@
       "category": "Utilities & Tools",
       "checksum": "b8b663587daa186e5978f724abe1f8bb3120bcedfd76b61c417c1fd59dbf990e",
       "last_update": "2026-12-14T14:58:48+08:00",
-      "icon_key": "8c4ead1860c78376da156a773cf5290500cce90d6cbdbb99f07bd6ffa4f35d61"
+      "icon_key": "63e35aac16f2bdf5b804ed4b16741889b844baeb7cc54ba03c64bde584153215"
     },
     {
       "id": "ytune",
@@ -2280,7 +2280,7 @@
       "category": "Utilities & Tools",
       "checksum": "c901c58d0c9e8e3e403ce3439af546969589b1afb9e26a7dd0f351ec6a026064",
       "last_update": "2026-12-27T23:21:15+08:00",
-      "icon_key": "d4a0f82d74f9064fd20e6b222924912b07eb6dfd76f8f1da1df49876f7af1182"
+      "icon_key": "baff36e3c9d62654dfe9268d42a62f563f25c2b8414e4897ca28ac45d0aa0e7f"
     },
     {
       "id": "zftpd",
@@ -2294,7 +2294,7 @@
       "category": "Networking & Servers",
       "checksum": "cbe0ad8fcfa1d3a1c62d73e27e63e35edb7fbf54a13ee38b37870f96f3ebf5b7",
       "last_update": "2026-12-30T18:44:07+08:00",
-      "icon_key": "15f17fe74c06b981a96f2b73622d7b5a36d44d3b8ebfc9a3cd0239cdf6b34686"
+      "icon_key": "add875908a6f661dd60f0387ace5fee547cfaf9360736717826a8fe2a3dcc8f1"
     },
     {
       "id": "zsshd",
@@ -2308,7 +2308,7 @@
       "category": "Networking & Servers",
       "checksum": "0b303c8fd50aebffd41d83368b8c185a1d73c0f6a1d7d5bd49b5ab6aab845643",
       "last_update": "2026-11-07T12:01:00+08:00",
-      "icon_key": "d8bfdbb21c8593289fedbd235e7a1f83e1958dc421f3d098ff11c2b7d09feec5"
+      "icon_key": "6f2dd91b1dd68d5df896a49767bdbbc0407a80d3376c96a3b6b9ad56aa7fb5ed"
     }
   ]
 }
