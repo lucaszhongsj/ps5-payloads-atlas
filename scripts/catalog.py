@@ -2075,6 +2075,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: -
 .cat-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 22px; }
 .cat-head h2 { margin: 0; font-size: clamp(28px, 3.4vw, 40px); font-weight: 700; letter-spacing: -0.025em; }
 .cat-head .count { color: var(--muted); font-size: 14px; }
+.cat-head .count strong { color: var(--ink); font-weight: 600; }
 
 .search-bar { position: relative; margin-bottom: 16px; }
 .search-bar svg { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; color: var(--muted); pointer-events: none; }
@@ -2341,7 +2342,13 @@ function buildExpand(p) {
 }
 function renderRows() {
   const list = visibleList();
-  countEl.textContent = (state.category === 'All' && !state.query) ? list.length + ' payloads' : list.length + ' of ' + state.payloads.length + ' payloads';
+  countEl.replaceChildren();
+  if (state.category === 'All' && !state.query) {
+    countEl.append(document.createTextNode(list.length + ' payloads'));
+  } else {
+    countEl.append(el('strong', '', String(list.length)),
+      document.createTextNode(' of ' + state.payloads.length + ' payloads'));
+  }
   listWrap.hidden = list.length === 0;
   emptyEl.hidden = list.length !== 0;
   rowsEl.replaceChildren();
