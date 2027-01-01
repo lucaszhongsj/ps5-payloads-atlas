@@ -241,9 +241,9 @@ The full catalogue as of the last scheduled build:
 
 | File | Meaning | Written by |
 | --- | --- | --- |
-| `sources/manual/additional.json` | repos nobody else lists | you |
-| `sources/manual/manual.toml` | corrections to a listed repo | you |
-| `sources/mirror/mirror.toml` | which repository each mirror copies | you |
+| `sources/manual/additional.json` | repos nobody else lists | owner |
+| `sources/manual/manual.toml` | corrections to a listed repo | owner |
+| `sources/mirror/mirror.toml` | which repository each mirror copies | owner |
 | `sources/mirror/*.json` | snapshots of upstream lists | `collect` |
 
 Layers merge in a fixed order: additional, then manual, then mirrors alphabetically.
