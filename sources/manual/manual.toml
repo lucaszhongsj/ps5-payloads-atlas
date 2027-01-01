@@ -193,3 +193,5 @@ track_prerelease = true
 ["https://github.com/zizc3/LiveShell"]
 asset_pattern = '^liveshell\.elf$'
 
+
+# triage-pr end-to-end verification
