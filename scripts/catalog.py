@@ -2105,8 +2105,10 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: -
   gap: 14px; padding: 12px 20px 10px; font-size: 12px; font-weight: 600; color: var(--muted);
   border-bottom: 1px solid var(--hairline);
 }
-.list-head button { background: none; border: 0; padding: 0; text-align: left; font: inherit; color: inherit; cursor: pointer; }
+.list-head button { display: inline-flex; align-items: center; gap: 5px; background: none; border: 0; padding: 0; text-align: left; font: inherit; color: inherit; cursor: pointer; }
 .list-head button:hover { color: var(--ink); }
+.list-head button[aria-sort] { color: var(--ink); }
+.sort-arrow { font-size: 10px; color: var(--accent); }
 .rows { }
 .item { border-bottom: 1px solid var(--hairline); }
 .item:last-child { border-bottom: 0; }
@@ -2250,7 +2252,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: -
     <div id="error" class="state" hidden></div>
     <div id="list-wrap" class="list" hidden>
       <div class="list-head">
-        <span>Payload</span>
+        <button type="button" data-sort="name">Payload</button>
         <button type="button" data-sort="category">Category</button>
         <button type="button" data-sort="version">Version</button>
         <button type="button" data-sort="last_update">Updated</button>
@@ -2271,7 +2273,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: -
 
 <script>
 const CATEGORY_ORDER = ['Games', 'System & Jailbreak', 'Loaders', 'Files & Saves', 'Networking & Servers', 'Monitoring & Debugging', 'Utilities & Tools'];
-const state = { payloads: [], icons: {}, query: '', category: 'All', sort: 'name', open: new Set() };
+const state = { payloads: [], icons: {}, query: '', category: 'All', sort: 'last_update', dir: -1, open: new Set() };
 const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text !== undefined) n.textContent = text; return n; };
 const rowsEl = document.getElementById('rows'), listWrap = document.getElementById('list-wrap');
 const filters = document.getElementById('filters'), searchEl = document.getElementById('search');
@@ -2304,7 +2306,16 @@ function visibleList() {
   return state.payloads.filter(matches).sort((a, b) => {
     const av = String(a[key] || '').toLowerCase(), bv = String(b[key] || '').toLowerCase();
     const cmp = av.localeCompare(bv, undefined, { numeric: true });
-    return (key === 'last_update' ? -cmp : cmp) || String(a.name || '').localeCompare(String(b.name || ''));
+    return state.dir * cmp || String(a.name || '').localeCompare(String(b.name || ''));
+  });
+}
+function renderSort() {
+  document.querySelectorAll('.list-head button[data-sort]').forEach(btn => {
+    const active = btn.getAttribute('data-sort') === state.sort;
+    const label = btn.firstChild.textContent;
+    btn.setAttribute('aria-sort', active ? (state.dir === 1 ? 'ascending' : 'descending') : 'none');
+    btn.replaceChildren(document.createTextNode(label),
+      active ? el('span', 'sort-arrow', state.dir === 1 ? '▲' : '▼') : document.createTextNode(''));
   });
 }
 function renderFilters() {
@@ -2388,7 +2399,13 @@ document.querySelectorAll('.seg-btn').forEach(btn => {
   });
 });
 document.querySelectorAll('.list-head button[data-sort]').forEach(btn => {
-  btn.addEventListener('click', () => { state.sort = btn.getAttribute('data-sort'); renderRows(); });
+  btn.addEventListener('click', () => {
+    const key = btn.getAttribute('data-sort');
+    if (state.sort === key) state.dir = -state.dir;
+    else { state.sort = key; state.dir = 1; }
+    renderSort();
+    renderRows();
+  });
 });
 document.addEventListener('click', async e => {
   const btn = e.target.closest('[data-copy]');
@@ -2432,6 +2449,7 @@ async function init() {
   hm.replaceChildren();
   hm.append(el('strong', '', String(state.payloads.length)), document.createTextNode(' payloads  ·  ' + cats + ' categories  ·  No binaries hosted'));
   renderFilters();
+  renderSort();
   renderRows();
 }
 init();
