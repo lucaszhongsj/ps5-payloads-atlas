@@ -21,6 +21,10 @@ skip = true
 ["https://github.com/abhi245y/spotless"]
 asset_pattern = '^Spotless\.elf$'
 
+# AniketosHEN 2.0: HEN payload for recent firmware
+["https://github.com/Andrew-dll/AniketosHEN_2.0"]
+category = 'System & Jailbreak'
+
 # cheat framework for PS4/PS5 titles (its cheat catalogue lives at
 # kylin-core/kylin-core-cheats); the repo is currently unavailable and its
 # description empty, so the rules would file it as a generic tool
@@ -84,6 +88,10 @@ skip = true
 # every release ships both ps5-signal.elf and a ps5-signal-dev.elf debug variant; list only the former
 ["https://github.com/lightningmods/itemzflow"]
 skip = true
+
+# GT7 offline career converter and quality-of-life payload
+["https://github.com/lowbit/gt7-enhanced-edition"]
+category = 'Games'
 
 # ships save-mounter.zip only; no .elf in any release
 ["https://github.com/Marice/ps5-signal"]
