@@ -41,7 +41,7 @@ A CI job rebuilds the catalogue from upstream releases every 6 hours.
 The full catalogue as of the last scheduled build:
 
 <!-- STATS_START -->
-**165 records** — Categories: Utilities & Tools 63, Games 32, Networking & Servers 21, Monitoring & Debugging 18, Files & Saves 14, System & Jailbreak 9, Loaders 8. **Icons:** 163/165 payloads (98.8%), 129 distinct in 787,425 bytes.
+**165 records** — Categories: Utilities & Tools 63, Games 32, Networking & Servers 21, Monitoring & Debugging 18, Files & Saves 14, System & Jailbreak 9, Loaders 8. **Icons:** 163/165 payloads (98.8%), 129 distinct in 790,277 bytes.
 <!-- STATS_END -->
 <!-- PAYLOADS_START -->
 | Source | Version | Category | Description | Updated |
@@ -74,7 +74,7 @@ The full catalogue as of the last scheduled build:
 | [drakmor/ftpsrv](https://github.com/drakmor/ftpsrv) | `1.16.1-ng` | Networking & Servers | A simple FTP server for jailbroken PS4s and PS5s | `2026-12-23` |
 | [ps5-payload-dev/ftpsrv](https://github.com/ps5-payload-dev/ftpsrv) | `v0.23` | Networking & Servers | An FTP server for jailbroken PS4s and PS5s | `2026-12-17` |
 | [ruinelson/ftpsrv-streamextract](https://github.com/ruinelson/ftpsrv-streamextract) | `1.0.1` | Networking & Servers | A simple FTP server for jailbroken PS4s and PS5s | `2026-10-21` |
-| [earthonion/garlic-savemgr](https://github.com/earthonion/garlic-savemgr) | `v2.0.16` | Files & Saves | A Local Save Manager for your PS5 | `2026-12-31` |
+| [earthonion/garlic-savemgr](https://github.com/earthonion/garlic-savemgr) | `v2.0.20` | Files & Saves | A Local Save Manager for your PS5 | `2027-01-01` |
 | [earthonion/garlic-worker](https://github.com/earthonion/garlic-worker) | `v1.7.15` | Files & Saves | Help decrypt, encrypt, and resign PS4/PS5 saves | `2026-12-28` |
 | [ps5-payload-dev/gdbsrv](https://github.com/ps5-payload-dev/gdbsrv) | `v0.9` | Monitoring & Debugging | A simple GDB server for jailbroken PS4s and PS5s | `2026-08-03` |
 | [kh-mitya/ghostcontrol-8bitdo](https://github.com/kh-mitya/ghostcontrol-8bitdo) | `v0.8.1` | Utilities & Tools | Xbox controllers on a jailbroken PS5 via the 8BitDo USB Adapter 2 or by wire, as virtual DualSense pads. Ligh… | `2026-12-29` |
@@ -160,7 +160,7 @@ The full catalogue as of the last scheduled build:
 | [itsplk/ps5-payload-manager](https://github.com/itsplk/ps5-payload-manager) | `v0.6.7` | Utilities & Tools | A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5. | `2026-12-29` |
 | [itsplk/ps5-pkg-manager](https://github.com/itsplk/ps5-pkg-manager) | `v1.5.2` | Games | A clean and intuitive package manager for PS5 | `2026-12-29` |
 | [gowithme-club/ps5-playtime-tracker](https://github.com/gowithme-club/ps5-playtime-tracker) | `v1.7.0` | Utilities & Tools | PS5 playtime and trophy tracker for jailbroken consoles: hours played and sessions in PS5, PS4 and homebrew g… | `2026-12-31` |
-| [rdx-sci01/ps5-questlamp](https://github.com/rdx-sci01/ps5-questlamp) | `v0.3.1` | Utilities & Tools | A native PlayStation 5 game information and statistics overlay | `2027-01-01` |
+| [rdx-sci01/ps5-questlamp](https://github.com/rdx-sci01/ps5-questlamp) | `v0.3.4` | Utilities & Tools | A native PlayStation 5 game information and statistics overlay | `2027-01-01` |
 | [marice/ps5-signal](https://github.com/marice/ps5-signal) | `v0.2.1` | Utilities & Tools | PS5 background payload that plays beep tunes and LED colour patterns for homebrew, through a small HTTP API o… | `2026-10-20` |
 | [marice/ps5-smbd](https://github.com/marice/ps5-smbd) | `v0.3.0` | Networking & Servers | The PS5's /data and /mnt as Windows shares (SMB2/3), from a payload | `2026-11-01` |
 | [maksio2019/ps5-spotify-card](https://github.com/maksio2019/ps5-spotify-card) | `v0.7.0` | Utilities & Tools | Spotify in the PS5's own music card on jailbroken consoles, no PSN needed | `2026-12-30` |
@@ -183,7 +183,7 @@ The full catalogue as of the last scheduled build:
 | [lazyboy6791/ps5homescreenmanager](https://github.com/lazyboy6791/ps5homescreenmanager) | `v2.5` | Utilities & Tools | It only does everything on your PS5 home screen. Create Folders; Custom Fonts, Themes, Music, Avatars, Tile I… | `2026-12-24` |
 | [heni0xyz/ps5save](https://github.com/heni0xyz/ps5save) | `v4` | Files & Saves | USB save backup utility for jailbroken PS5’s | `2026-11-29` |
 | [atreus04-gg/ps5tailscale](https://github.com/atreus04-gg/ps5tailscale) | `v1.0.3-beta` | Networking & Servers | PS5 instance of tailscale | `2026-10-08` |
-| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | `v14.0.22` | Networking & Servers | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browse… | `2027-01-01` |
+| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | `v14.0.23` | Networking & Servers | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browse… | `2027-01-01` |
 | [chongchonghaoman/psstats](https://github.com/chongchonghaoman/psstats) | `v0.3.4` | Utilities & Tools | PSStats — Sync PS5 playtime, 4-grade trophies & library covers via TV QR pairing to a Light/Dark/PlayStation… | `2026-12-31` |
 | [mr-native/pswloader](https://github.com/mr-native/pswloader) | `v1.4.4` | Loaders | Native Windows 11 on PS5 | `2027-01-01` |
 | [armanate/rdr2-60fps-runtime-patcher](https://github.com/armanate/rdr2-60fps-runtime-patcher) | `v2.0` | Games | Unlocks 60 FPS in Red Dead Redemption 2 (PS4, v1.32) on a jailbroken PS5. | `2026-10-11` |
