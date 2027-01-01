@@ -2010,6 +2010,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: -
 }
 .hero-meta { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; font-size: 14px; color: var(--muted); }
 .hero-meta strong { color: var(--ink); font-weight: 600; }
+.hero-meta .hero-stat { display: inline-flex; align-items: baseline; gap: 4px; white-space: nowrap; }
 .hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 22px; margin-top: 24px; }
 .hero-browse { display: inline-flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 500; color: var(--link); }
 .hero-browse svg { width: 14px; height: 14px; transition: transform 180ms ease; }
@@ -2447,7 +2448,9 @@ async function init() {
   const cats = new Set(state.payloads.map(p => p.category).filter(Boolean)).size;
   const hm = document.getElementById('hero-meta');
   hm.replaceChildren();
-  hm.append(el('strong', '', String(state.payloads.length)), document.createTextNode(' payloads  ·  ' + cats + ' categories  ·  No binaries hosted'));
+  const stat = el('span', 'hero-stat');
+  stat.append(el('strong', '', String(state.payloads.length)), document.createTextNode('payloads'));
+  hm.append(stat, document.createTextNode(' ·  ' + cats + ' categories  ·  No binaries hosted'));
   renderFilters();
   renderSort();
   renderRows();
