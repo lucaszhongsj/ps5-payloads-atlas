@@ -198,7 +198,7 @@ The full catalogue as of the last scheduled build:
 | [lazyboy6791/ps5homescreenmanager](https://github.com/lazyboy6791/ps5homescreenmanager) | `v2.5` | Utilities & Tools | It only does everything on your PS5 home screen. Create Folders; Custom Fonts, Themes, Music, Avatars, Tile I… | `2026-12-24` |
 | [heni0xyz/ps5save](https://github.com/heni0xyz/ps5save) | `v4` | Files & Saves | USB save backup utility for jailbroken PS5’s | `2026-11-29` |
 | [atreus04-gg/ps5tailscale](https://github.com/atreus04-gg/ps5tailscale) | `v1.0.3-beta` | Networking & Servers | PS5 instance of tailscale | `2026-10-08` |
-| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | `v14.0.23` | Networking & Servers | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browse… | `2027-01-01` |
+| [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) | `v14.0.24` | Networking & Servers | Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browse… | `2027-01-01` |
 | [chongchonghaoman/psstats](https://github.com/chongchonghaoman/psstats) | `v0.3.4` | Utilities & Tools | PSStats — Sync PS5 playtime, 4-grade trophies & library covers via TV QR pairing to a Light/Dark/PlayStation… | `2026-12-31` |
 | [mr-native/pswloader](https://github.com/mr-native/pswloader) | `v1.4.4` | Loaders | Native Windows 11 on PS5 | `2027-01-01` |
 | [armanate/rdr2-60fps-runtime-patcher](https://github.com/armanate/rdr2-60fps-runtime-patcher) | `v2.0` | Games | Unlocks 60 FPS in Red Dead Redemption 2 (PS4, v1.32) on a jailbroken PS5. | `2026-10-11` |
