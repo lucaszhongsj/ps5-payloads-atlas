@@ -2455,9 +2455,11 @@ async function init() {
   const cats = new Set(state.payloads.map(p => p.category).filter(Boolean)).size;
   const hm = document.getElementById('hero-meta');
   hm.replaceChildren();
-  const stat = el('span', 'hero-stat');
-  stat.append(el('strong', '', String(state.payloads.length)), document.createTextNode('payloads'));
-  hm.append(stat, document.createTextNode(' ·  ' + cats + ' categories  ·  No binaries hosted'));
+  const countStat = el('span', 'hero-stat');
+  countStat.append(el('strong', '', String(state.payloads.length)), document.createTextNode('payloads'));
+  const catStat = el('span', 'hero-stat');
+  catStat.append(el('strong', '', String(cats)), document.createTextNode('categories'));
+  hm.append(countStat, document.createTextNode(' · '), catStat);
   renderFilters();
   renderSort();
   renderRows();
