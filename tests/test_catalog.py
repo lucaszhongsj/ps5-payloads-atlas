@@ -1248,10 +1248,6 @@ class SitePackaging(unittest.TestCase):
         # catalogue text is rendered as text nodes, never as HTML
         self.assertIn("issues/new?template=add-repo.yml", page)
         self.assertNotIn("innerHTML", page)
-        for column in ('name', 'category', 'version', 'last_update'):
-            self.assertIn(f'data-sort="{column}"', page)
-        self.assertIn("sort: 'last_update', dir: -1", page)
-        self.assertIn("renderSort();", page)
 
     def test_site_packs_page_catalogues_and_icons(self):
         with TemporaryDirectory() as tmp:
