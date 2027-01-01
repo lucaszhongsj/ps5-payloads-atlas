@@ -1,6 +1,6 @@
 {
   "name": "lucaszhongsj/ps5-payloads-atlas (CN proxy)",
-  "icons_url": "icons.json?v=5d781cc6ecec",
+  "icons_url": "icons.json?v=74094573203d",
   "payloads": [
     {
       "id": "007-first-light-ps5",
@@ -676,15 +676,15 @@
     {
       "id": "kstuff-ng-p2k",
       "name": "kstuff-ng-p2k",
-      "filename": "kstuff-ng-p2k-1.06.4.elf",
-      "url": "https://gh-proxy.com/https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff-ng-p2k-1.06.4.elf",
+      "filename": "kstuff-ng-p2k-1.06.5.elf",
+      "url": "https://gh-proxy.com/https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.5/kstuff-ng-p2k-1.06.5.elf",
       "source": "https://github.com/pharaoh2k/kstuff-ng-p2k",
       "author": "pharaoh2k",
       "description": "",
-      "version": "v1.06-p2k.4",
+      "version": "v1.06-p2k.5",
       "category": "System & Jailbreak",
-      "checksum": "641ddeeef7ba2db8627874e73d2392121690eeed76d84ee203a7d26092cd6838",
-      "last_update": "2026-12-31T11:48:14+08:00",
+      "checksum": "525a4442100db8cf5ff9b1b32470554d205b5510a7243d945cffb85f3282281b",
+      "last_update": "2027-01-01T18:00:36+08:00",
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1"
     },
     {
@@ -1359,6 +1359,34 @@
       "icon_key": "6c3492b35da1115fd781eff976ca4abaea61c69259508c26c5fae3cf38e61266"
     },
     {
+      "id": "ps5-force-120hz",
+      "name": "ps5-force-120hz",
+      "filename": "120hz-force.elf",
+      "url": "https://gh-proxy.com/https://github.com/dsancalm/ps5-force-120hz/releases/download/v2.2.1/120hz-force.elf",
+      "source": "https://github.com/dsancalm/ps5-force-120hz",
+      "author": "dsancalm",
+      "description": "Payload ELF independiente para PS5 (jailbreak) que solo fuerza 120Hz en juegos. Fork reducido de ps-patch-system (Apache-2.0).",
+      "version": "v2.2.1",
+      "category": "Games",
+      "checksum": "afaf6a814bb2a2c352ebf88af2064c559a64d5b2a16c4ff3fe5db4381c77d37f",
+      "last_update": "2026-12-31T15:24:56+08:00",
+      "icon_key": "f22ad9daccaceec6f0e3e113ad4c58f3d7d0b1ac7c7ba1786cacea58e4487643"
+    },
+    {
+      "id": "ps5-freesync-vrr-unlock",
+      "name": "ps5-freesync-vrr-unlock",
+      "filename": "vrr-on.elf",
+      "url": "https://gh-proxy.com/https://github.com/hadobedo/ps5-freesync-vrr-unlock/releases/download/v1.3.9/vrr-on.elf",
+      "source": "https://github.com/hadobedo/ps5-freesync-vrr-unlock",
+      "author": "hadobedo",
+      "description": "Unlocks PS5 VRR for FreeSync monitors over HDMI 2.0(b) + VRR on FW 5.00 and older.",
+      "version": "v1.3.9",
+      "category": "Utilities & Tools",
+      "checksum": "a18dd334050eabc896860fbd40d8dd841ce79e17f542339af77b948811efe592",
+      "last_update": "2026-12-26T05:30:20+08:00",
+      "icon_key": "9b21b439c36499ece01a4dee3aa7cca6f704c3c0a44a1bd183ba080c277430b3"
+    },
+    {
       "id": "ps5-game-compressor",
       "name": "PS5-Game-Compressor",
       "filename": "game-compressor.elf",
@@ -1641,15 +1669,15 @@
     {
       "id": "ps5-patchdl",
       "name": "ps5-patchdl",
-      "filename": "patchdl_0.3.21.elf",
-      "url": "https://gh-proxy.com/https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.21/patchdl_0.3.21.elf",
+      "filename": "patchdl_0.3.22.elf",
+      "url": "https://gh-proxy.com/https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.22/patchdl_0.3.22.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl",
       "author": "knutwurst",
       "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
-      "version": "v0.3.21",
+      "version": "v0.3.22",
       "category": "Games",
-      "checksum": "8a1d995a10119e8832abff99a115b5024a0dda89e3d907e0eee9fae5e8513c97",
-      "last_update": "2027-01-01T00:19:39+08:00",
+      "checksum": "a5948b62e618e790a1dfa50ee8d2cc11f9922ade5d1d5570549c15157c47b22b",
+      "last_update": "2027-01-01T17:23:21+08:00",
       "icon_key": "125bd0ea1497b21c6826d4ded5e87cbbc9e23a31cfd93abf4450a841e4b1e01b"
     },
     {
@@ -2341,15 +2369,15 @@
     {
       "id": "vimodloader",
       "name": "VIModLoader",
-      "filename": "vimodloader-beta-0.36.elf",
-      "url": "https://gh-proxy.com/https://github.com/flashierpeak/VIModLoader/releases/download/beta-0.36/VImodloader-beta-0.36.elf",
+      "filename": "vimodloader-beta-0.36.2.elf",
+      "url": "https://gh-proxy.com/https://github.com/flashierpeak/VIModLoader/releases/download/beta-0.36.2/VImodloader-beta-0.36.2.elf",
       "source": "https://github.com/flashierpeak/vimodloader",
       "author": "flashierpeak",
       "description": "Runs PC mods for GTA VI on PS5, as they are. Beta.",
-      "version": "beta-0.36",
+      "version": "beta-0.36.2",
       "category": "Games",
-      "checksum": "ddf057bb7f48d49d3444daa68f3492b673565fd86933444975a87b6e5fb100a7",
-      "last_update": "2026-12-30T23:09:09+08:00",
+      "checksum": "9135b03522f1319fb97c388929bf99c18083e0bcf8aa1e764b5a7ed93b1e77ad",
+      "last_update": "2027-01-01T18:51:41+08:00",
       "icon_key": "c2f9be78c1a646d5e259886e0795f982a76c5b34a9b203bd6aba73dce6d58787"
     },
     {
