@@ -1,6 +1,6 @@
 {
   "name": "lucaszhongsj/ps5-payloads-atlas",
-  "icons_url": "icons.json?v=6326a138e2c6",
+  "icons_url": "icons.json?v=5d781cc6ecec",
   "payloads": [
     {
       "id": "007-first-light-ps5",
@@ -15,6 +15,20 @@
       "checksum": "0bc2ba558cc7adfb2d0bd69e268c12125bacb3d2cfe9c7722e01d54da5eca60a",
       "last_update": "2026-12-28T01:00:18+08:00",
       "icon_key": "58df07180d31719a9616f553dcc19e293b463176636c3f69dba0c1b683fe3860"
+    },
+    {
+      "id": "aniketoshen_2.0",
+      "name": "AniketosHEN_2.0",
+      "filename": "aniketoshen.elf",
+      "url": "https://github.com/Andrew-dll/AniketosHEN_2.0/releases/download/v2.1.3/AniketosHEN.elf",
+      "source": "https://github.com/andrew-dll/aniketoshen_2.0",
+      "author": "Andrew-dll",
+      "description": "AniketosHEN 2.1 — Discord: https://discord.gg/xFGK9vnve6",
+      "version": "v2.1.3",
+      "category": "System & Jailbreak",
+      "checksum": "109dcf096d64789ba963259ffae987e2fe6ff29e661e8889f86aac35f821c9a1",
+      "last_update": "2026-12-25T08:38:56+08:00",
+      "icon_key": "443da675f8ad55a35d35e7620997e229d465ce829ea2af89e2da55f23602bf01"
     },
     {
       "id": "anypad-ps5",
@@ -397,14 +411,14 @@
       "id": "garlic-savemgr",
       "name": "garlic-savemgr",
       "filename": "garlic-savemgr.elf",
-      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.20/garlic-savemgr.elf",
+      "url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.21/garlic-savemgr.elf",
       "source": "https://github.com/earthonion/garlic-savemgr",
       "author": "earthonion",
       "description": "A Local Save Manager for your PS5",
-      "version": "v2.0.20",
+      "version": "v2.0.21",
       "category": "Files & Saves",
-      "checksum": "6d1679fd066813ef9d5defb1621b9fe57b311445efa66eafcd9fd8c695357a34",
-      "last_update": "2027-01-01T11:15:04+08:00",
+      "checksum": "4cb5cd6b8f186c99cd5f6bfbdacdd1b33d09d80e8ccdd199c3c565b3b295c41a",
+      "last_update": "2027-01-01T16:21:31+08:00",
       "icon_key": "6da621fc2809b5aaa2e57aa7529c2e9f5319c56e9e5ad8c89c7b574921726e7f"
     },
     {
@@ -450,6 +464,20 @@
       "icon_key": "34d9c45885fb5449c8287674bc45ffba80111e6c10e619d3c32a408079bf14fe"
     },
     {
+      "id": "gt7-enhanced-edition",
+      "name": "gt7-enhanced-edition",
+      "filename": "gt7-ee.elf",
+      "url": "https://github.com/lowbit/gt7-enhanced-edition/releases/download/v1.2.0/gt7-ee.elf",
+      "source": "https://github.com/lowbit/gt7-enhanced-edition",
+      "author": "lowbit",
+      "description": "Gran Turismo 7 offline on a jailbroken PS5: online to offline career converter, fairer prizes, automatic backups. PS5 payload for GT7 1.71.",
+      "version": "v1.2.0",
+      "category": "Games",
+      "checksum": "1056cbaaad3ae434330343c205b9cdc8f0d245de98599b85ba577a23fc25f977",
+      "last_update": "2026-12-30T02:19:44+08:00",
+      "icon_key": "d061c89e960ac1f5e20812f1af9ed6634d34be979db24aad998c777fd2af8aea"
+    },
+    {
       "id": "gta6-voice-loader",
       "name": "gta6-voice-loader",
       "filename": "gta6-voice-0.9.26.1214.2.elf",
@@ -462,6 +490,20 @@
       "checksum": "ac1ed5ef7ceaa51ce70c9d74a3228a1bbc65c4a4197745718fc9633f8b5b5d12",
       "last_update": "2026-12-14T21:35:48+08:00",
       "icon_key": "51fbc231ba65532c3404d2c8e8e43d4df5bfe03bd68d1ca3e17ed2990919fbd0"
+    },
+    {
+      "id": "guardian-ps5",
+      "name": "Guardian-PS5",
+      "filename": "guardian.elf",
+      "url": "https://github.com/p1c4ss0/Guardian-PS5/releases/download/v2.2.2/Guardian.elf",
+      "source": "https://github.com/p1c4ss0/guardian-ps5",
+      "author": "p1c4ss0",
+      "description": "On-console PS5 family dashboard with daily playtime limits, game approvals and optional suspension.",
+      "version": "v2.2.2",
+      "category": "Utilities & Tools",
+      "checksum": "b1f16e4550ca89a81498062f01ab8b97ca2e8655c312e684cd6e94291b912889",
+      "last_update": "2027-01-01T01:15:16+08:00",
+      "icon_key": "764732094cc6563aac9693a842dc907f591e007a78ad85bca4b886d72755e49d"
     },
     {
       "id": "haul",
@@ -618,6 +660,20 @@
       "icon_key": "3f12216facc7935dc1c4a22faf24746d359cfa6bd4e867b0ad942f79c95fb3e5"
     },
     {
+      "id": "kstuff-ng-14.xx",
+      "name": "kstuff-ng-14.xx",
+      "filename": "kstuff-ng-14.xx.elf",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.2.0/kstuff.elf",
+      "source": "https://github.com/fenix46/kstuff-ng-14.xx",
+      "author": "Fenix46",
+      "description": "PS5 14.xx kstuff-ng (history from mja00/kstuff-ng feat/14.00-no-tf)",
+      "version": "v0.2.0",
+      "category": "System & Jailbreak",
+      "checksum": "07805360bf759b0761520ba1f90ba7e32347a8776b5739edc49318e1af162e68",
+      "last_update": "2027-01-01T07:52:03+08:00",
+      "icon_key": "c24f403fec3e5fd32290610d57163aced5d5b3a73194a3d5896c44497429f317"
+    },
+    {
       "id": "kstuff-ng-p2k",
       "name": "kstuff-ng-p2k",
       "filename": "kstuff-ng-p2k-1.06.4.elf",
@@ -644,6 +700,20 @@
       "checksum": "7f5245f2db67b131c6f9e991b731117c2c730923a9dd65a2d82b36f2e2b91545",
       "last_update": "2026-10-01T21:29:25+08:00",
       "icon_key": "171cb14b4bd7df4a9d86565e3b79cc64dc1662b0b7f8a7e033a15b11fbb6e10c"
+    },
+    {
+      "id": "leonida-enhanced-edition",
+      "name": "leonida-enhanced-edition",
+      "filename": "leonida-ee.elf",
+      "url": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.4.0/leonida-ee.elf",
+      "source": "https://github.com/lowbit/leonida-enhanced-edition",
+      "author": "lowbit",
+      "description": "GTA VI fixes and quality of life payload for jailbroken PS5. Only tested, working features.",
+      "version": "v3.4.0",
+      "category": "Games",
+      "checksum": "5994fbde04a2a5e1a50f6e4f4d50e375d262ebe34827c6572c6fc8f7f4e029d1",
+      "last_update": "2026-12-30T23:52:27+08:00",
+      "icon_key": "18300805571725644594a2c121cd135df6a6c37780ba1a8256384312d68318f8"
     },
     {
       "id": "liveshell",
@@ -705,14 +775,14 @@
       "id": "neoenabler",
       "name": "NeoEnabler",
       "filename": "neo-manager.elf",
-      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.1/neo-manager.elf",
+      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.2/neo-manager.elf",
       "source": "https://github.com/gasb07/neoenabler",
       "author": "gasb07",
       "description": "Allows PS4 games with no PS4 Pro Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
-      "version": "v0.9.1",
+      "version": "v0.9.2",
       "category": "Games",
-      "checksum": "aabe30a0cbce533197b7b9fa7aef742f4faae50db445ba6def5fd1616cfc1300",
-      "last_update": "2026-12-31T05:27:09+08:00",
+      "checksum": "b64936443fa23fa46c49022affb6bd91a793dad033967496c9c630a86529d7e2",
+      "last_update": "2027-01-01T16:10:11+08:00",
       "icon_key": "1a135d2f890d4824461bdaed73cc71df034599cf468d86b090601e6715b04613"
     },
     {
@@ -797,6 +867,20 @@
       "checksum": "68303080b5054a6c3c4dd983c95a75ea99fac23864c76834fdcd6ad350b2f3d0",
       "last_update": "2026-12-28T00:49:22+08:00",
       "icon_key": "58df07180d31719a9616f553dcc19e293b463176636c3f69dba0c1b683fe3860"
+    },
+    {
+      "id": "omnipad-ce",
+      "name": "OmniPad-CE",
+      "filename": "omnipad-ce.elf",
+      "url": "https://github.com/jpemendonca/OmniPad-CE/releases/download/v1.7.7/OmniPad-CE.elf",
+      "source": "https://github.com/jpemendonca/omnipad-ce",
+      "author": "jpemendonca",
+      "description": "Play with Xbox, 8BitDo, Switch Pro and many other controllers on a jailbroken PS5. USB, 2.4 GHz dongles and Bluetooth via a USB adapter, as DualSense controllers.",
+      "version": "v1.7.7",
+      "category": "Utilities & Tools",
+      "checksum": "188b5b1581e18fe88b6c48114d329c63439f5d64a86d4439b1cd2bb1a7b48f1d",
+      "last_update": "2026-12-28T04:41:44+08:00",
+      "icon_key": "ee32da74f39721f678dacac1bb1af9106d7b506bf465484979d7b3a778e755da"
     },
     {
       "id": "omnipad-ps5",
@@ -1359,6 +1443,34 @@
       "icon_key": "d167ebacd9ccc499426d8dadffe081e8d1c2f5df6a37b9c1bc115459244c8dbe"
     },
     {
+      "id": "ps5-home",
+      "name": "ps5-home",
+      "filename": "ps5-home-v0.2.0.elf",
+      "url": "https://github.com/Eduruiz/ps5-home/releases/download/v0.2.0/ps5-home-v0.2.0.elf",
+      "source": "https://github.com/eduruiz/ps5-home",
+      "author": "Eduruiz",
+      "description": "Automatically finds the web pages running on a jailbroken PS5 and lists them in one page, with icons and favorites, on your phone, PC or the console.",
+      "version": "v0.2.0",
+      "category": "Utilities & Tools",
+      "checksum": "bcfbd471ddb7100462e3eaee7b7cb96106c4347449260da1eb9bd26480f5ae12",
+      "last_update": "2026-12-18T08:31:16+08:00",
+      "icon_key": "0b8c98d5c3149643e53abfb400c630a57a27f11607d97d493a0c1139baeece8e"
+    },
+    {
+      "id": "ps5-home-recorder",
+      "name": "ps5-home-recorder",
+      "filename": "ps5-home-recorder.elf",
+      "url": "https://github.com/Make-It-Goddamn-Work/ps5-home-recorder/releases/download/v1.0.0/ps5-home-recorder.elf",
+      "source": "https://github.com/make-it-goddamn-work/ps5-home-recorder",
+      "author": "fitzypopper",
+      "description": "Full-screen PS5 recording from a payload - 15-60 fps with audio.",
+      "version": "v1.0.0",
+      "category": "Utilities & Tools",
+      "checksum": "f2c8023de100b22daa15778a2d17281354e611909ec58c53996995495ab6dec6",
+      "last_update": "2026-11-18T02:33:22+08:00",
+      "icon_key": "e0b42fb18fcdebcb4b2ef56c1f38fe034a2f7d0aabe56a1caeff0c586e68a7c8"
+    },
+    {
       "id": "ps5-homeassistant",
       "name": "ps5-homeassistant",
       "filename": "ps5-homeassistant.elf",
@@ -1611,6 +1723,20 @@
       "icon_key": "8e5820f804f933563400bcfd96db060d9a27f42fafc7d2eb2bff066da0b20c9a"
     },
     {
+      "id": "ps5-seqmgr",
+      "name": "ps5-seqmgr",
+      "filename": "seqmgr.elf",
+      "url": "https://github.com/natedogg118/ps5-seqmgr/releases/download/v1.0.0/seqmgr.elf",
+      "source": "https://github.com/natedogg118/ps5-seqmgr",
+      "author": "natedogg118",
+      "description": "Web-based payload sequencer, config editor, and game launcher for jailbroken PS5 consoles",
+      "version": "v1.0.0",
+      "category": "Utilities & Tools",
+      "checksum": "139341a0c60e2cdcab6802e25ecf71d1c27116cfc99b0ff63f5f289a1a8e5127",
+      "last_update": "2026-12-28T14:55:14+08:00",
+      "icon_key": "8ca4bec58b102aa831cd0efbde79c121e4703f9760d30f439fb81ad92b9506d8"
+    },
+    {
       "id": "ps5-signal",
       "name": "ps5-signal",
       "filename": "ps5-signal.elf",
@@ -1651,6 +1777,20 @@
       "checksum": "c53e50432af235c8fd55d45d5ec7052d68867748881302fbf30243d3a40f94e7",
       "last_update": "2026-12-30T10:13:52+08:00",
       "icon_key": "81ab5e68566b88bba33129b1fb25b01b3c96f2ab24cfb397844f85afec99bbb3"
+    },
+    {
+      "id": "ps5-suite",
+      "name": "PS5-Suite",
+      "filename": "ps5_suite_server.elf",
+      "url": "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.4/ps5_suite_server.elf",
+      "source": "https://github.com/manos555555/ps5-suite",
+      "author": "manos555555",
+      "description": "All-in-one companion for a jailbroken PS5: files, games, PKG install, Remote Play (Windows and Android), trophies, saves and monitoring. For Windows, Linux, macOS and Android. In 10 languages.",
+      "version": "v8.3.4",
+      "category": "Networking & Servers",
+      "checksum": "5d9bdb857e1fb1575351c6067b1a0b0e67c1b5870d7573fb6b03f5438e4b1c0c",
+      "last_update": "2026-12-31T21:00:43+08:00",
+      "icon_key": "c90a76304697d297d23dedce995ccb180c95012f654343d2d2a69eb5b053aeff"
     },
     {
       "id": "ps5-syslang",
@@ -1751,6 +1891,20 @@
       "icon_key": "7674c4f8623f3c1ee3ac75e27ed361538685b25f342cb8aa67a4cbe14d51f8b4"
     },
     {
+      "id": "ps5-usb-vol-max",
+      "name": "ps5-usb-vol-max",
+      "filename": "usb_vol_max.elf",
+      "url": "https://github.com/Fiqiri-Arifi/ps5-usb-vol-max/releases/download/v1.0.0/usb_vol_max.elf",
+      "source": "https://github.com/fiqiri-arifi/ps5-usb-vol-max",
+      "author": "Fiqiri-Arifi",
+      "description": "PS5 payload that fixes quiet USB headsets and UAC1 DACs by raising FreeBSD /dev/mixer* playback channels from 75% to 100% (0 dB).",
+      "version": "v1.0.0",
+      "category": "Utilities & Tools",
+      "checksum": "f7045fc32080c8c2d96b2b85d51daa10984ddba5fdde4799c51e6c84812c2a06",
+      "last_update": "2026-12-21T09:04:01+08:00",
+      "icon_key": "d561b6ea4df160b94e0a2b2a51c4b6c4ecd0453b47440c4c23682250f769110a"
+    },
+    {
       "id": "ps5-vicefx",
       "name": "ps5-vicefx",
       "filename": "ps5-vicefx-1.1.2.elf",
@@ -1807,6 +1961,20 @@
       "icon_key": "7c7ec1edc6020e2381726dfdba9f4ab0f3b8d01267baee0ee220dc1129179191"
     },
     {
+      "id": "ps5-wled-ambient",
+      "name": "ps5-wled-ambient",
+      "filename": "wledambient-1.0.1-ps5.elf",
+      "url": "https://github.com/MJAsadi72/ps5-wled-ambient/releases/download/v1.0.1/WledAmbient-1.0.1-ps5.elf",
+      "source": "https://github.com/mjasadi72/ps5-wled-ambient",
+      "author": "MJAsadi72",
+      "description": "Ambient light (ambilight) for a jailbroken PS5: captures the screen on the console and drives WLED over DDP — no PC in the loop",
+      "version": "v1.0.1",
+      "category": "Utilities & Tools",
+      "checksum": "179ca05ae15c62b71e7f02ccb5d98c75a03b3fed11e853ae999dc1ce73e7e45b",
+      "last_update": "2026-12-19T01:11:43+08:00",
+      "icon_key": "07b6bf9121fdd7b9eb1b1e1bd1155e6b3bbfc2e5c6c0c2d2d61e2a80f21f5ffc"
+    },
+    {
       "id": "ps5_appcache_remove",
       "name": "ps5_appcache_remove",
       "filename": "browser_appcache_remove.elf",
@@ -1833,6 +2001,20 @@
       "checksum": "f5289ed268a0549d593ffcdca41ce86312ccaf76995ceea3dd48b076a6c8fc0b",
       "last_update": "2026-10-14T22:51:14+08:00",
       "icon_key": "b157035a3766021e15d38adac7bffe72e72fd2e2795fabe96d9ec449f37ba3e5"
+    },
+    {
+      "id": "ps5_download_manager",
+      "name": "ps5_download_manager",
+      "filename": "dlmgr_v0.1.1.elf",
+      "url": "https://github.com/Techsociology/ps5_download_manager/releases/download/v0.1.1/dlmgr_v0.1.1.elf",
+      "source": "https://github.com/techsociology/ps5_download_manager",
+      "author": "Techsociology",
+      "description": "Web-based download manager payload for jailbroken PS5: queues, resume, multi-connection downloads and a link grabber.",
+      "version": "v0.1.1",
+      "category": "Utilities & Tools",
+      "checksum": "237923948c3874fbafa347c6b2cdd0c0917352f698df9c258363b232d17ae397",
+      "last_update": "2026-12-23T06:35:26+08:00",
+      "icon_key": "c9e96b5707ee234dd4fa31208a959da48f2e548736c94c530fe0282471e34e5c"
     },
     {
       "id": "ps5-console",
