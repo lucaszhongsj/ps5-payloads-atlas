@@ -22,6 +22,7 @@ and run the pipeline end to end without touching the checkout, and without a
 network.
 """
 
+from collections import Counter
 import base64
 import hashlib
 import io
@@ -1529,11 +1530,12 @@ def _icon_candidate(payload: dict) -> tuple[str, str]:
     return "", author.lower() if GITHUB_USERNAME.fullmatch(author) else ""
 
 
-def fill_icons(document: dict, fetch=convert_image_to_data_uri, suggest=suggest_icon_source) -> tuple[dict, dict[str, str]]:
+def fill_icons(document: dict, fetch=convert_image_to_data_uri,
+               suggest=suggest_icon_source) -> tuple[dict, dict[str, str], dict]:
     """Attach icons to a catalogue document without mutating it.
 
-    Returns (updated document, icons catalog). Each payload resolves its repo
-    icon first and its GitHub owner avatar second (plus the author-login
+    Returns (updated document, icons catalog, report). Each payload resolves its
+    repo icon first and its GitHub owner avatar second (plus the author-login
     fallback for non-GitHub sources). An icon is keyed by the SHA-256 of its
     data URI, so identical images share one entry. When at least one icon
     exists the document gets a content-versioned icons_url.
@@ -1566,16 +1568,21 @@ def fill_icons(document: dict, fetch=convert_image_to_data_uri, suggest=suggest_
     uris = icon_sources(sorted(sources), fetch)
 
     icons: dict[str, str] = {}
+    report = {"bundled": 0, "avatar": 0, "skipped": []}
     for payload, repo_url, owner in payloads:
         chosen = resolved.get(repo_url)
         uri = uris.get(chosen) if chosen else None
+        kind = "bundled" if uri and chosen and "raw.githubusercontent.com/" in chosen else ""
         if not uri and owner:
             uri = uris.get(f"https://github.com/{owner}.png")
+            kind = "avatar" if uri else ""
         if not uri:
+            report["skipped"].append(payload.get("id") or payload.get("name") or repo_url or owner)
             continue
         key = hashlib.sha256(uri.encode("ascii")).hexdigest()
         icons[key] = uri
         payload["icon_key"] = key
+        report[kind or "avatar"] += 1
 
     plain_payloads = [p for p, _, _ in payloads]
     icons = dict(sorted(icons.items()))
@@ -1593,7 +1600,17 @@ def fill_icons(document: dict, fetch=convert_image_to_data_uri, suggest=suggest_
             updated[field] = value
     if icons and "icons_url" not in updated:
         updated["icons_url"] = icon_catalog_url(icons)
-    return updated, icons
+    report.update({
+        "total": len(plain_payloads),
+        "with_icon": report["bundled"] + report["avatar"],
+        "distinct": len(icons),
+        "bytes": len(icons_json_text(icons).encode("utf-8")),
+        "max_uri": max((len(uri) for uri in icons.values()), default=0),
+        "mimes": dict(sorted(Counter(
+            uri.split(";", 1)[0].replace("data:", "") for uri in icons.values()
+        ).items())),
+    })
+    return updated, icons, report
 
 
 def refresh_icons(settings: Settings, fetch=convert_image_to_data_uri) -> None:
@@ -1602,7 +1619,7 @@ def refresh_icons(settings: Settings, fetch=convert_image_to_data_uri) -> None:
         document = json.loads(settings.catalogue_file.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:
         sys.exit(f"error: icons needs a readable {settings.catalogue_file.name}: {exc}")
-    updated, icons = fill_icons(document, fetch)
+    updated, icons, report = fill_icons(document, fetch)
     text = icons_json_text(icons)
     if len(text.encode("utf-8")) >= ICON_CATALOG_LIMIT:
         sys.exit(f"error: icons.json is {len(text.encode('utf-8'))} bytes, over "
@@ -1612,10 +1629,18 @@ def refresh_icons(settings: Settings, fetch=convert_image_to_data_uri) -> None:
     if previous != text:
         atomic_write_json(path, {"icons": icons})
     atomic_write_json(settings.catalogue_file, updated)
-    with_icon = sum(1 for payload in updated["payloads"] if payload.get("icon_key"))
+    total = report["total"]
+    coverage = 100 * report["with_icon"] / total if total else 0
+    mimes = ", ".join(f"{mime} {count}" for mime, count in report["mimes"].items())
     print(f"{path.name}: {'updated' if previous != text else 'unchanged'} "
-          f"({len(icons)} icons, {with_icon}/{len(updated['payloads'])} payloads); "
-          f"{settings.catalogue_file.name}: {len(updated['payloads'])} records")
+          f"({report['distinct']} icons, {report['with_icon']}/{total} payloads, {coverage:.1f}%); "
+          f"{settings.catalogue_file.name}: {total} records")
+    print(f"  sources: bundled {report['bundled']}, avatar {report['avatar']}, "
+          f"skipped {len(report['skipped'])}")
+    print(f"  data URIs: {mimes or 'none'}; max {report['max_uri']} chars; "
+          f"{report['bytes']} bytes")
+    if report["skipped"]:
+        print(f"  without icon: {', '.join(report['skipped'])}")
 
 
 # ─── render: the README page ─────────────────────────────────────────
@@ -1633,7 +1658,7 @@ STATS_START, STATS_END = "<!-- STATS_START -->", "<!-- STATS_END -->"
 DESCRIPTION_LIMIT = 110
 
 
-def stats_line(payloads: list[dict]) -> str:
+def stats_line(payloads: list[dict], icons: dict[str, str] | None = None) -> str:
     """One line of inventory. Generated, because a hand-kept count goes stale."""
     counts: dict[str, int] = {}
     for payload in payloads:
@@ -1642,7 +1667,13 @@ def stats_line(payloads: list[dict]) -> str:
         f"{name} {count}"
         for name, count in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))
     )
-    return f"**{len(payloads)} records** — Categories: {categories}."
+    line = f"**{len(payloads)} records** — Categories: {categories}."
+    if icons is not None:
+        covered = sum(1 for payload in payloads if payload.get("icon_key") in icons)
+        ratio = 100 * covered / len(payloads) if payloads else 0
+        size = len(icons_json_text(icons).encode("utf-8"))
+        line += f" **Icons:** {covered}/{len(payloads)} payloads ({ratio:.1f}%), {len(icons)} distinct in {size:,} bytes."
+    return line
 
 
 def _cell(text: str | None) -> str:
@@ -1678,7 +1709,7 @@ def _replace_block(content: str, start: str, end: str, body: str) -> str:
                   lambda _: f"{start}\n{body}\n{end}", content, flags=re.DOTALL)
 
 
-def write_readme(settings: Settings, payloads: list[dict]) -> bool:
+def write_readme(settings: Settings, payloads: list[dict], icons: dict[str, str] | None = None) -> bool:
     """Rewrite the generated blocks in place. Returns whether anything changed."""
     path = settings.readme_file
     if not path.exists():
@@ -1686,7 +1717,7 @@ def write_readme(settings: Settings, payloads: list[dict]) -> bool:
     content = path.read_text(encoding="utf-8")
     if PAYLOADS_START not in content or STATS_START not in content:
         raise SystemExit(f"error: {path} is missing the generated-block markers")
-    updated = _replace_block(content, STATS_START, STATS_END, stats_line(payloads))
+    updated = _replace_block(content, STATS_START, STATS_END, stats_line(payloads, icons))
     updated = _replace_block(updated, PAYLOADS_START, PAYLOADS_END, payload_table(payloads))
     if updated == content:
         return False
@@ -1698,7 +1729,10 @@ def render_readme(settings: Settings) -> None:
     """Read the finished catalogue, refresh the page."""
     document = json.loads(settings.catalogue_file.read_text(encoding="utf-8"))
     payloads = document.get("payloads", [])
-    changed = write_readme(settings, payloads)
+    icons_path = settings.icons_file
+    icons = (json.loads(icons_path.read_text(encoding="utf-8")).get("icons", {})
+             if icons_path.exists() else {})
+    changed = write_readme(settings, payloads, icons)
     print(f"{settings.readme_file.name}: {'updated' if changed else 'unchanged'} "
           f"({len(payloads)} rows)")
 

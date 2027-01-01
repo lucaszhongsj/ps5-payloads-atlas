@@ -992,7 +992,7 @@ class Icons(unittest.TestCase):
              "author": "mike.de.berger"},
             {"id": "missing", "source": "https://codeberg.org/c/d", "author": "nobodyhere"},
         ]}
-        (updated, icons), _ = quiet(lambda: catalog.fill_icons(
+        (updated, icons, _), _ = quiet(lambda: catalog.fill_icons(
             doc, fetch, lambda repo: None))
         self.assertEqual(calls, ["https://github.com/earthonion.png", "https://github.com/nobodyhere.png"])
         by_id = {p["id"]: p for p in updated["payloads"]}
@@ -1007,7 +1007,7 @@ class Icons(unittest.TestCase):
             calls.append(source)
             return self.URI_A if source == self.AVATAR_OWNER else self.URI_B
 
-        updated, icons = catalog.fill_icons(self.doc(), fetch, self.resolve)
+        updated, icons, report = catalog.fill_icons(self.doc(), fetch, self.resolve)
         self.assertEqual(sorted(calls), sorted([self.AVATAR_OWNER, self.AVATAR_OTHER,
                                                "https://raw.githubusercontent.com/Owner/one/main/assets/icon0.png"]))
         by_id = {p["id"]: p for p in updated["payloads"]}
@@ -1028,17 +1028,20 @@ class Icons(unittest.TestCase):
             calls.append(source)
             return self.URI_B if source == bundled else self.URI_A
 
-        updated, icons = catalog.fill_icons(
+        updated, icons, report = catalog.fill_icons(
             self.doc(), fetch, lambda repo: bundled if repo.endswith("/one") else None)
         by_id = {p["id"]: p for p in updated["payloads"]}
         self.assertEqual(by_id["one"]["icon_key"], hashlib.sha256(self.URI_B.encode()).hexdigest())
         self.assertEqual(by_id["two"]["icon_key"], hashlib.sha256(self.URI_A.encode()).hexdigest())
         self.assertEqual(len(icons), 2)
+        self.assertEqual(report["bundled"], 1)
+        self.assertEqual(report["avatar"], 2)
+        self.assertEqual(report["skipped"], ["four"])
         self.assertNotIn(self.REPO_ONE, calls)
         self.assertIn(self.AVATAR_OWNER, calls)
 
     def test_identical_image_bytes_share_one_catalog_entry(self):
-        updated, icons = catalog.fill_icons(self.doc(), lambda source: self.URI_A, self.resolve)
+        updated, icons, report = catalog.fill_icons(self.doc(), lambda source: self.URI_A, self.resolve)
         self.assertEqual(len(icons), 1)
         keys = {p["icon_key"] for p in updated["payloads"] if "icon_key" in p}
         self.assertEqual(len(keys), 1)
@@ -1049,7 +1052,7 @@ class Icons(unittest.TestCase):
                 raise OSError("boom")
             return None
 
-        (updated, icons), printed = quiet(lambda: catalog.fill_icons(self.doc(), fetch, self.resolve))
+        (updated, icons, report), printed = quiet(lambda: catalog.fill_icons(self.doc(), fetch, self.resolve))
         self.assertEqual(icons, {})
         self.assertNotIn("icons_url", updated)
         self.assertTrue(all("icon_key" not in p for p in updated["payloads"]))
@@ -1060,7 +1063,7 @@ class Icons(unittest.TestCase):
         document = self.doc()
         document["payloads"][0]["icon_key"] = "stale"
         document["icons_url"] = "icons.json?v=old"
-        updated, _ = catalog.fill_icons(document, lambda source: self.URI_B, self.resolve)
+        updated, _, report = catalog.fill_icons(document, lambda source: self.URI_B, self.resolve)
         self.assertEqual(list(updated), ["name", "icons_url", "payloads"])
         self.assertNotEqual(updated["icons_url"], "icons.json?v=old")
         self.assertNotIn("icon_key", updated["payloads"][3])
@@ -1069,7 +1072,7 @@ class Icons(unittest.TestCase):
     def test_no_icons_omits_stale_icons_url(self):
         document = {"name": "atlas", "icons_url": "icons.json?v=old",
                     "payloads": [{"id": "x", "source": "https://codeberg.org/a/b"}]}
-        updated, icons = catalog.fill_icons(document, lambda source: self.URI_A, self.resolve)
+        updated, icons, report = catalog.fill_icons(document, lambda source: self.URI_A, self.resolve)
         self.assertEqual(icons, {})
         self.assertNotIn("icons_url", updated)
 
@@ -1130,6 +1133,45 @@ class Icons(unittest.TestCase):
             "https://example.org/icon.svg", lambda url: (svg, "image/svg+xml"))
         self.assertTrue(uri.startswith("data:image/svg+xml;base64,"))
         self.assertNotIn("comment", base64.b64decode(uri.split(",", 1)[1]).decode())
+
+    def test_report_counts_bundled_and_avatar_sources(self):
+        bundled = "https://raw.githubusercontent.com/Owner/one/main/assets/icon0.png"
+
+        def fetch(source):
+            return self.URI_B if source == bundled else self.URI_A
+
+        _, _, report = catalog.fill_icons(
+            self.doc(), fetch, lambda repo: bundled if repo.endswith("/one") else None)
+        self.assertEqual(report["bundled"], 1)
+        self.assertEqual(report["avatar"], 2)
+        self.assertEqual(report["skipped"], ["four"])
+        self.assertEqual(report["with_icon"], 3)
+        self.assertEqual(report["total"], 4)
+
+    def test_stats_line_includes_icon_coverage(self):
+        doc = {"name": "atlas", "payloads": [
+            {"id": "a", "source": self.REPO_ONE, "category": "Games", "icon_key": "k1"},
+            {"id": "b", "source": self.REPO_TWO, "category": "Games"},
+        ]}
+        line = catalog.stats_line(doc["payloads"], {"k1": self.URI_A})
+        self.assertIn("2 records", line)
+        self.assertIn("1/2 payloads (50.0%)", line)
+        self.assertIn("1 distinct", line)
+
+    def test_render_readme_writes_coverage_into_stats_block(self):
+        with TemporaryDirectory() as tmp:
+            settings = Settings(root=Path(tmp))
+            readme = settings.readme_file
+            readme.write_text("<!-- STATS_START -->\n<!-- STATS_END -->\n"
+                              "<!-- PAYLOADS_START -->\n<!-- PAYLOADS_END -->\n", encoding="utf-8")
+            settings.catalogue_file.write_text(json.dumps({"name": "atlas", "payloads": [
+                {"id": "a", "source": self.REPO_ONE, "category": "Games", "icon_key": "k1"},
+                {"id": "b", "source": self.REPO_TWO, "category": "Games"},
+            ]}), encoding="utf-8")
+            settings.icons_file.write_text(json.dumps({"icons": {"k1": self.URI_A}}), encoding="utf-8")
+            catalog.render_readme(settings)
+            text = readme.read_text(encoding="utf-8")
+            self.assertIn("1/2 payloads (50.0%)", text)
 
     def test_refresh_icons_writes_catalog_and_is_idempotent(self):
         with TemporaryDirectory() as tmp:

@@ -41,7 +41,7 @@ A CI job rebuilds the catalogue from upstream releases every 6 hours.
 The full catalogue as of the last scheduled build:
 
 <!-- STATS_START -->
-**165 records** — Categories: Utilities & Tools 63, Games 32, Networking & Servers 21, Monitoring & Debugging 18, Files & Saves 14, System & Jailbreak 9, Loaders 8.
+**165 records** — Categories: Utilities & Tools 63, Games 32, Networking & Servers 21, Monitoring & Debugging 18, Files & Saves 14, System & Jailbreak 9, Loaders 8. **Icons:** 163/165 payloads (98.8%), 129 distinct in 787,425 bytes.
 <!-- STATS_END -->
 <!-- PAYLOADS_START -->
 | Source | Version | Category | Description | Updated |
@@ -291,7 +291,7 @@ in the Actions list.
 
 `python scripts/atlas.py render` regenerates exactly two blocks in this file from
 `payloads.json`, each fenced by a pair of HTML-comment markers: the record count
-between `STATS_START` and `STATS_END`, and the whole payload table between
+between `STATS_START` and `STATS_END` (inventory, categories and icon coverage), and the whole payload table between
 `PAYLOADS_START` and `PAYLOADS_END`. Do not edit anything inside either pair by
 hand — the next scheduled build overwrites it. Everything outside them (this page's
 prose, the Quick start steps, the Maintaining tables) is hand-written, survives
