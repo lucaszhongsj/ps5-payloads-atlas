@@ -1,6 +1,6 @@
 {
   "name": "lucaszhongsj/ps5-payloads-atlas (CN proxy)",
-  "icons_url": "icons.json?v=74094573203d",
+  "icons_url": "icons.json?v=985661cfd253",
   "payloads": [
     {
       "id": "007-first-light-ps5",
@@ -967,6 +967,20 @@
       "icon_key": "978b773aaaddebc834d85fb2fd7ad32b25b6252aa1d23f5d2e4ae68c3dac2cb2"
     },
     {
+      "id": "pbz-fg",
+      "name": "pbz-fg",
+      "filename": "pbz-fg-v0.4.3.elf",
+      "url": "https://gh-proxy.com/https://github.com/newHeath/pbz-fg/releases/download/v0.4.3/pbz-fg-v0.4.3.elf",
+      "source": "https://github.com/newheath/pbz-fg",
+      "author": "newHeath",
+      "description": "Frame Generation for Phantom Blade Zero on PS5 (built on ps5-fgng).",
+      "version": "v0.4.3",
+      "category": "Utilities & Tools",
+      "checksum": "40de52337b11b109c8469f0e1dd82028498c4a4d27a7837d3d2fdf658f143a05",
+      "last_update": "2026-12-31T02:11:37+08:00",
+      "icon_key": "c5e9c1b1f993c8218eba3ca2f311d2fd7377ebda54a028616a0be3b360a13221"
+    },
+    {
       "id": "pizza-hen",
       "name": "PIZZA-HEN",
       "filename": "pizza-hen-v2.00.elf",
@@ -983,15 +997,15 @@
     {
       "id": "plancia",
       "name": "plancia",
-      "filename": "plancia_v0.21.elf",
-      "url": "https://gh-proxy.com/https://github.com/Nakashiko/plancia/releases/download/v0.21/plancia_v0.21.elf",
+      "filename": "plancia_v0.22.elf",
+      "url": "https://gh-proxy.com/https://github.com/Nakashiko/plancia/releases/download/v0.22/plancia_v0.22.elf",
       "source": "https://github.com/nakashiko/plancia",
       "author": "nakashiko",
       "description": "Your PS5's bridge: space, files, homebrew catalogue, versions and crash diagnostics in one page (homebrew payload)",
-      "version": "v0.21",
+      "version": "v0.22",
       "category": "Utilities & Tools",
-      "checksum": "04f5d99a9119de20324d04dc8f0109358eb39e07c5e5face98edc5f14d499b9b",
-      "last_update": "2026-12-31T03:22:07+08:00",
+      "checksum": "9bebcc401186b401c205de061ed808824f3bcc7ab06e1f18d8b9c4ec5485766f",
+      "last_update": "2027-01-01T23:09:41+08:00",
       "icon_key": "28cd0fdf1d1588ad0be977eefbd004ac6d21bd766fe9b23cc82f917932d2e445"
     },
     {
@@ -1291,15 +1305,15 @@
     {
       "id": "ps5-dump-forge",
       "name": "ps5-dump-forge",
-      "filename": "ps5-dump-forge-0.7.3-ps5.elf",
-      "url": "https://gh-proxy.com/https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.3/ps5-dump-forge-0.7.3-ps5.elf",
+      "filename": "ps5-dump-forge-0.7.4-ps5.elf",
+      "url": "https://gh-proxy.com/https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.4/ps5-dump-forge-0.7.4-ps5.elf",
       "source": "https://github.com/quer3q/ps5-dump-forge",
       "author": "quer3q",
       "description": "A toolkit for working with PS5/PS4 game dumps. Cross-platform - including the PS5 itself.",
-      "version": "v0.7.3",
+      "version": "v0.7.4",
       "category": "Games",
-      "checksum": "a68ceb3d5f9774c907e95bea5aff601c6c438669f9ebcdf4a7f7ddb1c1e914c8",
-      "last_update": "2026-12-27T23:38:16+08:00",
+      "checksum": "fd1e790fe693349f082da0985e7df93c4ab446002007ecebde8cc577967cfc88",
+      "last_update": "2027-01-01T23:38:03+08:00",
       "icon_key": "226ebd48bd0d4613c11c933a069ac86359d00e89864458bd718b746b140c1a3d"
     },
     {
@@ -2131,15 +2145,15 @@
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.24.elf",
-      "url": "https://gh-proxy.com/https://github.com/phantomptr/ps5upload/releases/download/v14.0.24/ps5upload-14.0.24.elf",
+      "filename": "ps5upload-14.0.25.elf",
+      "url": "https://gh-proxy.com/https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/ps5upload-14.0.25.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "version": "v14.0.24",
+      "version": "v14.0.25",
       "category": "Networking & Servers",
-      "checksum": "7512561d872aa02464bf680fc81a25b6ec138af1a389da47b728d4fda86a60b2",
-      "last_update": "2027-01-01T20:05:41+08:00",
+      "checksum": "a44529c230d455c837d1d706c5f3f2ea48ad5a2265906343bb185c9c41b9ec78",
+      "last_update": "2027-01-01T22:29:35+08:00",
       "icon_key": "5ded8dc4ee907d7017b65ae17b25e13660f2d7e844b87a515f04fad059961fcb"
     },
     {
