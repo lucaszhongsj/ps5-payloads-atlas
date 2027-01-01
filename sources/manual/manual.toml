@@ -72,6 +72,10 @@ track_prerelease = true
 ["https://github.com/itsblurf/poords4"]
 asset_pattern = '^PoorDS4\.elf$'
 
+# Full menu releases are tagged *-menu and ship the player build; base releases are for developers
+["https://github.com/jamesst20/OpenLeonidaMenu"]
+asset_pattern = '^OpenLeonidaMenu-v[0-9.]+-[0-9a-f]+\.elf$'
+
 # upstream of gcoding97/PS5-Game-Compressor but stale; both ship
 # game-compressor.elf, so listing both overwrites one another
 ["https://github.com/juma-sayeh/ps5-file-explorer"]
