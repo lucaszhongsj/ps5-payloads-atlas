@@ -1,11 +1,11 @@
 name: Improve the project
-description: Suggest an improvement to the tooling, workflow or docs
+description: Propose changes to the scripts, CI workflow, website or documentation
 labels: [improvement]
 body:
   - type: markdown
     attributes:
       value: >-
-        For suggesting a repository use "Suggest a repository"; for problems with an existing entry use "Fix a catalogue entry". This template is for everything about the project itself: scripts, the CI workflow, rendered pages, documentation — pull requests in this area are welcome too.
+        **Have an idea for the project itself?** Use this form to propose changes to the scripts, the CI workflow, the website or the documentation — pull requests in this area are welcome too. This is not the place for catalogue content: to add a repository use "Suggest a repository", and to correct a listed entry use "Fix a catalogue entry".
   - type: dropdown
     id: area
     attributes:

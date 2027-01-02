@@ -1,0 +1,14 @@
+name: Question or something else
+description: Ask a question or anything else that does not fit the other templates
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        **Not sure which template fits, or just have a question?** Ask here about the catalogue, a payload, or anything else. To add a new repository use "Suggest a repository"; to correct a listed entry use "Fix a catalogue entry"; to improve the project itself use "Improve the project".
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question or proposal
+    validations:
+      required: true

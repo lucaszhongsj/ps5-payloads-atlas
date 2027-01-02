@@ -1,17 +1,17 @@
 name: Suggest a repository
-description: Suggest a PS5 payload repository for the catalogue
+description: Ask to add a payload repository that is not in the catalogue yet
 labels: [repo-suggestion]
 body:
   - type: markdown
     attributes:
       value: >-
-        Found a PS5 payload repository that isn't in the catalogue yet? You're in the right place. Tell us as much as you can below — only the first two fields are required; the rest help us list it accurately. Every suggestion is reviewed before anything is added, and please use this form rather than opening a pull request: pull requests that add repositories are closed with thanks.
+        **Adding a new payload to the catalogue?** Use this form when the payload lives in a public repository that is not listed yet. To report a problem with an entry that is already listed, use "Fix a catalogue entry" instead. Only the first two fields are required; the rest help us list it accurately. Please suggest repositories through this form rather than a pull request — pull requests that add repositories are closed with thanks.
   - type: input
     id: repo-url
     attributes:
       label: Repository URL
       description: >-
-        A link to the repository that publishes the payload (GitHub or Forgejo). Please check it isn't already listed — you can search the catalogue at https://lucaszhongsj.github.io/ps5-payloads-atlas/.
+        A link to the public repository that publishes the payload. Please check it isn't already listed — you can search the catalogue at https://lucaszhongsj.github.io/ps5-payloads-atlas/.
       placeholder: https://github.com/author/repo
     validations:
       required: true

@@ -1187,7 +1187,7 @@ class SitePackaging(unittest.TestCase):
                          'data-copy="https://cdn.jsdelivr.net/gh/lucaszhongsj/ps5-payloads-atlas@main/payloads-cn.json"'):
             self.assertIn(expected, page)
         # catalogue text is rendered as text nodes, never as HTML
-        self.assertIn("issues/new?template=suggest-repo.yml", page)
+        self.assertIn("issues/new?template=1-suggest-repo.yml", page)
         self.assertNotIn("innerHTML", page)
         for column in ('name', 'author', 'category', 'last_update'):
             self.assertIn(f'data-sort="{column}"', page)

@@ -1,11 +1,11 @@
 name: Fix a catalogue entry
-description: Report something wrong with an entry already in the catalogue
+description: Report a wrong, outdated or broken entry that is already listed
 labels: [entry-fix]
 body:
   - type: markdown
     attributes:
       value: >-
-        Spotted something wrong with an entry in the catalogue? Tell us with this form — every report is reviewed before the entry is updated. Please report corrections here instead of opening a pull request: pull requests that change catalogue entries are closed with thanks.
+        **Something wrong with an entry that is already listed?** Use this form to report a wrong file, a broken download link, an outdated description or a wrong category. To add a repository that is not in the catalogue yet, use "Suggest a repository" instead. Every report is reviewed before the entry is updated. Please report corrections through this form rather than a pull request — pull requests that change catalogue entries are closed with thanks.
   - type: input
     id: entry
     attributes:

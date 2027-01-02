@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: PS5 Payloads Atlas
+  - name: Browse the catalogue
     url: https://lucaszhongsj.github.io/ps5-payloads-atlas/
-    about: Check whether the repository is already listed in the Atlas before opening an issue.
+    about: Check whether the payload is already listed before suggesting it or reporting a fix.
