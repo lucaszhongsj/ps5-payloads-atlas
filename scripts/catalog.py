@@ -2162,14 +2162,15 @@ html:not([data-theme]) .theme-badge { display: inline-flex; }
   * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
 #top.hero { padding: 58px 24px 58px; }
-.hero-grid { max-width: 1060px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.04fr) minmax(0, .96fr); gap: 28px; align-items: center; text-align: left; }
-.hero-copy { text-align: left; }
-.hero-copy .eyebrow { margin: 0 0 18px; }
-.hero-copy h1 { margin: 0 0 18px; max-width: none; font-size: clamp(44px, 5.4vw, 68px); text-align: left; }
-.hero-copy .sub { margin: 0 0 22px; max-width: 520px; text-align: left; }
-.hero-copy .hero-meta { justify-content: flex-start; }
-.hero-copy .hero-actions { justify-content: flex-start; }
-.hero-visual { position: relative; height: 430px; min-width: 0; }
+.hero-grid { max-width: 1060px; margin: 0 auto; display: grid; grid-template-columns: 1fr; gap: 10px; justify-items: center; text-align: center; }
+.hero-copy { text-align: center; }
+.hero-copy .eyebrow { margin: 0 0 18px; white-space: nowrap; }
+.hero-copy h1 { margin: 0 0 18px; max-width: none; font-size: clamp(33px, calc(11.7vw - 4px), 68px); text-align: center; white-space: nowrap; }
+.hero-copy .sub { margin: 0 auto 22px; max-width: none; text-align: center; white-space: nowrap; font-size: clamp(10px, calc(3.45vw - 1px), 25px); }
+.hero-copy .hero-meta { justify-content: center; flex-wrap: nowrap; white-space: nowrap; gap: 6px 10px; font-size: clamp(11px, 3.25vw, 14px); }
+.hero-copy .hero-actions { justify-content: center; flex-wrap: nowrap; white-space: nowrap; gap: 12px clamp(10px, 3vw, 22px); }
+.hero-copy .btn-blue, .hero-copy .hero-browse { white-space: nowrap; }
+.hero-visual { position: relative; width: 100%; max-width: 860px; aspect-ratio: 14 / 9; height: auto; min-width: 0; margin: 0 auto; }
 .hero-visual::before { content: ""; position: absolute; inset: 8% 4%; background: radial-gradient(closest-side, rgba(0, 113, 227, .13), transparent 72%); pointer-events: none; }
 .hero-visual::after { content: ""; position: absolute; left: 24%; right: 24%; bottom: 6%; height: 30px; background: radial-gradient(ellipse at center, rgba(0, 0, 0, .22), transparent 70%); filter: blur(5px); pointer-events: none; }
 .hero-visual canvas { position: relative; z-index: 1; display: block; width: 100%; height: 100%; }
@@ -2179,7 +2180,7 @@ html:not([data-theme]) .theme-badge { display: inline-flex; }
   .hero-copy { text-align: center; }
   .hero-copy h1, .hero-copy .sub { text-align: center; margin-left: auto; margin-right: auto; }
   .hero-copy .hero-meta, .hero-copy .hero-actions { justify-content: center; }
-  .hero-visual { height: 240px; }
+  .hero-visual { width: min(100vw, 860px); max-width: none; margin-left: calc((100% - min(100vw, 860px)) / 2); }
 }
 
 .logo-ghost { position: absolute; left: 50%; top: 50%; width: 148px; height: 148px; margin: -74px 0 0 -74px; z-index: 2; pointer-events: none; filter: drop-shadow(0 16px 26px rgba(0, 0, 0, .22)); will-change: opacity; }
@@ -2237,7 +2238,7 @@ if (location.hash) history.replaceState(null, '', location.pathname + location.s
   <div class="hero-grid">
     <div class="hero-copy">
       <p class="eyebrow">PS5 Jailbreak Community</p>
-      <h1>PS5<br>Payloads<br>Atlas</h1>
+      <h1>PS5 Payloads Atlas</h1>
       <p class="sub">One link. Every PS5 payload. Straight from their authors.</p>
       <div class="hero-meta" id="hero-meta">Loading catalogue…</div>
       <div class="hero-actions">

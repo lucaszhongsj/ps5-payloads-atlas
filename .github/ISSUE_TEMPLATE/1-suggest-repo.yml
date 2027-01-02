@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: >-
-        **Adding a new payload to the catalogue?** Use this form when the payload lives in a public repository that is not listed yet. To report a problem with an entry that is already listed, use "Fix a catalogue entry" instead. Only the first two fields are required; the rest help us list it accurately. Please suggest repositories through this form rather than a pull request — pull requests that add repositories are closed with thanks.
+        **Adding a new payload to the catalogue?** Use this form when the payload lives in a public repository that is not listed yet. To report a problem with an entry that is already listed, use "Fix a catalogue entry" instead. Only the first two fields are required; the rest help us list it accurately. Please suggest repositories through this form rather than a pull request.
   - type: input
     id: repo-url
     attributes:

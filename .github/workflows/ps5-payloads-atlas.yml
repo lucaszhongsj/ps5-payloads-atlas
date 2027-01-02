@@ -18,8 +18,7 @@ on:
       - 'sources/manual/**'
       - 'scripts/**'
       - 'docs/icon.svg'
-      - 'docs/atlas3d.js'
-      - 'docs/three.module.min.js'
+      - 'site/**'
   workflow_dispatch:
 
 permissions:

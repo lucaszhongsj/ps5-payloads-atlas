@@ -94,10 +94,17 @@ function randomLayout() {
 
   const islands = [];
   const panelMain = [[], [], []];
-  const perPanel = [2, 2, 3];
+  const splits = [];
+  for (let a = 1; a <= 4; a++) {
+    for (let b = 1; b <= 4; b++) {
+      const c = 7 - a - b;
+      if (c >= 1 && c <= 4) splits.push([a, b, c]);
+    }
+  }
+  const perPanel = splits[Math.floor(rand() * splits.length)];
   for (let panel = 0; panel < 3; panel++) {
     const x0 = panel * 512;
-    const mainCount = panel === 2 ? 3 : (rand() < 0.5 ? 2 : 3);
+    const mainCount = Math.max(perPanel[panel], panel === 2 ? 3 : (rand() < 0.5 ? 2 : 3));
     const isletCount = rand() < 0.65 ? 2 : 1;
     let attempts = 0;
     while (panelMain[panel].length < mainCount && attempts++ < 200) {
@@ -112,11 +119,25 @@ function randomLayout() {
       islands.push(spec.poly);
     }
     // Guarantee enough main islands for the pins assigned to this panel.
-    while (panelMain[panel].length < perPanel[panel]) {
+    const fallback = [[148, 190], [364, 190], [148, 450], [364, 450], [256, 320]];
+    for (const [ox, oy] of fallback) {
+      if (panelMain[panel].length >= mainCount) break;
       const rx = 80;
       const ry = 66;
-      const cx = x0 + 128 + panelMain[panel].length * 128;
-      const cy = 200 + panelMain[panel].length * 130;
+      const cx = x0 + ox;
+      const cy = oy;
+      if (panel === 0 && Math.hypot(cx - 86, cy - 636) < rx + 75) continue;
+      if (panelMain[panel].some((sp) => Math.hypot(cx - sp.cx, cy - sp.cy) < rx + sp.rx)) continue;
+      const spec = { cx, cy, rx, ry, poly: blob(cx, cy, rx, ry, 0.2, 0.3, 10) };
+      panelMain[panel].push(spec);
+      islands.push(spec.poly);
+    }
+    while (panelMain[panel].length < mainCount) {
+      const rx = 80;
+      const ry = 66;
+      const index = panelMain[panel].length;
+      const cx = x0 + 148 + (index % 2) * 216;
+      const cy = 190 + Math.floor(index / 2) * 260;
       const spec = { cx, cy, rx, ry, poly: blob(cx, cy, rx, ry, 0.2, 0.3, 10) };
       panelMain[panel].push(spec);
       islands.push(spec.poly);
@@ -290,7 +311,7 @@ function init() {
 
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(28, 1, 0.1, 50);
-  camera.position.set(0, 0.14, 8.3);
+  camera.position.set(0, 0.14, 7.4);
   camera.lookAt(0, 0, 0);
 
   const hemi = new THREE.HemisphereLight(0xffffff, 0x8d93a1, 1.15);
@@ -370,10 +391,10 @@ function init() {
     const ringMat = new THREE.MeshBasicMaterial({ color: pal.pinRing, transparent: true, opacity: 0.95, depthWrite: false });
     const dotMat = new THREE.MeshBasicMaterial({ color: pal.accent, transparent: true, opacity: 1, depthWrite: false });
     const coreMat = new THREE.MeshBasicMaterial({ color: pal.pinCore, transparent: true, opacity: 1, depthWrite: false });
-    const ring = new THREE.Mesh(new THREE.CircleGeometry(0.088, 32), ringMat);
-    const dot = new THREE.Mesh(new THREE.CircleGeometry(0.062, 32), dotMat);
+    const ring = new THREE.Mesh(new THREE.CircleGeometry(0.072, 32), ringMat);
+    const dot = new THREE.Mesh(new THREE.CircleGeometry(0.05, 32), dotMat);
     dot.position.z = 0.001;
-    const core = new THREE.Mesh(new THREE.CircleGeometry(0.02, 20), coreMat);
+    const core = new THREE.Mesh(new THREE.CircleGeometry(0.016, 20), coreMat);
     core.position.z = 0.002;
     group.add(ring, dot, core);
     panelMeshes[pos.panel].add(group);
@@ -388,13 +409,18 @@ function init() {
       const payloads = Array.isArray(doc) ? doc : (doc.payloads || []);
       const icons = iconDoc.icons || {};
       const eligible = payloads.filter((x) => x.icon_key && icons[x.icon_key]);
-      for (let i = eligible.length - 1; i > 0; i--) {
+      const chosen = CATEGORY_ORDER.map((category) => {
+        const pool = eligible.filter((x) => x.category === category);
+        if (!pool.length) return null;
+        const p = pool[Math.floor(Math.random() * pool.length)];
+        return {
+          id: p.id, name: p.name || p.id, version: p.version || '', category: p.category, icon: icons[p.icon_key],
+        };
+      }).filter(Boolean);
+      for (let i = chosen.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
-        [eligible[i], eligible[j]] = [eligible[j], eligible[i]];
+        [chosen[i], chosen[j]] = [chosen[j], chosen[i]];
       }
-      const chosen = eligible.slice(0, PIN_POINTS.length).map((p) => ({
-        id: p.id, name: p.name || p.id, version: p.version || '', category: p.category, icon: icons[p.icon_key],
-      }));
       const pal = palette();
       for (const pin of pins) panelMeshes[pinWorldGeom(pin.index).panel].remove(pin.group);
       pins = chosen.map((p, i) => createPin(p, i, pal));
@@ -477,9 +503,10 @@ function init() {
     if (logoGhost) logoGhost.style.opacity = String(1 - clamp01(open / 0.3));
     canvas.style.opacity = String(clamp01(open / 0.16));
 
+    const pinSpan = Math.max(1, pins.length - 1);
     for (const pin of pins) {
-      const start = 0.56 + pin.index * 0.035;
-      const local = clamp01((open - start) / 0.22);
+      const start = 0.56 + (pin.index / pinSpan) * 0.24;
+      const local = clamp01((open - start) / 0.2);
       pin.appear = local;
       pin.hoverK += ((hoveredPin === pin ? 1 : 0) - pin.hoverK) * 0.18;
       const s = local * (1 + 0.38 * pin.hoverK);
@@ -497,7 +524,7 @@ function init() {
     tmpVec.project(camera);
     const x = (tmpVec.x * 0.5 + 0.5) * rect.width;
     const y = (-tmpVec.y * 0.5 + 0.5) * rect.height;
-    card.style.left = `${x}px`;
+    card.style.left = `${Math.min(rect.width - card.offsetWidth / 2 - 8, Math.max(card.offsetWidth / 2 + 8, x))}px`;
     card.style.top = `${y}px`;
     card.classList.toggle('below', y < 92);
   }
