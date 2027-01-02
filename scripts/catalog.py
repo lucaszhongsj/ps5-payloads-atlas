@@ -2273,8 +2273,8 @@ html:not([data-theme]) .theme-badge { display: inline-flex; }
     <div id="list-wrap" class="list" hidden>
       <div class="list-head">
         <button type="button" data-sort="name">Payload</button>
+        <button type="button" data-sort="author">Author</button>
         <button type="button" data-sort="category">Category</button>
-        <button type="button" data-sort="version">Version</button>
         <button type="button" data-sort="last_update">Updated</button>
         <span></span>
       </div>
@@ -2344,7 +2344,8 @@ function visibleList() {
   return state.payloads.filter(matches).sort((a, b) => {
     const av = String(a[key] || '').toLowerCase(), bv = String(b[key] || '').toLowerCase();
     const cmp = av.localeCompare(bv, undefined, { numeric: true });
-    return state.dir * cmp || String(a.name || '').localeCompare(String(b.name || ''));
+    const tie = String(a.id || '').localeCompare(String(b.id || ''), undefined, { numeric: true });
+    return state.dir * cmp || tie;
   });
 }
 function renderSort() {

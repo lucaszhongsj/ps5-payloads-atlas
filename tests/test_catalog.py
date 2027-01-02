@@ -1188,7 +1188,7 @@ class SitePackaging(unittest.TestCase):
         # catalogue text is rendered as text nodes, never as HTML
         self.assertIn("issues/new?template=add-repo.yml", page)
         self.assertNotIn("innerHTML", page)
-        for column in ('name', 'category', 'version', 'last_update'):
+        for column in ('name', 'author', 'category', 'last_update'):
             self.assertIn(f'data-sort="{column}"', page)
         self.assertIn("sort: 'last_update', dir: -1", page)
         self.assertIn("renderSort();", page)
