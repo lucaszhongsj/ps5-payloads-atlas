@@ -1,6 +1,6 @@
 """The catalogue pipeline — one module, sections in pipeline order.
 
-    identity → transport → harvest → sources → collect → releases → build → icons → render → mirror → site
+    identity → transport → harvest → sources → collect → releases → build → icons → mirror → site
 
     sources/ contracts + mirror snapshots
         |  collect             refresh the mirror snapshots  (network)
@@ -10,11 +10,10 @@
         v
     build                   shape into the client catalogue  (pure)
         |  fill_icons         one repo icon or owner avatar per payload (network)
-        |  write_readme      the README page                 (pure)
         |  cn_catalogue      the CN proxy view               (pure)
         |  choose_proxy      which proxy the view points at  (network)
         v
-    payloads.json / payloads-cn.json / icons.json / README.md / _site
+    payloads.json / payloads-cn.json / icons.json / _site
 
 Every path is derived from one `Settings`, and nothing reads a module-level
 constant. That is the whole point: a test can point `root` at a temp directory
@@ -73,10 +72,6 @@ class Settings:
     @property
     def catalogue_file(self) -> Path:
         return self.root / "payloads.json"
-
-    @property
-    def readme_file(self) -> Path:
-        return self.root / "README.md"
 
     @property
     def icons_file(self) -> Path:
@@ -1641,100 +1636,6 @@ def refresh_icons(settings: Settings, fetch=convert_image_to_data_uri) -> None:
           f"{report['bytes']} bytes")
     if report["skipped"]:
         print(f"  without icon: {', '.join(report['skipped'])}")
-
-
-# ─── render: the README page ─────────────────────────────────────────
-# A view over `payloads.json`, and nothing more. Deliberately outside the build
-# stage: the catalogue is the product; this page is one way of looking at it,
-# so it must be replaceable without re-observing anything — which is why
-# `write_readme` takes the finished catalogue as input and never touches the
-# network.
-#
-# Everything between the markers is generated; everything outside them is prose
-# a human wrote and is never touched.
-
-PAYLOADS_START, PAYLOADS_END = "<!-- PAYLOADS_START -->", "<!-- PAYLOADS_END -->"
-STATS_START, STATS_END = "<!-- STATS_START -->", "<!-- STATS_END -->"
-DESCRIPTION_LIMIT = 110
-
-
-def stats_line(payloads: list[dict], icons: dict[str, str] | None = None) -> str:
-    """One line of inventory. Generated, because a hand-kept count goes stale."""
-    counts: dict[str, int] = {}
-    for payload in payloads:
-        counts[payload["category"]] = counts.get(payload["category"], 0) + 1
-    categories = ", ".join(
-        f"{name} {count}"
-        for name, count in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))
-    )
-    line = f"**{len(payloads)} records** — Categories: {categories}."
-    if icons is not None:
-        covered = sum(1 for payload in payloads if payload.get("icon_key") in icons)
-        ratio = 100 * covered / len(payloads) if payloads else 0
-        size = len(icons_json_text(icons).encode("utf-8"))
-        line += f" **Icons:** {covered}/{len(payloads)} payloads ({ratio:.1f}%), {len(icons)} distinct in {size:,} bytes."
-    return line
-
-
-def _cell(text: str | None) -> str:
-    """Markdown table cells cannot contain a bare pipe or a newline."""
-    return " ".join((text or "").split()).replace("|", "\\|")
-
-
-def payload_table(payloads: list[dict]) -> str:
-    """Source / Version / Category / Description / Updated.
-
-    `Source` is the upstream repo, because the payload's `name` *is* the repo's
-    own name now that the catalogue stores no separate title — a Name column would
-    print the same string twice.
-    """
-    rows = ["| Source | Version | Category | Description | Updated |",
-            "| --- | --- | --- | --- | --- |"]
-    for payload in payloads:
-        source = payload.get("source", "")
-        info = parse_repo_url(source)
-        label = f"{info[1]}/{info[2]}" if info else (source or "-")
-        description = _cell(payload.get("description"))
-        if len(description) > DESCRIPTION_LIMIT:
-            description = description[:DESCRIPTION_LIMIT - 1].rstrip() + "…"
-        version = _cell(payload.get("version"))
-        updated = (payload.get("last_update") or "-").split("T")[0]
-        rows.append(f"| [{label}]({source}) | {f'`{version}`' if version else '—'} | "
-                    f"{payload.get('category', '')} | {description or '—'} | `{updated}` |")
-    return "\n".join(rows)
-
-
-def _replace_block(content: str, start: str, end: str, body: str) -> str:
-    return re.sub(f"{re.escape(start)}.*?{re.escape(end)}",
-                  lambda _: f"{start}\n{body}\n{end}", content, flags=re.DOTALL)
-
-
-def write_readme(settings: Settings, payloads: list[dict], icons: dict[str, str] | None = None) -> bool:
-    """Rewrite the generated blocks in place. Returns whether anything changed."""
-    path = settings.readme_file
-    if not path.exists():
-        return False
-    content = path.read_text(encoding="utf-8")
-    if PAYLOADS_START not in content or STATS_START not in content:
-        raise SystemExit(f"error: {path} is missing the generated-block markers")
-    updated = _replace_block(content, STATS_START, STATS_END, stats_line(payloads, icons))
-    updated = _replace_block(updated, PAYLOADS_START, PAYLOADS_END, payload_table(payloads))
-    if updated == content:
-        return False
-    path.write_text(updated, encoding="utf-8")
-    return True
-
-
-def render_readme(settings: Settings) -> None:
-    """Read the finished catalogue, refresh the page."""
-    document = json.loads(settings.catalogue_file.read_text(encoding="utf-8"))
-    payloads = document.get("payloads", [])
-    icons_path = settings.icons_file
-    icons = (json.loads(icons_path.read_text(encoding="utf-8")).get("icons", {})
-             if icons_path.exists() else {})
-    changed = write_readme(settings, payloads, icons)
-    print(f"{settings.readme_file.name}: {'updated' if changed else 'unchanged'} "
-          f"({len(payloads)} rows)")
 
 
 # ─── CN proxy view: the same catalogue, downloads through one proxy ──

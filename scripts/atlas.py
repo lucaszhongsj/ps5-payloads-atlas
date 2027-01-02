@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
-"""The atlas pipeline behind one entry point — six stages, one command each.
+"""The atlas pipeline behind one entry point — five stages, one command each.
 
     python scripts/atlas.py check              # local self-test: all the steps above minus the network
     python scripts/atlas.py collect [--force]   # refresh mirror snapshots (network)
     python scripts/atlas.py build [--offline]   # observe + shape the catalogue (network)
     python scripts/atlas.py icons               # attach GitHub owner avatar icons (network)
-    python scripts/atlas.py render              # refresh the README page (idempotent)
     python scripts/atlas.py mirror              # pick a live proxy, refresh payloads-cn.json (network)
     python scripts/atlas.py site                # package _site/ for Pages
 
@@ -76,13 +75,8 @@ def cmd_icons(settings: Settings, argv: list[str]) -> None:
     catalog.refresh_icons(settings)
 
 
-def cmd_render(settings: Settings, argv: list[str]) -> None:
-    """Stage 4 — refresh the generated blocks in README.md. Always idempotent."""
-    catalog.render_readme(settings)
-
-
 def cmd_mirror(settings: Settings, argv: list[str]) -> None:
-    """Stage 5 — probe the proxy candidates, then write the CN view.
+    """Stage 4 — probe the proxy candidates, then write the CN view.
 
     A proxy that answers now may be dead in six hours, so the published file
     names the one that answered during this run rather than a fixed host. When
@@ -104,7 +98,7 @@ def cmd_mirror(settings: Settings, argv: list[str]) -> None:
 
 
 def cmd_site(settings: Settings, argv: list[str]) -> None:
-    """Stage 6 — package `_site/` for Pages: the browse page, catalogues and icons."""
+    """Stage 5 — package `_site/` for Pages: the browse page, catalogues and icons."""
     settings.site_dir.mkdir(exist_ok=True)
     (settings.site_dir / "index.html").write_text(catalog.page_html(), encoding="utf-8")
     (settings.site_dir / "payloads.json").write_bytes(settings.catalogue_file.read_bytes())
@@ -120,7 +114,7 @@ def cmd_site(settings: Settings, argv: list[str]) -> None:
 
 
 def cmd_check(settings: Settings, argv: list[str]) -> None:
-    """One-command local self-test: unit tests, then build + render.
+    """One-command local self-test: unit tests, then a cached build.
 
     One networked `build` seeds build/releases.json; after that build
     reuses the cache. On a fresh clone check runs that networked build
@@ -135,7 +129,6 @@ def cmd_check(settings: Settings, argv: list[str]) -> None:
     stages = [
         ("unit tests", [sys.executable, "-m", "unittest", "discover", "-s", "tests"]),
         ("build --offline", [sys.executable, "scripts/atlas.py", "build", "--offline"]),
-        ("render", [sys.executable, "scripts/atlas.py", "render"]),
     ]
     failed = []
     for name, stage_argv in stages:
@@ -148,8 +141,7 @@ def cmd_check(settings: Settings, argv: list[str]) -> None:
 
 
 COMMANDS = {"collect": cmd_collect, "build": cmd_build, "icons": cmd_icons,
-            "render": cmd_render, "mirror": cmd_mirror, "site": cmd_site,
-            "check": cmd_check}
+            "mirror": cmd_mirror, "site": cmd_site, "check": cmd_check}
 
 
 def main(argv: list[str]) -> None:

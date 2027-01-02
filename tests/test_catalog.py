@@ -2,8 +2,8 @@
 
 One test file mirrors one production module: the classes below are ordered like
 the sections of scripts/catalog.py — identity, harvest, the sources contract,
-merging, collect, releases, build, failure paths, render, site packaging, the
-CLI, and the end-to-end pipeline.
+merging, collect, releases, build, failure paths, site packaging, and the
+end-to-end pipeline.
 """
 
 import base64
@@ -11,7 +11,6 @@ import contextlib
 import hashlib
 import io
 import json
-import subprocess
 import sys
 import unittest
 import urllib.error
@@ -28,8 +27,8 @@ from catalog import (Settings, assign_filenames, assign_ids, build, canonical,
                      collect, checksum_of, derive_category,
                      digest_from_checksum_assets, format_last_update, harvest,
                      source_layers, normalize_repo_url, parse_repo_url, read_mirror,
-                     read_manual, render_readme, slots, slugify, payload_table,
-                     version_of, write_cn_catalogue, write_readme)
+                     read_manual, slots, slugify,
+                     version_of, write_cn_catalogue)
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -70,7 +69,7 @@ def fact(repo: str, name: str = "Tool", asset: str = "tool.elf",
 
 
 def payload(description="d", version="v1", category="Utilities & Tools") -> dict:
-    """A published record, as render sees it."""
+    """A published record, as build produces it."""
     return {"source": "https://github.com/a/tool", "version": version,
             "category": category, "description": description,
             "last_update": "2026-10-22T04:55:47+08:00"}
@@ -1148,31 +1147,6 @@ class Icons(unittest.TestCase):
         self.assertEqual(report["with_icon"], 3)
         self.assertEqual(report["total"], 4)
 
-    def test_stats_line_includes_icon_coverage(self):
-        doc = {"name": "atlas", "payloads": [
-            {"id": "a", "source": self.REPO_ONE, "category": "Games", "icon_key": "k1"},
-            {"id": "b", "source": self.REPO_TWO, "category": "Games"},
-        ]}
-        line = catalog.stats_line(doc["payloads"], {"k1": self.URI_A})
-        self.assertIn("2 records", line)
-        self.assertIn("1/2 payloads (50.0%)", line)
-        self.assertIn("1 distinct", line)
-
-    def test_render_readme_writes_coverage_into_stats_block(self):
-        with TemporaryDirectory() as tmp:
-            settings = Settings(root=Path(tmp))
-            readme = settings.readme_file
-            readme.write_text("<!-- STATS_START -->\n<!-- STATS_END -->\n"
-                              "<!-- PAYLOADS_START -->\n<!-- PAYLOADS_END -->\n", encoding="utf-8")
-            settings.catalogue_file.write_text(json.dumps({"name": "atlas", "payloads": [
-                {"id": "a", "source": self.REPO_ONE, "category": "Games", "icon_key": "k1"},
-                {"id": "b", "source": self.REPO_TWO, "category": "Games"},
-            ]}), encoding="utf-8")
-            settings.icons_file.write_text(json.dumps({"icons": {"k1": self.URI_A}}), encoding="utf-8")
-            catalog.render_readme(settings)
-            text = readme.read_text(encoding="utf-8")
-            self.assertIn("1/2 payloads (50.0%)", text)
-
     def test_refresh_icons_writes_catalog_and_is_idempotent(self):
         with TemporaryDirectory() as tmp:
             settings = Settings(root=Path(tmp))
@@ -1195,41 +1169,6 @@ class Icons(unittest.TestCase):
             _, printed_again = quiet(lambda: catalog.refresh_icons(settings, fetch))
             self.assertIn("unchanged", printed_again)
             self.assertEqual(settings.icons_file.read_text(encoding="utf-8"), icons_text)
-
-
-# ─── render ──────────────────────────────────────────────────────────
-
-class Table(unittest.TestCase):
-    def test_pipes_are_escaped_so_columns_survive(self):
-        row = payload_table([payload(description="manager | browser based")]).splitlines()[-1]
-        self.assertEqual(row.count(" | "), 4)  # 5 columns → 4 inner separators
-        self.assertIn(r"manager \| browser based", row)
-
-    def test_long_descriptions_are_truncated_with_ellipsis(self):
-        row = payload_table([payload(description="x" * 200)]).splitlines()[-1]
-        self.assertIn("…", row.split(" | ")[3])  # ellipsis lands in the description column
-        self.assertLessEqual(len(row), 400)
-
-    def test_empty_version_renders_dash(self):
-        self.assertIn("—", payload_table([payload(version="")]))
-
-
-class Write(unittest.TestCase):
-    def test_second_write_changes_nothing(self):
-        with TemporaryDirectory() as tmp:
-            readme = Path(tmp) / "README.md"
-            readme.write_text("<!-- STATS_START -->\n<!-- STATS_END -->\n"
-                              "<!-- PAYLOADS_START -->\n<!-- PAYLOADS_END -->\n",
-                              encoding="utf-8")
-            settings = Settings(root=Path(tmp))
-            self.assertTrue(write_readme(settings, [payload()]))
-            self.assertFalse(write_readme(settings, [payload()]))
-
-    def test_missing_markers_is_an_error_not_a_silent_skip(self):
-        with TemporaryDirectory() as tmp:
-            (Path(tmp) / "README.md").write_text("no markers here", encoding="utf-8")
-            with self.assertRaises(SystemExit):
-                write_readme(Settings(root=Path(tmp)), [payload()])
 
 
 # ─── site packaging (pure functions) ─────────────────────────────────
@@ -1472,16 +1411,6 @@ class CnProxyView(unittest.TestCase):
             write_cn_catalogue(settings, "https://p/")
             self.assertIn("(CN proxy)",
                           settings.cn_catalogue_file.read_text(encoding="utf-8"))
-
-
-# ─── CLI ─────────────────────────────────────────────────────────────
-
-class CliEndToEnd(unittest.TestCase):
-    def test_render_via_the_documented_cli(self):
-        result = subprocess.run(
-            [sys.executable, str(ROOT / "scripts" / "atlas.py"), "render"],
-            cwd=ROOT, capture_output=True, text=True)
-        self.assertEqual(result.returncode, 0, result.stderr)
 
 
 # ─── end to end ──────────────────────────────────────────────────────

@@ -87,7 +87,7 @@ jobs:
                 }
                 const inCatalog = p => p.startsWith('sources/manual/');
                 const generated = p =>
-                  ['payloads.json', 'payloads-cn.json', 'README.md'].includes(p) ||
+                  ['payloads.json', 'payloads-cn.json'].includes(p) ||
                   p.startsWith('sources/mirror/') ||
                   p.startsWith('_site/') ||
                   p.startsWith('build/');
