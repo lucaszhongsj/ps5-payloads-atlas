@@ -1179,6 +1179,7 @@ class SitePackaging(unittest.TestCase):
         self.assertIn("<!DOCTYPE html>", page)
         self.assertIn("<title>PS5 Payloads Atlas</title>", page)
         self.assertIn('rel="icon" type="image/svg+xml" href="icon.svg"', page)
+        self.assertIn('<script type="module" src="atlas3d.js"></script>', page)
         for expected in ('href="payloads.json"', 'href="payloads-cn.json"',
                          "fetch('payloads.json')", "fetch('icons.json')", 'id="search"',
                          'id="filters"',

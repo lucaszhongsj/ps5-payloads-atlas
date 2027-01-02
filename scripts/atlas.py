@@ -101,13 +101,17 @@ def cmd_site(settings: Settings, argv: list[str]) -> None:
     """Stage 5 — package `_site/` for Pages: the browse page, catalogues and icons."""
     settings.site_dir.mkdir(exist_ok=True)
     (settings.site_dir / "index.html").write_text(catalog.page_html(), encoding="utf-8")
-    icon = settings.root / "docs" / "icon.svg"
-    if icon.exists():
-        (settings.site_dir / "icon.svg").write_bytes(icon.read_bytes())
+    docs_dir = settings.root / "docs"
+    assets = ("icon.svg", "atlas3d.js", "three.module.min.js")
+    for name in assets:
+        src = docs_dir / name
+        if src.exists():
+            (settings.site_dir / name).write_bytes(src.read_bytes())
     (settings.site_dir / "payloads.json").write_bytes(settings.catalogue_file.read_bytes())
     packed = f"index.html + {settings.catalogue_file.name}"
-    if icon.exists():
-        packed += " + icon.svg"
+    for name in assets:
+        if (docs_dir / name).exists():
+            packed += f" + {name}"
     if settings.cn_catalogue_file.exists():
         (settings.site_dir / settings.cn_catalogue_file.name).write_bytes(
             settings.cn_catalogue_file.read_bytes())

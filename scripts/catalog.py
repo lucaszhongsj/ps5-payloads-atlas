@@ -1912,17 +1912,19 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: -
   border-bottom: 1px solid var(--hairline);
 }
 .nav-inner {
-  max-width: 1024px; margin: 0 auto; height: 52px; padding: 0 24px;
+  max-width: 1024px; margin: 0 auto; height: 52px; padding: 0 clamp(5px, 2.2vw, 24px);
   display: flex; align-items: center; justify-content: space-between;
 }
-.nav-brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 15px; color: var(--ink); letter-spacing: -0.01em; }
+.nav-brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: clamp(11px, calc(1vw + 8px), 15px); color: var(--ink); letter-spacing: -0.01em; white-space: nowrap; }
 .nav-brand:hover { text-decoration: none; opacity: .8; }
 .brand-mark { display: inline-grid; place-items: center; width: 22px; height: 22px; flex: 0 0 auto; }
-.brand-mark svg { width: 22px; height: 22px; display: block; }
-.nav-links { display: flex; align-items: center; gap: 26px; font-size: 12px; letter-spacing: -0.01em; }
+.brand-mark img { width: 22px; height: 22px; display: block; }
+.nav-links { display: flex; align-items: center; gap: clamp(5px, 2vw, 26px); font-size: clamp(10px, calc(1.2vw + 6.8px), 12px); letter-spacing: -0.01em; white-space: nowrap; }
 .nav-links a { color: var(--ink); opacity: .85; }
 .nav-links a:hover { opacity: 1; color: var(--link); text-decoration: none; }
-.theme-toggle { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 28px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; }
+.nav-suggest { display: inline-flex; align-items: center; gap: clamp(3px, calc(0.4vw + 2px), 5px); }
+.nav-suggest svg { width: clamp(12px, calc(0.5vw + 8.5px), 14px); height: clamp(12px, calc(0.5vw + 8.5px), 14px); flex: 0 0 auto; }
+.theme-toggle { position: relative; display: inline-flex; align-items: center; justify-content: center; width: clamp(26px, 8vw, 34px); height: 28px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; }
 .theme-toggle:hover { color: var(--link); background: var(--chip-bg); }
 .theme-toggle > svg { width: 15px; height: 15px; display: none; }
 html:not([data-theme]) .theme-toggle > .icon-auto,
@@ -1937,8 +1939,8 @@ html:not([data-theme]) .theme-badge { display: inline-flex; }
 @media (prefers-color-scheme: light) {
   :root:not([data-theme]) .theme-badge .icon-sun { display: block; }
 }
-.nav-cta { display: inline-flex; align-items: center; gap: 6px; background: var(--accent); color: #fff !important; padding: 5px 12px; border-radius: 980px; font-weight: 500; }
-.nav-cta svg { width: 14px; height: 14px; }
+.nav-cta { display: inline-flex; align-items: center; gap: clamp(3px, calc(0.4vw + 1.5px), 6px); background: var(--accent); color: #fff !important; padding: clamp(4px, calc(0.4vw + 2.5px), 5px) clamp(6px, calc(1vw + 2.8px), 12px); border-radius: 10px; font-weight: 500; }
+.nav-cta svg { width: clamp(12px, calc(0.5vw + 8.5px), 14px); height: clamp(12px, calc(0.5vw + 8.5px), 14px); }
 .nav-cta:hover { background: var(--accent-hover); }
 
 .hero {
@@ -1948,9 +1950,6 @@ html:not([data-theme]) .theme-badge { display: inline-flex; }
 .hero .eyebrow {
   display: inline-flex; align-items: center; gap: 8px;
   margin: 0 0 16px; font-size: 13px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--accent);
-}
-.hero .eyebrow::before {
-  content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent);
 }
 .hero h1 {
   margin: 0 auto 14px; max-width: 920px;
@@ -1965,15 +1964,17 @@ html:not([data-theme]) .theme-badge { display: inline-flex; }
 .hero-meta .hero-stat { display: inline-flex; align-items: baseline; gap: 4px; white-space: nowrap; }
 .hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 22px; margin-top: 24px; }
 .hero-browse { display: inline-flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 500; color: var(--link); }
-.hero-browse svg { width: 14px; height: 14px; animation: arrow-nudge 2.4s ease-in-out infinite; }
+.hero-browse svg { width: 14px; height: 14px; animation: arrow-nudge 2s ease-in-out infinite; }
 .hero-browse:hover { text-decoration: none; }
 @keyframes arrow-nudge {
-  0%, 60%, 100% { transform: translateY(0); }
-  72% { transform: translateY(3px); }
-  84% { transform: translateY(1px); }
+  0%, 4% { transform: translateY(0); }
+  10% { transform: translateY(4px); }
+  16% { transform: translateY(0); }
+  22% { transform: translateY(4px); }
+  28%, 100% { transform: translateY(0); }
 }
 
-.sources-band { background: linear-gradient(180deg, var(--surface) 0%, var(--surface-deep) 100%); padding: 64px 24px; border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); }
+.sources-band { background: linear-gradient(180deg, var(--surface) 0%, var(--surface-deep) 100%); padding: 64px 24px; }
 .band-inner { max-width: 860px; margin: 0 auto; }
 .band-head { text-align: center; margin-bottom: 30px; }
 .band-head h2 { margin: 0; font-size: clamp(28px, 3.8vw, 44px); line-height: 1.1; letter-spacing: -0.025em; font-weight: 700; }
@@ -2000,7 +2001,7 @@ html:not([data-theme]) .theme-badge { display: inline-flex; }
 }
 .url-pill code { font-size: 13px; line-height: 1.45; overflow-wrap: anywhere; color: var(--ink); }
 .icon-btn {
-  flex: 0 0 auto; width: 36px; height: 36px; border-radius: 980px; border: 0; cursor: pointer;
+  flex: 0 0 auto; width: 36px; height: 36px; border-radius: 8px; border: 0; cursor: pointer;
   background: var(--chip-bg); color: var(--ink); display: grid; place-items: center;
   transition: transform 120ms ease, background-color 200ms ease;
 }
@@ -2016,7 +2017,7 @@ html:not([data-theme]) .theme-badge { display: inline-flex; }
 .btn-blue:hover { background: var(--accent-hover); text-decoration: none; color: #fff; }
 .btn-blue:active { transform: scale(.98); }
 .btn-outline {
-  display: inline-flex; align-items: center; gap: 6px; border-radius: 980px; padding: 8px 16px; font-size: 14px; font-weight: 500;
+  display: inline-flex; align-items: center; gap: 6px; border-radius: 10px; padding: 8px 16px; font-size: 14px; font-weight: 500;
   text-decoration: none; color: var(--link); box-shadow: inset 0 0 0 1px rgba(0, 113, 227, .35);
 }
 .btn-outline:hover { background: rgba(0, 113, 227, .06); text-decoration: none; }
@@ -2035,11 +2036,13 @@ html:not([data-theme]) .theme-badge { display: inline-flex; }
 .cat-head .count { color: var(--muted); font-size: 14px; }
 .cat-head .count strong { color: var(--ink); font-weight: 600; }
 .cat-head .freshness { width: 100%; margin-top: -4px; font-size: 13px; color: var(--muted); }
+.cat-head .freshness strong { color: var(--ink); font-weight: 600; }
+#top, #how-to-use, #catalogue { scroll-margin-top: 53px; }
 
 .search-bar { position: relative; margin-bottom: 16px; }
 .search-bar svg { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; color: var(--muted); pointer-events: none; }
 #search {
-  width: 100%; height: 44px; border: 0; border-radius: 980px; background: var(--surface);
+  width: 100%; height: 44px; border: 0; border-radius: 12px; background: var(--surface);
   padding: 0 44px 0 40px; font-size: 15px; outline: none;
   transition: box-shadow 180ms ease;
 }
@@ -2047,8 +2050,8 @@ html:not([data-theme]) .theme-badge { display: inline-flex; }
 #search:focus { box-shadow: 0 0 0 4px rgba(0, 113, 227, .24); }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
 .chip {
-  border: 0; border-radius: 980px; background: var(--surface); padding: 5px 11px;
-  font-size: 12.5px; font-weight: 500; color: var(--ink); cursor: pointer;
+  border: 0; border-radius: 9px; background: var(--surface); padding: 5px 11px;
+  font-size: 13px; font-weight: 500; color: var(--ink); cursor: pointer;
   transition: background-color 180ms ease, color 180ms ease, transform 120ms ease;
 }
 .chip:hover { background: var(--chip-bg); }
@@ -2057,7 +2060,7 @@ html:not([data-theme]) .theme-badge { display: inline-flex; }
 .chip span { opacity: .65; margin-left: 3px; font-size: 11px; }
 
 .list {
-  background: var(--surface); border-radius: 20px; overflow: hidden;
+  background: var(--surface); border-radius: 16px; overflow: hidden;
   padding: 0 4px;
   box-shadow: 0 24px 48px -30px rgba(0, 0, 0, .24);
 }
@@ -2113,18 +2116,14 @@ html:not([data-theme]) .theme-badge { display: inline-flex; }
 .expand-actions .btn-blue { padding: 6px 14px; font-size: 13px; }
 .expand-actions .btn-outline { padding: 5px 13px; font-size: 13px; }
 
-.state { text-align: center; color: var(--muted); padding: 40px 20px; font-size: 15px; background: var(--surface); border-radius: 20px; }
+.state { text-align: center; color: var(--muted); padding: 40px 20px; font-size: 15px; background: var(--surface); border-radius: 16px; }
 [hidden] { display: none !important; }
 
-.foot { background: linear-gradient(180deg, var(--surface) 0%, var(--surface-deep) 100%); border-top: 1px solid var(--hairline); padding: 24px 24px 32px; font-size: 12px; color: var(--muted); }
+.foot { background: linear-gradient(180deg, var(--surface) 0%, var(--surface-deep) 100%); padding: 14px 24px 16px; font-size: 12px; color: var(--muted); }
 .foot-inner { max-width: 1024px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
 .foot a { color: var(--ink); opacity: .75; }
 
 @media (max-width: 760px) {
-  .nav-inner { padding: 0 12px; }
-  .nav-brand { font-size: 14px; }
-  .nav-links { gap: 10px; }
-  .nav-cta { padding: 5px 10px; }
   .brand-mark { display: none; }
   .hero { padding: 48px 16px 44px; }
   .hero h1 { font-size: clamp(34px, 10.2vw, 42px); }
@@ -2159,16 +2158,49 @@ html:not([data-theme]) .theme-badge { display: inline-flex; }
   .expand-val { word-break: break-all; }
   .expand-actions .btn-blue, .expand-actions .btn-outline { width: auto; }
 }
-@media (max-width: 400px) {
-  .nav-brand { font-size: 13px; }
-  .nav-links { gap: 8px; font-size: 11px; }
-  .nav-cta { padding: 4px 8px; gap: 4px; }
-  .nav-cta svg { width: 12px; height: 12px; }
-  .theme-toggle { width: 30px; }
-}
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
+#top.hero { padding: 58px 24px 58px; }
+.hero-grid { max-width: 1060px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.04fr) minmax(0, .96fr); gap: 28px; align-items: center; text-align: left; }
+.hero-copy { text-align: left; }
+.hero-copy .eyebrow { margin: 0 0 18px; }
+.hero-copy h1 { margin: 0 0 18px; max-width: none; font-size: clamp(44px, 5.4vw, 68px); text-align: left; }
+.hero-copy .sub { margin: 0 0 22px; max-width: 520px; text-align: left; }
+.hero-copy .hero-meta { justify-content: flex-start; }
+.hero-copy .hero-actions { justify-content: flex-start; }
+.hero-visual { position: relative; height: 430px; min-width: 0; }
+.hero-visual::before { content: ""; position: absolute; inset: 8% 4%; background: radial-gradient(closest-side, rgba(0, 113, 227, .13), transparent 72%); pointer-events: none; }
+.hero-visual::after { content: ""; position: absolute; left: 24%; right: 24%; bottom: 6%; height: 30px; background: radial-gradient(ellipse at center, rgba(0, 0, 0, .22), transparent 70%); filter: blur(5px); pointer-events: none; }
+.hero-visual canvas { position: relative; z-index: 1; display: block; width: 100%; height: 100%; }
+@media (max-width: 820px) {
+  #top.hero { padding: 40px 16px 36px; }
+  .hero-grid { grid-template-columns: 1fr; gap: 10px; text-align: center; }
+  .hero-copy { text-align: center; }
+  .hero-copy h1, .hero-copy .sub { text-align: center; margin-left: auto; margin-right: auto; }
+  .hero-copy .hero-meta, .hero-copy .hero-actions { justify-content: center; }
+  .hero-visual { height: 240px; }
+}
+
+.logo-ghost { position: absolute; left: 50%; top: 50%; width: 148px; height: 148px; margin: -74px 0 0 -74px; z-index: 2; pointer-events: none; filter: drop-shadow(0 16px 26px rgba(0, 0, 0, .22)); will-change: opacity; }
+html[data-theme="dark"] .hero-visual::after { background: radial-gradient(ellipse at center, rgba(41, 151, 255, .22), transparent 70%); }
+html[data-theme="dark"] .logo-ghost { filter: drop-shadow(0 16px 28px rgba(41, 151, 255, .24)); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .hero-visual::after { background: radial-gradient(ellipse at center, rgba(41, 151, 255, .22), transparent 70%); }
+  :root:not([data-theme="light"]) .logo-ghost { filter: drop-shadow(0 16px 28px rgba(41, 151, 255, .24)); }
+}
+.hero-visual canvas { opacity: 0; }
+.pin-card { position: absolute; left: 0; top: 0; z-index: 3; display: flex; align-items: center; gap: 10px; padding: 8px 14px 8px 8px; border-radius: 14px; background: var(--surface-raised); border: 1px solid var(--hairline); box-shadow: 0 12px 30px -10px rgba(0, 0, 0, .32), 0 2px 6px rgba(0, 0, 0, .08); color: var(--ink); opacity: 0; transform: translate(-50%, calc(-100% - 18px)) scale(.76); transform-origin: 50% 100%; transition: opacity 140ms ease, transform 300ms cubic-bezier(.34, 1.45, .64, 1); pointer-events: none; white-space: nowrap; }
+.pin-card::after { content: ""; position: absolute; left: 50%; bottom: -6px; width: 11px; height: 11px; background: var(--surface-raised); border-right: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); transform: translateX(-50%) rotate(45deg); border-bottom-right-radius: 2px; }
+.pin-card.visible { opacity: 1; transform: translate(-50%, calc(-100% - 18px)) scale(1); }
+.pin-card.below { transform: translate(-50%, 18px) scale(.76); transform-origin: 50% 0; }
+.pin-card.below.visible { transform: translate(-50%, 18px) scale(1); }
+.pin-card.below::after { bottom: auto; top: -6px; border: 0; border-left: 1px solid var(--hairline); border-top: 1px solid var(--hairline); border-radius: 0; border-top-left-radius: 2px; }
+.pin-icon { width: 34px; height: 34px; border-radius: 9px; overflow: hidden; background: var(--surface); flex: 0 0 auto; display: block; }
+.pin-icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pin-text { display: flex; flex-direction: column; gap: 1px; text-align: left; }
+.pin-name { font-size: 13px; font-weight: 600; letter-spacing: -.01em; line-height: 1.25; }
+.pin-meta { font-size: 11px; color: var(--muted); line-height: 1.25; }
 </style>
 <script>
 (function() {
@@ -2177,14 +2209,16 @@ html:not([data-theme]) .theme-badge { display: inline-flex; }
     if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
   } catch (_) {}
 })();
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+if (location.hash) history.replaceState(null, '', location.pathname + location.search);
 </script>
 </head>
 <body>
 <nav class="nav" aria-label="Primary">
   <div class="nav-inner">
-    <a class="nav-brand" href="#top"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><defs><linearGradient id="bm-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3aa8ff"/><stop offset="1" stop-color="#0058d6"/></linearGradient></defs><rect width="24" height="24" rx="7" fill="url(#bm-g)"/><path d="M4.4 6.7 L9.6 5 L9.6 18 L4.4 19.7 Z" fill="#fff"/><path d="M9.6 5 L14.4 6.6 L14.4 19.6 L9.6 18 Z" fill="#fff" opacity=".74"/><path d="M14.4 6.6 L19.6 4.9 L19.6 17.9 L14.4 19.6 Z" fill="#fff" opacity=".9"/><path d="M9.6 5 V18" stroke="rgba(0,40,100,.34)" stroke-width=".5"/><path d="M14.4 6.6 V19.6" stroke="rgba(0,40,100,.26)" stroke-width=".5"/></svg></span>PS5 Payloads Atlas</a>
+    <a class="nav-brand" href="#top"><span class="brand-mark" aria-hidden="true"><img src="icon.svg" alt=""></span>PS5 Payloads Atlas</a>
     <div class="nav-links">
-      <a href="https://github.com/lucaszhongsj/ps5-payloads-atlas/issues/new?template=add-repo.yml">Suggest a repo</a>
+      <a class="nav-suggest" href="https://github.com/lucaszhongsj/ps5-payloads-atlas/issues/new?template=add-repo.yml"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Suggest a repo</a>
       <a class="nav-cta" href="https://github.com/lucaszhongsj/ps5-payloads-atlas"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.04 11.04 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.73.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>GitHub</a>
       <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Color theme" title="Color theme">
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
@@ -2200,13 +2234,22 @@ html:not([data-theme]) .theme-badge { display: inline-flex; }
 </nav>
 
 <header class="hero" id="top">
-  <p class="eyebrow">PS5 Jailbreak Community</p>
-  <h1>PS5 Payloads Atlas</h1>
-  <p class="sub">One link. Every PS5 payload. Straight from their authors.</p>
-  <div class="hero-meta" id="hero-meta">Loading catalogue…</div>
-  <div class="hero-actions">
-    <a class="btn-blue" href="#how-to-use">How to use</a>
-    <a class="hero-browse" href="#catalogue">Browse the catalogue <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></a>
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">PS5 Jailbreak Community</p>
+      <h1>PS5<br>Payloads<br>Atlas</h1>
+      <p class="sub">One link. Every PS5 payload. Straight from their authors.</p>
+      <div class="hero-meta" id="hero-meta">Loading catalogue…</div>
+      <div class="hero-actions">
+        <a class="btn-blue" href="#how-to-use">How to use</a>
+        <a class="hero-browse" href="#catalogue">Browse the catalogue <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <img class="logo-ghost" src="icon.svg" alt="">
+      <canvas id="atlas3d"></canvas>
+      <div class="pin-card" id="pin-card"><span class="pin-icon"><img id="pin-icon" alt=""></span><span class="pin-text"><span class="pin-name" id="pin-name"></span><span class="pin-meta" id="pin-meta"></span></span></div>
+    </div>
   </div>
 </header>
 
@@ -2483,6 +2526,15 @@ function renderRows() {
   rowsEl.append(frag);
 }
 
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+  link.addEventListener('click', e => {
+    const id = link.getAttribute('href').slice(1);
+    const target = id && document.getElementById(id);
+    if (!target) return;
+    e.preventDefault();
+    target.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+  });
+});
 document.querySelectorAll('.seg-btn').forEach(btn => {
   btn.addEventListener('click', () => {
     const tab = btn.getAttribute('data-tab');
@@ -2553,13 +2605,14 @@ async function init() {
   updatedStat.append(document.createTextNode('updated '), el('strong', '', rel || 'recently'), document.createTextNode(rel === 'just now' ? '' : ' ago'));
   if (stamp && !isNaN(stamp.getTime())) updatedStat.title = formatUpdated(stamp.toISOString());
   hm.append(countStat, document.createTextNode(' · '), catStat, document.createTextNode(' · '), updatedStat);
-  document.getElementById('freshness').textContent = 'Catalogue updated ' + formatUpdated(lastModified);
+  document.getElementById('freshness').replaceChildren(document.createTextNode('Catalogue updated '), el('strong', '', formatUpdated(lastModified)));
   renderFilters();
   renderSort();
   renderRows();
 }
 init();
 </script>
+<script type="module" src="atlas3d.js"></script>
 </body>
 </html>
 """

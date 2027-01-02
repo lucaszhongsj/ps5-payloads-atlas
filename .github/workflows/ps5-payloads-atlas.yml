@@ -17,6 +17,9 @@ on:
     paths:
       - 'sources/manual/**'
       - 'scripts/**'
+      - 'docs/icon.svg'
+      - 'docs/atlas3d.js'
+      - 'docs/three.module.min.js'
   workflow_dispatch:
 
 permissions:
