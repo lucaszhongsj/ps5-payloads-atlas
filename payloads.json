@@ -495,14 +495,14 @@
       "id": "guardian-ps5",
       "name": "Guardian-PS5",
       "filename": "guardian.elf",
-      "url": "https://github.com/p1c4ss0/Guardian-PS5/releases/download/v2.2.2/Guardian.elf",
+      "url": "https://github.com/p1c4ss0/Guardian-PS5/releases/download/v2.3.0/Guardian.elf",
       "source": "https://github.com/p1c4ss0/guardian-ps5",
       "author": "p1c4ss0",
       "description": "On-console PS5 family dashboard with daily playtime limits, game approvals and optional suspension.",
-      "version": "v2.2.2",
+      "version": "v2.3.0",
       "category": "Utilities & Tools",
-      "checksum": "b1f16e4550ca89a81498062f01ab8b97ca2e8655c312e684cd6e94291b912889",
-      "last_update": "2027-01-01T01:15:16+08:00",
+      "checksum": "52541a1283f9493be096a115e079d6645bfe4d42f3d57120bc51a99f97c2263c",
+      "last_update": "2027-01-02T14:47:35+08:00",
       "icon_key": "764732094cc6563aac9693a842dc907f591e007a78ad85bca4b886d72755e49d"
     },
     {
