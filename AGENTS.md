@@ -16,7 +16,7 @@ CI and humans both write main, so a rejected push is normal. Run the fixed loop 
 
 ## Commit messages
 
-Write every commit message in English, never in Chinese — the title and the body alike. Use the `type(scope): summary` form with `type` limited to `feat`, `fix`, `refactor`, `docs`, `test`, `build` or `chore`. Keep the message readable and free of any AI-assistance or co-author trailers.
+Write every commit message in English — the title and the body alike. Use the `type(scope): summary` form with `type` limited to `feat`, `fix`, `refactor`, `docs`, `test`, `build` or `chore`. Keep the message readable and free of any AI-assistance or co-author trailers.
 
 ## Local check
 
