@@ -1178,7 +1178,8 @@ class SitePackaging(unittest.TestCase):
         page = catalog.page_html()
         self.assertIn("<!DOCTYPE html>", page)
         self.assertIn("<title>PS5 Payloads Atlas</title>", page)
-        for expected in ('href="payloads.json"', 'href="payloads-cn.json"', 'href="icons.json"',
+        self.assertIn('rel="icon" type="image/svg+xml" href="icon.svg"', page)
+        for expected in ('href="payloads.json"', 'href="payloads-cn.json"',
                          "fetch('payloads.json')", "fetch('icons.json')", 'id="search"',
                          'id="filters"',
                          'data-copy="https://lucaszhongsj.github.io/ps5-payloads-atlas/payloads.json"',

@@ -1830,34 +1830,57 @@ PAGE_TEMPLATE = r"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
 <title>PS5 Payloads Atlas</title>
 <style>
 :root {
   --bg: #ffffff;
-  --surface: #f5f5f7;
+  --surface: #eef0f4;
+  --surface-deep: #e6e9ef;
   --surface-raised: #ffffff;
+  --hero-glow: rgba(0, 0, 0, .10);
   --ink: #1d1d1f;
   --muted: #626267;
   --hairline: rgba(0, 0, 0, .1);
   --accent: #0071e3;
   --accent-hover: #0066cc;
   --link: #0066cc;
-  --nav-bg: rgba(251, 251, 253, .8);
+  --nav-bg: rgba(251, 251, 253, .5);
   --chip-bg: rgba(0, 0, 0, .04);
   --focus: #0071e3;
 }
+html[data-theme="dark"] .nav { box-shadow: inset 0 1px 0 rgba(255, 255, 255, .12), 0 8px 24px rgba(0, 0, 0, .45); }
+html[data-theme="dark"] {
+  --bg: #000000;
+  --surface: #111111;
+  --surface-deep: #0b0b0c;
+  --surface-raised: #1d1d1f;
+  --hero-glow: rgba(255, 255, 255, .10);
+  --ink: #f5f5f7;
+  --muted: #a1a1a6;
+  --hairline: rgba(255, 255, 255, .12);
+  --accent: #0071e3;
+  --accent-hover: #0077ed;
+  --link: #2997ff;
+  --nav-bg: rgba(22, 22, 23, .5);
+  --chip-bg: rgba(255, 255, 255, .1);
+  --focus: #2997ff;
+}
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) .nav { box-shadow: inset 0 1px 0 rgba(255, 255, 255, .12), 0 8px 24px rgba(0, 0, 0, .45); }
+  :root:not([data-theme="light"]) {
     --bg: #000000;
     --surface: #111111;
+    --surface-deep: #0b0b0c;
     --surface-raised: #1d1d1f;
+    --hero-glow: rgba(255, 255, 255, .10);
     --ink: #f5f5f7;
     --muted: #a1a1a6;
     --hairline: rgba(255, 255, 255, .12);
     --accent: #0071e3;
     --accent-hover: #0077ed;
     --link: #2997ff;
-    --nav-bg: rgba(22, 22, 23, .8);
+    --nav-bg: rgba(22, 22, 23, .5);
     --chip-bg: rgba(255, 255, 255, .1);
     --focus: #2997ff;
   }
@@ -1883,19 +1906,37 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: -
 .nav {
   position: sticky; top: 0; z-index: 20;
   background: var(--nav-bg);
-  -webkit-backdrop-filter: saturate(180%) blur(20px);
-  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(16px);
+  backdrop-filter: saturate(180%) blur(16px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .6), 0 8px 24px rgba(0, 0, 0, .08);
   border-bottom: 1px solid var(--hairline);
 }
 .nav-inner {
   max-width: 1024px; margin: 0 auto; height: 52px; padding: 0 24px;
   display: flex; align-items: center; justify-content: space-between;
 }
-.nav-brand { font-weight: 600; font-size: 15px; color: var(--ink); letter-spacing: -0.01em; }
+.nav-brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 15px; color: var(--ink); letter-spacing: -0.01em; }
 .nav-brand:hover { text-decoration: none; opacity: .8; }
+.brand-mark { display: inline-grid; place-items: center; width: 22px; height: 22px; flex: 0 0 auto; }
+.brand-mark svg { width: 22px; height: 22px; display: block; }
 .nav-links { display: flex; align-items: center; gap: 26px; font-size: 12px; letter-spacing: -0.01em; }
 .nav-links a { color: var(--ink); opacity: .85; }
 .nav-links a:hover { opacity: 1; color: var(--link); text-decoration: none; }
+.theme-toggle { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 28px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; }
+.theme-toggle:hover { color: var(--link); background: var(--chip-bg); }
+.theme-toggle > svg { width: 15px; height: 15px; display: none; }
+html:not([data-theme]) .theme-toggle > .icon-auto,
+html[data-theme="light"] .theme-toggle > .icon-sun,
+html[data-theme="dark"] .theme-toggle > .icon-moon { display: block; }
+.theme-badge { position: absolute; right: 2px; bottom: 2px; display: none; align-items: center; justify-content: center; width: 12px; height: 12px; border-radius: 50%; background: var(--surface-raised); color: inherit; border: 1px solid var(--hairline); }
+.theme-badge svg { width: 8px; height: 8px; display: none; }
+html:not([data-theme]) .theme-badge { display: inline-flex; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .theme-badge .icon-moon { display: block; }
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) .theme-badge .icon-sun { display: block; }
+}
 .nav-cta { display: inline-flex; align-items: center; gap: 6px; background: var(--accent); color: #fff !important; padding: 5px 12px; border-radius: 980px; font-weight: 500; }
 .nav-cta svg { width: 14px; height: 14px; }
 .nav-cta:hover { background: var(--accent-hover); }
@@ -2050,16 +2091,20 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: -
 .state { text-align: center; color: var(--muted); padding: 40px 20px; font-size: 15px; background: var(--surface); border-radius: 20px; }
 [hidden] { display: none !important; }
 
-.foot { background: var(--surface); border-top: 1px solid var(--hairline); padding: 24px 24px 32px; font-size: 12px; color: var(--muted); }
+.foot { background: linear-gradient(180deg, var(--surface) 0%, var(--surface-deep) 100%); border-top: 1px solid var(--hairline); padding: 24px 24px 32px; font-size: 12px; color: var(--muted); }
 .foot-inner { max-width: 1024px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
 .foot a { color: var(--ink); opacity: .75; }
 
 @media (max-width: 760px) {
-  .nav-links { gap: 14px; }
-  .nav-links a.hide-sm { display: none; }
-  .hero { padding: 48px 20px 44px; }
-  .sources-band, .catalogue { padding: 48px 18px; }
-  .source-card { padding: 24px 18px 22px; border-radius: 20px; }
+  .nav-inner { padding: 0 12px; }
+  .nav-brand { font-size: 14px; }
+  .nav-links { gap: 10px; }
+  .nav-cta { padding: 5px 10px; }
+  .brand-mark { display: none; }
+  .hero { padding: 48px 16px 44px; }
+  .hero h1 { font-size: clamp(34px, 10.2vw, 42px); }
+  .sources-band, .catalogue { padding: 48px 14px; }
+  .source-card { padding: 0 4px 8px; }
   .url-pill { flex-wrap: wrap; padding: 12px; }
   .url-pill .icon-btn { display: none; }
   .list-head { display: none; }
@@ -2068,18 +2113,42 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: -
   .expand { padding: 0 14px 14px; }
   .expand-actions .btn-blue, .expand-actions .btn-outline { width: auto; }
 }
+@media (max-width: 400px) {
+  .nav-brand { font-size: 13px; }
+  .nav-links { gap: 8px; font-size: 11px; }
+  .nav-cta { padding: 4px 8px; gap: 4px; }
+  .nav-cta svg { width: 12px; height: 12px; }
+  .theme-toggle { width: 30px; }
+}
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
 }
 </style>
+<script>
+(function() {
+  try {
+    const t = localStorage.getItem('theme');
+    if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+  } catch (_) {}
+})();
+</script>
 </head>
 <body>
 <nav class="nav" aria-label="Primary">
   <div class="nav-inner">
-    <a class="nav-brand" href="#top">Payloads Atlas</a>
+    <a class="nav-brand" href="#top"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><defs><linearGradient id="bm-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3aa8ff"/><stop offset="1" stop-color="#0058d6"/></linearGradient></defs><rect width="24" height="24" rx="7" fill="url(#bm-g)"/><path d="M4.4 6.7 L9.6 5 L9.6 18 L4.4 19.7 Z" fill="#fff"/><path d="M9.6 5 L14.4 6.6 L14.4 19.6 L9.6 18 Z" fill="#fff" opacity=".74"/><path d="M14.4 6.6 L19.6 4.9 L19.6 17.9 L14.4 19.6 Z" fill="#fff" opacity=".9"/><path d="M9.6 5 V18" stroke="rgba(0,40,100,.34)" stroke-width=".5"/><path d="M14.4 6.6 V19.6" stroke="rgba(0,40,100,.26)" stroke-width=".5"/></svg></span>PS5 Payloads Atlas</a>
     <div class="nav-links">
       <a href="https://github.com/lucaszhongsj/ps5-payloads-atlas/issues/new?template=add-repo.yml">Suggest a repo</a>
       <a class="nav-cta" href="https://github.com/lucaszhongsj/ps5-payloads-atlas"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.04 11.04 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.73.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>GitHub</a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Color theme" title="Color theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        <span class="theme-badge" aria-hidden="true">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </span>
+      </button>
     </div>
   </div>
 </nav>
@@ -2169,12 +2238,30 @@ code { font-family: ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: -
 
 <footer class="foot">
   <div class="foot-inner">
-    <span>Catalogue data is MIT licensed. Each payload belongs to its author and keeps its upstream license. No binaries are hosted here.</span>
-    <span><a href="https://github.com/lucaszhongsj/ps5-payloads-atlas">GitHub repository</a> · <a href="https://github.com/lucaszhongsj/ps5-payloads-atlas/blob/main/README.md">README</a></span>
+    <span>Catalogue data is MIT licensed. Each payload belongs to its author and keeps its upstream license.</span>
+    <span>© <span id="year"></span> <a href="https://github.com/lucaszhongsj" target="_blank" rel="noopener noreferrer">lucaszhongsj</a></span>
   </div>
 </footer>
 
 <script>
+const themeToggle = document.getElementById('theme-toggle');
+const themeOrder = ['auto', 'dark', 'light'];
+const themeNames = { auto: 'Auto (follow device)', dark: 'Dark', light: 'Light' };
+function applyTheme(choice) {
+  if (choice === 'auto') delete document.documentElement.dataset.theme;
+  else document.documentElement.dataset.theme = choice;
+  try { localStorage.setItem('theme', choice); } catch (_) {}
+  const next = themeNames[themeOrder[(themeOrder.indexOf(choice) + 1) % themeOrder.length]];
+  themeToggle.setAttribute('aria-label', `Theme: ${themeNames[choice]}. Click for ${next}`);
+  themeToggle.title = `Theme: ${themeNames[choice]} — click for ${next}`;
+}
+themeToggle.addEventListener('click', () => {
+  const current = (() => { try { return localStorage.getItem('theme') || 'auto'; } catch (_) { return 'auto'; } })();
+  applyTheme(themeOrder[(themeOrder.indexOf(current) + 1) % themeOrder.length]);
+});
+applyTheme((() => { try { return localStorage.getItem('theme') || 'auto'; } catch (_) { return 'auto'; } })());
+document.getElementById('year').textContent = new Date().getFullYear();
+
 const CATEGORY_ORDER = ['Games', 'System & Jailbreak', 'Loaders', 'Files & Saves', 'Networking & Servers', 'Monitoring & Debugging', 'Utilities & Tools'];
 const state = { payloads: [], icons: {}, query: '', category: 'All', sort: 'last_update', dir: -1, open: new Set() };
 const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text !== undefined) n.textContent = text; return n; };

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="PS5 Payloads Atlas">
+  <defs>
+    <linearGradient id="bm-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3aa8ff"/>
+      <stop offset="1" stop-color="#0058d6"/>
+    </linearGradient>
+  </defs>
+  <rect width="24" height="24" rx="7" fill="url(#bm-g)"/>
+  <path d="M4.4 6.7 L9.6 5 L9.6 18 L4.4 19.7 Z" fill="#fff"/>
+  <path d="M9.6 5 L14.4 6.6 L14.4 19.6 L9.6 18 Z" fill="#fff" opacity=".74"/>
+  <path d="M14.4 6.6 L19.6 4.9 L19.6 17.9 L14.4 19.6 Z" fill="#fff" opacity=".9"/>
+  <path d="M9.6 5 V18" stroke="rgba(0,40,100,.34)" stroke-width=".5"/>
+  <path d="M14.4 6.6 V19.6" stroke="rgba(0,40,100,.26)" stroke-width=".5"/>
+</svg>
