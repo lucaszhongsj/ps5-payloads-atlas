@@ -102,7 +102,7 @@ def cmd_site(settings: Settings, argv: list[str]) -> None:
     settings.site_dir.mkdir(exist_ok=True)
     (settings.site_dir / "index.html").write_text(catalog.page_html(), encoding="utf-8")
     assets = [
-        ("icon.svg", settings.root / "docs" / "icon.svg"),
+        ("icon.svg", settings.root / "site" / "icon.svg"),
         ("atlas3d.js", settings.root / "site" / "atlas3d.js"),
         ("three.module.min.js", settings.root / "site" / "three.module.min.js"),
     ]

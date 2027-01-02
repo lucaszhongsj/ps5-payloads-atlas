@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/icon.svg" width="72" height="72" alt="PS5 Payloads Atlas">
+  <img src="site/icon.svg" width="72" height="72" alt="PS5 Payloads Atlas">
 </p>
 
 <h1 align="center">PS5 Payloads Atlas</h1>

@@ -17,7 +17,6 @@ on:
     paths:
       - 'sources/manual/**'
       - 'scripts/**'
-      - 'docs/icon.svg'
       - 'site/**'
   workflow_dispatch:
 
