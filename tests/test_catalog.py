@@ -1194,6 +1194,44 @@ class SitePackaging(unittest.TestCase):
         self.assertIn("sort: 'last_update', dir: -1", page)
         self.assertIn("renderSort();", page)
 
+    def test_page_template_is_read_from_the_site_file(self):
+        self.assertTrue((catalog.DEFAULT_ROOT / "site" / "page.html").is_file())
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "site").mkdir()
+            (root / "site" / "page.html").write_text("sentinel", encoding="utf-8")
+            with mock.patch.object(catalog, "DEFAULT_ROOT", root):
+                self.assertEqual(catalog.page_html(), "sentinel")
+            (root / "site" / "page.html").unlink()
+            with mock.patch.object(catalog, "DEFAULT_ROOT", root), \
+                    self.assertRaises(FileNotFoundError):
+                catalog.page_html()
+
+    def test_page_assets_exist_in_site_sources(self):
+        site = catalog.DEFAULT_ROOT / "site"
+        page = catalog.page_html()
+        self.assertIn('href="icon.svg"', page)
+        self.assertIn('src="atlas3d.js"', page)
+        self.assertIn("three.module.min.js", (site / "atlas3d.js").read_text(encoding="utf-8"))
+        for name in ("icon.svg", "atlas3d.js", "three.module.min.js"):
+            self.assertTrue((site / name).is_file(), name)
+
+    def test_site_packs_site_assets(self):
+        with TemporaryDirectory() as tmp:
+            settings = Settings(root=Path(tmp))
+            settings.catalogue_file.write_text('{"name": "x", "payloads": []}', encoding="utf-8")
+            (settings.root / "site").mkdir()
+            assets = {
+                "icon.svg": "<svg/>",
+                "atlas3d.js": "import 'three.module.min.js';",
+                "three.module.min.js": "export {};",
+            }
+            for name, body in assets.items():
+                (settings.root / "site" / name).write_text(body, encoding="utf-8")
+            quiet(lambda: atlas.cmd_site(settings, []))
+            for name, body in assets.items():
+                self.assertEqual((settings.site_dir / name).read_text(encoding="utf-8"), body)
+
     def test_site_packs_page_catalogues_and_icons(self):
         with TemporaryDirectory() as tmp:
             settings = Settings(root=Path(tmp))

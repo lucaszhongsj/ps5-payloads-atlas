@@ -1,5 +1,9 @@
 name: ps5-payloads-atlas
 
+# Catalogue pipeline: rebuilds the generated data and commits it. Pages
+# packaging and deployment live in ps5-payloads-atlas-site, which this
+# workflow triggers on successful completion.
+#
 # A one-way pipeline; each step consumes the previous step's product and no
 # work is done twice:
 #   collect  upstream lists → sources/mirror/*.json (writes the sources/mirror/*.json only)
@@ -7,26 +11,27 @@ name: ps5-payloads-atlas
 #   icons    payloads.json → icons.json + icon_key  (fetches repo icons or owner avatars over the network)
 #   mirror   payloads.json → payloads-cn.json (probes a live proxy over the network)
 #   site     payloads.json, payloads-cn.json & icons.json → _site/ → Pages
+#            (performed by ps5-payloads-atlas-site.yml after this run succeeds)
 on:
   schedule:
     - cron: '15 */6 * * *' # every 6 hours. ( 08:15 / 14:15 / 20:15 / 02:15 in UTC+8 )
   # Manual catalogue edits and pipeline improvements land via reviewed pull
-  # requests; a merge to main rebuilds the catalogue immediately. The paths
-  # filter keeps unrelated pushes out.
+  # requests; a merge to main rebuilds the catalogue immediately. Site-only
+  # edits are handled by ps5-payloads-atlas-site.yml.
   push:
+    branches: [main]
     paths:
       - 'sources/manual/**'
       - 'scripts/**'
-      - 'site/**'
+      - '.python-version'
+      - '.github/workflows/ps5-payloads-atlas.yml'
   workflow_dispatch:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
-  group: ps5-payloads-atlas
+  group: ps5-payloads-atlas-catalogue
   # Queue runs instead of killing one mid-flight: a cancelled run may already
   # have pushed, which leaves the next run building on a stale head_sha.
   cancel-in-progress: false
@@ -49,9 +54,10 @@ jobs:
           # Re-runs reuse the original run's head_sha. Resolve main at checkout
           # time so a re-run never starts from a commit main has moved past.
           ref: main
+
       - uses: actions/setup-python@v7
         with:
-          python-version: '3.12'
+          python-version-file: '.python-version'
       - name: Install icon dependencies
         run: python -m pip install --quiet 'Pillow>=10,<12'
       # Keep known slot -> canonical repo mappings across runs so a slot that
@@ -156,30 +162,3 @@ jobs:
           done
           echo "::error::Could not push after 3 attempts"
           exit 1
-
-      # 6) Package + publish. The worktree already holds the pushed content, so the Pages deployment needs no second checkout or runner.
-      - name: Package site
-        run: python scripts/atlas.py site
-
-      - uses: actions/configure-pages@v6
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: _site
-
-  # Deployed from its own job on purpose. The run's artifact list is eventually
-  # consistent, so a lookup in the same job can come back empty right after
-  # upload (actions/deploy-pages#451). A separate job starts seconds later;
-  # more importantly, a failed deploy can be re-run alone, whereas re-running
-  # the build job would upload a second `github-pages` artifact and then fail
-  # with "Multiple artifacts named".
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deploy
-        uses: actions/deploy-pages@v5

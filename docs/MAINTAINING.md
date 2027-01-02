@@ -72,7 +72,9 @@ dictionary order (case-insensitive); the build refuses an unsorted file.
 | `python scripts/atlas.py mirror` | probe the proxy candidates, write `payloads-cn.json` (network) |
 | `python scripts/atlas.py site` | package `_site/` for Pages |
 
-Requires Python 3.11+ (`tomllib`) and an authenticated `gh` CLI for `build`. Tests:
+The repository targets Python 3.12 (see `.python-version`; CI uses the same
+version, which keeps the pinned `Pillow>=10,<12` installable from a wheel) and
+needs an authenticated `gh` CLI for `build`. Tests:
 `python3 -m unittest discover -s tests` (no network).
 
 ## Audit signal

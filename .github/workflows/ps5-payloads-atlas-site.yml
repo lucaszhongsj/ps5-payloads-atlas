@@ -1,0 +1,75 @@
+name: ps5-payloads-atlas-site
+
+# The single Pages packaging and deployment pipeline. Site-only edits run it
+# directly; a successful catalogue rebuild triggers it via workflow_run so the
+# published site picks up the freshly committed payloads. It never fetches
+# upstream lists or releases.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - 'tests/test_catalog.py'
+      - 'tests/test_workflows.py'
+      - '.python-version'
+      - '.github/workflows/ps5-payloads-atlas-site.yml'
+  workflow_run:
+    workflows: ['ps5-payloads-atlas']
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  package:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    concurrency:
+      group: ps5-payloads-atlas-site-package
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # Always package the current main rather than the pushed commit, so
+          # a site run queued behind a catalogue commit deploys its generated
+          # payloads too.
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version-file: '.python-version'
+      - name: Site packaging tests
+        run: python -m unittest tests.test_catalog.SitePackaging
+      - name: Workflow contract tests
+        run: python -m unittest tests.test_workflows
+      - name: Package site
+        run: python scripts/atlas.py site
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  # Deployed from its own job on purpose. The run's artifact list is eventually
+  # consistent, so a lookup in the same job can come back empty right after
+  # upload (actions/deploy-pages#451). A separate job starts seconds later;
+  # more importantly, a failed deploy can be re-run alone, whereas re-running
+  # the package job would upload a second `github-pages` artifact and then fail
+  # with "Multiple artifacts named".
+  deploy:
+    needs: package
+    concurrency:
+      group: ps5-payloads-atlas-site-deploy
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v5
