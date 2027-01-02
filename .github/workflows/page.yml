@@ -1,4 +1,4 @@
-name: ps5-payloads-atlas-site
+name: page
 
 # The single Pages packaging and deployment pipeline. Site-only edits run it
 # directly; a successful catalogue rebuild triggers it via workflow_run so the
@@ -8,13 +8,11 @@ on:
   push:
     branches: [main]
     paths:
-      - 'site/**'
-      - 'tests/test_catalog.py'
-      - 'tests/test_workflows.py'
-      - '.python-version'
-      - '.github/workflows/ps5-payloads-atlas-site.yml'
+      - 'sites/**'
+      - 'scripts/page.py'
+      - '.github/workflows/page.yml'
   workflow_run:
-    workflows: ['ps5-payloads-atlas']
+    workflows: ['atlas']
     types: [completed]
   workflow_dispatch:
 
@@ -27,7 +25,7 @@ jobs:
   package:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     concurrency:
-      group: ps5-payloads-atlas-site-package
+      group: page-package
       cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -42,7 +40,7 @@ jobs:
         with:
           python-version-file: '.python-version'
       - name: Site packaging tests
-        run: python -m unittest tests.test_catalog.SitePackaging
+        run: python -m unittest tests.test_page
       - name: Workflow contract tests
         run: python -m unittest tests.test_workflows
       - name: Package site
@@ -62,7 +60,7 @@ jobs:
   deploy:
     needs: package
     concurrency:
-      group: ps5-payloads-atlas-site-deploy
+      group: page-deploy
       cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 10

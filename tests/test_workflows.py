@@ -3,10 +3,9 @@
 import re
 import unittest
 from pathlib import Path
-
 ROOT = Path(__file__).resolve().parents[1]
-CATALOGUE_WORKFLOW = ROOT / ".github" / "workflows" / "ps5-payloads-atlas.yml"
-SITE_WORKFLOW = ROOT / ".github" / "workflows" / "ps5-payloads-atlas-site.yml"
+CATALOGUE_WORKFLOW = ROOT / ".github" / "workflows" / "atlas.yml"
+SITE_WORKFLOW = ROOT / ".github" / "workflows" / "page.yml"
 
 
 def read_workflow(path):
@@ -93,19 +92,24 @@ class WorkflowContracts(unittest.TestCase):
     def test_catalogue_workflow_owns_only_catalogue_inputs(self):
         self.assertIn("  push:\n    branches: [main]\n    paths:\n", self.catalogue)
         paths = push_paths(self.catalogue)
-        for expected in ("sources/manual/**", "scripts/**", ".python-version",
-                         ".github/workflows/ps5-payloads-atlas.yml"):
+        for expected in ("sources/manual/**", "scripts/atlas.py", "scripts/catalog/**",
+                         "tests/**", ".python-version", ".github/workflows/atlas.yml"):
             self.assertIn(expected, paths)
-        self.assertNotIn("site/**", paths)
+        self.assertNotIn("sites/**", paths)
+        self.assertNotIn("scripts/page.py", paths)
+        self.assertNotIn("scripts/**", paths)
 
     def test_site_workflow_triggers_on_site_edits_and_catalogue_completion(self):
         self.assertIn("  push:\n    branches: [main]\n    paths:\n", self.site)
         paths = push_paths(self.site)
-        for expected in ("site/**", "tests/test_catalog.py", "tests/test_workflows.py",
-                         ".python-version", ".github/workflows/ps5-payloads-atlas-site.yml"):
+        for expected in ("sites/**", "scripts/page.py", ".github/workflows/page.yml"):
             self.assertIn(expected, paths)
         self.assertNotIn("sources/manual/**", paths)
         self.assertNotIn("scripts/**", paths)
+        self.assertNotIn(".python-version", paths)
+        # Every push path belongs to one workflow alone: an overlap would make
+        # one edit deploy the site twice (directly and via workflow_run).
+        self.assertFalse(set(paths) & set(push_paths(self.catalogue)))
         expected_trigger = (
             "  workflow_run:\n"
             f"    workflows: ['{workflow_name(self.catalogue)}']\n"
@@ -113,7 +117,20 @@ class WorkflowContracts(unittest.TestCase):
         )
         self.assertIn(expected_trigger, self.site)
 
+    def test_every_script_is_owned_by_exactly_one_workflow(self):
+        catalogue_paths = push_paths(self.catalogue)
+        site_paths = push_paths(self.site)
+        scripts = sorted((ROOT / "scripts").rglob("*.py"))
+        self.assertTrue(scripts)
+        for script in scripts:
+            rel = script.relative_to(ROOT).as_posix()
+            in_catalogue = matches_any(rel, catalogue_paths)
+            in_site = matches_any(rel, site_paths)
+            self.assertNotEqual(in_catalogue, in_site, rel)
+
     def test_generated_outputs_cannot_retrigger_a_workflow(self):
+        # tests/** only runs the suite; it never publishes anything, so the
+        # generated catalogue files must not wake either workflow through it.
         generated = ("payloads.json", "payloads-cn.json", "icons.json",
                      "sources/mirror/feed.json")
         for name, text in (("catalogue", self.catalogue), ("site", self.site)):
@@ -140,7 +157,7 @@ class WorkflowContracts(unittest.TestCase):
     def test_site_workflow_is_the_only_packaging_and_deploy_path(self):
         package = job_block(self.site, "package")
         self.assertRegex(package, r"(?m)^    if: .*workflow_run\.conclusion == 'success'")
-        self.assertIn("python -m unittest tests.test_catalog.SitePackaging", package)
+        self.assertIn("python -m unittest tests.test_page", package)
         self.assertIn("python -m unittest tests.test_workflows", package)
         self.assertIn("python scripts/atlas.py site", package)
         for stage in ("collect", "build", "icons", "mirror"):
@@ -154,6 +171,13 @@ class WorkflowContracts(unittest.TestCase):
         self.assertIn("environment:\n      name: github-pages\n", deploy)
         self.assertFalse((ROOT / ".github" / "actions").exists())
         self.assertFalse((ROOT / ".github" / "workflows" / "_deploy-pages.yml").exists())
+
+    def test_workflow_names_match_their_files(self):
+        # workflow_run matches the display name, so a renamed file with a stale
+        # name would silently break the catalogue → site trigger.
+        for path in (CATALOGUE_WORKFLOW, SITE_WORKFLOW,
+                     ROOT / ".github" / "workflows" / "triage.yml"):
+            self.assertEqual(workflow_name(read_workflow(path)), path.stem)
 
     def test_workflows_serialize_runs_without_sharing_a_pending_queue(self):
         catalogue_group, catalogue_cancel = concurrency_settings(self.catalogue)

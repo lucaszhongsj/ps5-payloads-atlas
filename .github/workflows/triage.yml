@@ -1,4 +1,4 @@
-name: triage-pr
+name: triage
 
 # Triage outside pull requests: every change to this repository goes through an issue; the owner lands accepted changes by hand and credits the person who suggested it. The bot classifies open pull requests by changed paths, thanks the author, points them to the matching issue template and closes:
 #   1. sources/manual/** only (repo suggestion / entry fix) -> "Suggest a repository" / "Fix a catalogue entry"
@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: triage-pr
+  group: triage
   cancel-in-progress: false
 
 permissions:
@@ -29,7 +29,7 @@ jobs:
         uses: actions/github-script@v9
         with:
           script: |
-            const marker = '<!-- triage-pr -->';
+            const marker = '<!-- triage -->';
             const welcome = 'Thanks for the pull request! This touches the tooling or docs rather than the catalogue entries, so it stays open for review. 🎉';
             const pulls = await github.paginate(github.rest.pulls.list, {
               owner: context.repo.owner,
@@ -142,6 +142,6 @@ jobs:
                   await close();
                 }
               } catch (error) {
-                core.warning(`triage-pr failed on #${pr.number}: ${error.message}`);
+                core.warning(`triage failed on #${pr.number}: ${error.message}`);
               }
             }

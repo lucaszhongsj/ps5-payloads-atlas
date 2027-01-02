@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<title>PS5 Payloads Atlas</title>
+<link rel="stylesheet" href="page.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<nav class="nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="nav-brand" href="#top"><span class="brand-mark" aria-hidden="true"><img src="icon.svg" alt=""></span>PS5 Payloads Atlas</a>
+    <div class="nav-links">
+      <a class="nav-suggest" href="https://github.com/lucaszhongsj/ps5-payloads-atlas/issues/new?template=1-suggest-repo.yml"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Suggest a repo</a>
+      <a class="nav-cta" href="https://github.com/lucaszhongsj/ps5-payloads-atlas"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.04 11.04 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.73.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>GitHub</a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Color theme" title="Color theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        <span class="theme-badge" aria-hidden="true">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">PS5 Jailbreak Community</p>
+      <h1>PS5 Payloads Atlas</h1>
+      <p class="sub">One link. Every PS5 payload. Straight from their authors.</p>
+      <div class="hero-meta" id="hero-meta">Loading catalogue…</div>
+      <div class="hero-actions">
+        <a class="btn-blue" href="#how-to-use">How to use</a>
+        <a class="hero-browse" href="#catalogue">Browse the catalogue <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <img class="logo-ghost" src="icon.svg" alt="">
+      <canvas id="atlas3d"></canvas>
+      <div class="pin-card" id="pin-card"><span class="pin-icon"><img id="pin-icon" alt=""></span><span class="pin-text"><span class="pin-name" id="pin-name"></span><span class="pin-meta" id="pin-meta"></span></span></div>
+    </div>
+  </div>
+</header>
+
+<section class="sources-band" id="how-to-use">
+  <div class="band-inner">
+    <div class="band-head">
+      <h2>Add to Payload Manager in 2 steps</h2>
+    </div>
+    <ol class="steps">
+      <li>Copy the Direct source URL below. Users in mainland China with slow access can switch to the Mirror.</li>
+      <li>In Payload Manager: <strong>Settings → Manage Sources → Add Source</strong>, then paste it.</li>
+    </ol>
+    <div class="segmented">
+      <div class="seg-control" role="group" aria-label="Choose source">
+        <button type="button" class="seg-btn" data-tab="main" aria-pressed="true">Direct</button>
+        <button type="button" class="seg-btn" data-tab="cn" aria-pressed="false">Mirror</button>
+      </div>
+    </div>
+    <div class="source-card" id="card-main">
+      <h3>Direct Source</h3>
+      <p class="desc">Served directly from GitHub, synced with upstream every 6 hours.</p>
+      <div class="url-pill">
+        <code>https://lucaszhongsj.github.io/ps5-payloads-atlas/payloads.json</code>
+        <button type="button" class="icon-btn" data-copy="https://lucaszhongsj.github.io/ps5-payloads-atlas/payloads.json" aria-label="Copy standard source URL" title="Copy">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        </button>
+      </div>
+      <div class="pill-row">
+        <button type="button" class="btn-blue" data-copy="https://lucaszhongsj.github.io/ps5-payloads-atlas/payloads.json">Copy Source URL</button>
+        <a class="btn-outline" href="payloads.json" target="_blank" rel="noopener noreferrer">Open payloads.json</a>
+      </div>
+    </div>
+    <div class="source-card" id="card-cn" hidden>
+      <h3>Mainland China Mirror</h3>
+      <p class="desc">The same catalogue via jsDelivr, with release downloads routed through a public proxy. May lag up to 12 hours.</p>
+      <div class="url-pill">
+        <code>https://cdn.jsdelivr.net/gh/lucaszhongsj/ps5-payloads-atlas@main/payloads-cn.json</code>
+        <button type="button" class="icon-btn" data-copy="https://cdn.jsdelivr.net/gh/lucaszhongsj/ps5-payloads-atlas@main/payloads-cn.json" aria-label="Copy mirror URL" title="Copy">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        </button>
+      </div>
+      <div class="pill-row">
+        <button type="button" class="btn-blue" data-copy="https://cdn.jsdelivr.net/gh/lucaszhongsj/ps5-payloads-atlas@main/payloads-cn.json">Copy Mirror URL</button>
+        <a class="btn-outline" href="payloads-cn.json" target="_blank" rel="noopener noreferrer">Open payloads-cn.json</a>
+      </div>
+    </div>
+    <p class="howto-note">List stays empty? Enable third-party payload repositories in Payload Manager Settings, then refresh the source.</p>
+  </div>
+</section>
+
+<section class="catalogue" id="catalogue">
+  <div class="cat-inner">
+    <div class="cat-head">
+      <h2>Catalogue</h2>
+      <span class="count" id="count" aria-live="polite">Loading…</span>
+      <span class="freshness" id="freshness"></span>
+    </div>
+    <div class="search-bar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+      <input id="search" type="search" placeholder="Search name, author, repository or description" aria-label="Search payloads" autocomplete="off">
+    </div>
+    <div class="chips" id="filters" role="group" aria-label="Filter by category"></div>
+    <div id="error" class="state" hidden></div>
+    <div id="list-wrap" class="list" hidden>
+      <div class="list-head">
+        <button type="button" data-sort="name">Payload</button>
+        <button type="button" data-sort="author">Author</button>
+        <button type="button" data-sort="category">Category</button>
+        <button type="button" data-sort="last_update">Updated</button>
+        <span></span>
+      </div>
+      <div id="rows"></div>
+    </div>
+    <div id="empty" class="state" hidden>No payloads match your filter. Try another keyword or category.</div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <span>Catalogue data is MIT licensed. Each payload belongs to its author and keeps its upstream license.</span>
+    <span>© <span id="year"></span> <a href="https://github.com/lucaszhongsj" target="_blank" rel="noopener noreferrer">lucaszhongsj</a></span>
+  </div>
+</footer>
+
+<script src="page.js"></script>
+<script type="module" src="atlas3d.js"></script>
+</body>
+</html>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="site/icon.svg" width="72" height="72" alt="PS5 Payloads Atlas">
+  <img src="sites/icon.svg" width="72" height="72" alt="PS5 Payloads Atlas">
 </p>
 
 <h1 align="center">PS5 Payloads Atlas</h1>
@@ -66,7 +66,7 @@ stay direct.
 
 ## Contributing
 
-[![ps5-payloads-atlas](https://github.com/lucaszhongsj/ps5-payloads-atlas/actions/workflows/ps5-payloads-atlas.yml/badge.svg?branch=main)](https://github.com/lucaszhongsj/ps5-payloads-atlas/actions/workflows/ps5-payloads-atlas.yml)
+[![atlas](https://github.com/lucaszhongsj/ps5-payloads-atlas/actions/workflows/atlas.yml/badge.svg?branch=main)](https://github.com/lucaszhongsj/ps5-payloads-atlas/actions/workflows/atlas.yml)
 
 - Suggest a repository, or report an entry that is wrong or outdated, through the
 [issue templates](https://github.com/lucaszhongsj/ps5-payloads-atlas/issues/new/choose).

@@ -1,8 +1,8 @@
-name: ps5-payloads-atlas
+name: atlas
 
 # Catalogue pipeline: rebuilds the generated data and commits it. Pages
-# packaging and deployment live in ps5-payloads-atlas-site, which this
-# workflow triggers on successful completion.
+# packaging and deployment live in page.yml, which this workflow triggers on
+# successful completion.
 #
 # A one-way pipeline; each step consumes the previous step's product and no
 # work is done twice:
@@ -11,27 +11,29 @@ name: ps5-payloads-atlas
 #   icons    payloads.json → icons.json + icon_key  (fetches repo icons or owner avatars over the network)
 #   mirror   payloads.json → payloads-cn.json (probes a live proxy over the network)
 #   site     payloads.json, payloads-cn.json & icons.json → _site/ → Pages
-#            (performed by ps5-payloads-atlas-site.yml after this run succeeds)
+#            (performed by page.yml after this run succeeds)
 on:
   schedule:
     - cron: '15 */6 * * *' # every 6 hours. ( 08:15 / 14:15 / 20:15 / 02:15 in UTC+8 )
   # Manual catalogue edits and pipeline improvements land via reviewed pull
   # requests; a merge to main rebuilds the catalogue immediately. Site-only
-  # edits are handled by ps5-payloads-atlas-site.yml.
+  # edits are handled by page.yml.
   push:
     branches: [main]
     paths:
       - 'sources/manual/**'
-      - 'scripts/**'
+      - 'scripts/atlas.py'
+      - 'scripts/catalog/**'
+      - 'tests/**'
       - '.python-version'
-      - '.github/workflows/ps5-payloads-atlas.yml'
+      - '.github/workflows/atlas.yml'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: ps5-payloads-atlas-catalogue
+  group: atlas-catalogue
   # Queue runs instead of killing one mid-flight: a cancelled run may already
   # have pushed, which leaves the next run building on a stale head_sha.
   cancel-in-progress: false
@@ -70,9 +72,13 @@ jobs:
           key: release-observations-${{ github.run_id }}
           restore-keys: release-observations-
 
-      # 0) Unit tests: the pure logic of catalog.py, run before anything touches the network.
+      # 0) Unit tests: the pure logic of the catalog package, run before anything touches the network.
       - name: Unit tests
         run: python -m unittest discover -s tests
+      - name: Lint
+        run: |
+          python -m pip install --quiet 'ruff>=0.17,<0.18'
+          ruff check scripts tests
 
       # 1) Collect: writes sources/mirror/ only; manual/ is never touched, and a failed fetch keeps the old snapshot.
       - name: Collect upstream lists

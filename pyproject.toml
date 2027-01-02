@@ -1,0 +1,10 @@
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+extend-exclude = ["_site", "build"]
+
+[tool.ruff.lint]
+# Deterministic gates only: syntax errors (E9), undefined/unused names (F).
+# Style-level rules stay off on purpose — the existing codebase has its own
+# conventions and clean-up there is out of scope for an automated gate.
+select = ["E9", "F"]

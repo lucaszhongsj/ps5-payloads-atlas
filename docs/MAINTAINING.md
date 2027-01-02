@@ -75,7 +75,8 @@ dictionary order (case-insensitive); the build refuses an unsorted file.
 The repository targets Python 3.12 (see `.python-version`; CI uses the same
 version, which keeps the pinned `Pillow>=10,<12` installable from a wheel) and
 needs an authenticated `gh` CLI for `build`. Tests:
-`python3 -m unittest discover -s tests` (no network).
+`python3 -m unittest discover -s tests` (no network), and `ruff check scripts tests`
+for the lint gate (see `pyproject.toml` — deterministic rules only).
 
 ## Audit signal
 

@@ -8,8 +8,8 @@
     python scripts/atlas.py mirror              # pick a live proxy, refresh payloads-cn.json (network)
     python scripts/atlas.py site                # package _site/ for Pages
 
-All pipeline logic lives in scripts/catalog.py; this file is only the CLI
-surface: argv, env vars, exit codes.
+Catalogue pipeline logic lives in the scripts/catalog package and site packaging
+scripts/page.py; this file is only the CLI surface: argv, env vars, exit codes.
 """
 
 import json
@@ -18,13 +18,23 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-import catalog
-from catalog import Settings
+from catalog.audit import audit_summary
+from catalog.build import build
+from catalog.proxy import choose_proxy, write_cn_catalogue
+from catalog.collect import collect
+from catalog.icons import refresh_icons
+from catalog.merge import slots
+from catalog.observe import (carry_known_canon, known_canon_map, load_observations,
+                              observe, save_observations)
+from catalog.settings import Settings
+from catalog.sources import source_layers
+from catalog.transport import atomic_write_json
+from page import cmd_site
 
 
 def cmd_collect(settings: Settings, argv: list[str]) -> None:
     """Stage 1 — refresh the mirrors listed in sources/mirror/mirror.toml."""
-    catalog.collect(settings, force="--force" in argv)
+    collect(settings, force="--force" in argv)
 
 
 def cmd_build(settings: Settings, argv: list[str]) -> None:
@@ -37,26 +47,26 @@ def cmd_build(settings: Settings, argv: list[str]) -> None:
     catalogue without touching the network again.
     """
     offline = "--offline" in argv
-    layers = catalog.source_layers(settings)
-    slots = catalog.slots(settings, layers)
-    active = [slot for slot in slots.values() if not slot.get("exclude")]
+    layers = source_layers(settings)
+    slot_map = slots(settings, layers)
+    active = [slot for slot in slot_map.values() if not slot.get("exclude")]
 
     if offline:
-        facts = catalog.load_observations(settings)
+        facts = load_observations(settings)
         if not facts:
             sys.exit(f"error: --offline needs {settings.facts_file}; "
                      "run once without it first")
         print(f"Reusing {len(facts)} observations from {settings.facts_file.name}")
     else:
-        known_canon = catalog.known_canon_map(settings)
-        facts = catalog.observe(active)
-        catalog.carry_known_canon(facts, known_canon)
-        catalog.save_observations(settings, facts)
+        known_canon = known_canon_map(settings)
+        facts = observe(active)
+        carry_known_canon(facts, known_canon)
+        save_observations(settings, facts)
 
-    document, counters = catalog.build(settings, slots, facts)
-    catalog.atomic_write_json(settings.catalogue_file, document)
+    document, counters = build(settings, slot_map, facts)
+    atomic_write_json(settings.catalogue_file, document)
 
-    audit = catalog.audit_summary(facts, layers)
+    audit = audit_summary(facts, layers)
 
     stale = sum(1 for fact in facts.values() if fact.get("stale_pattern"))
     ambiguous = sum(1 for fact in facts.values() if fact.get("ambiguous"))
@@ -72,7 +82,7 @@ def cmd_build(settings: Settings, argv: list[str]) -> None:
 
 def cmd_icons(settings: Settings, argv: list[str]) -> None:
     """Stage 3 — fetch one GitHub owner avatar per owner, fill icon_key entries."""
-    catalog.refresh_icons(settings)
+    refresh_icons(settings)
 
 
 def cmd_mirror(settings: Settings, argv: list[str]) -> None:
@@ -86,42 +96,15 @@ def cmd_mirror(settings: Settings, argv: list[str]) -> None:
     """
     try:
         document = json.loads(settings.catalogue_file.read_text(encoding="utf-8"))
-        base = catalog.choose_proxy(document.get("payloads", []))
+        base = choose_proxy(document.get("payloads", []))
         if base is None:
             print("::warning::mirror: no proxy reachable; payloads-cn.json left unchanged")
             return
-        catalog.write_cn_catalogue(settings, base)
+        write_cn_catalogue(settings, base)
     except (OSError, ValueError) as exc:
         # Expected environment/data failures stay fail-open; a programming error
         # still crashes, because a silently green CI is worse than a red one.
         print(f"::warning::mirror: skipped ({exc})")
-
-
-def cmd_site(settings: Settings, argv: list[str]) -> None:
-    """Stage 5 — package `_site/` for Pages: the browse page, catalogues and icons."""
-    settings.site_dir.mkdir(exist_ok=True)
-    (settings.site_dir / "index.html").write_text(catalog.page_html(), encoding="utf-8")
-    assets = [
-        ("icon.svg", settings.root / "site" / "icon.svg"),
-        ("atlas3d.js", settings.root / "site" / "atlas3d.js"),
-        ("three.module.min.js", settings.root / "site" / "three.module.min.js"),
-    ]
-    for name, src in assets:
-        if src.exists():
-            (settings.site_dir / name).write_bytes(src.read_bytes())
-    (settings.site_dir / "payloads.json").write_bytes(settings.catalogue_file.read_bytes())
-    packed = f"index.html + {settings.catalogue_file.name}"
-    for name, src in assets:
-        if src.exists():
-            packed += f" + {name}"
-    if settings.cn_catalogue_file.exists():
-        (settings.site_dir / settings.cn_catalogue_file.name).write_bytes(
-            settings.cn_catalogue_file.read_bytes())
-        packed += f" + {settings.cn_catalogue_file.name}"
-    if settings.icons_file.exists():
-        (settings.site_dir / settings.icons_file.name).write_bytes(settings.icons_file.read_bytes())
-        packed += f" + {settings.icons_file.name}"
-    print(f"Packed {settings.site_dir.name}/: {packed}")
 
 
 def cmd_check(settings: Settings, argv: list[str]) -> None:
