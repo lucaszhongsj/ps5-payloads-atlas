@@ -1,7 +1,7 @@
 name: triage-pr
 
 # Triage outside pull requests: every change to this repository goes through an issue; the owner lands accepted changes by hand and credits the person who suggested it. The bot classifies open pull requests by changed paths, thanks the author, points them to the matching issue template and closes:
-#   1. sources/manual/** only (repo suggestion / entry fix) -> "Add a repository" / "Fix a catalogue entry"
+#   1. sources/manual/** only (repo suggestion / entry fix) -> "Suggest a repository" / "Fix a catalogue entry"
 #   2. generated artifacts only (CI rebuilds them every 6 hours) -> explained and redirected
 #   3. both of the above -> both points, combined
 #   4. anything else (scripts/, workflow, docs) -> "Improve the project"
@@ -69,7 +69,7 @@ jobs:
                   continue;
                 }
                 if (labels.includes('pr-redirected')) {
-                  if (!hasMarker) await comment('Thanks for the pull request! Catalogue entries and generated files in this repository are handled through issues, so this pull request is closed. Please open an issue with the **Add a repository** or **Fix a catalogue entry** template instead — the person who suggests an entry gets credited in the commit that lands it. Thanks again for taking the time to help!');
+                  if (!hasMarker) await comment('Thanks for the pull request! Catalogue entries and generated files in this repository are handled through issues, so this pull request is closed. Please open an issue with the **Suggest a repository** or **Fix a catalogue entry** template instead. Thanks again for taking the time to help!');
                   await close();
                   continue;
                 }
@@ -101,7 +101,7 @@ jobs:
                   body = [
                     'Thanks for the pull request! Two things here:',
                     '',
-                    '- Catalogue entries in this repository are curated by the owner, so repository suggestions are handled through issues — please open one with the **Add a repository** template (or **Fix a catalogue entry** if something already listed is wrong). The person who suggests an entry gets credited in the commit that lands it.',
+                    '- Catalogue entries in this repository are curated by the owner, so repository suggestions are handled through issues — please open one with the **Suggest a repository** template (or **Fix a catalogue entry** if something already listed is wrong).',
                     '- The generated files you touched are rebuilt by CI every 6 hours from `sources/` and `scripts/`, so hand-made changes to them can never be accepted.',
                     '',
                     'Thanks again for taking the time to help!',
@@ -109,9 +109,9 @@ jobs:
                   label = 'pr-redirected';
                 } else if (touchesCatalog) {
                   body = [
-                    'Thanks for the pull request! Catalogue entries in this repository are curated by the owner, so repository suggestions are handled through issues instead — that keeps every entry consistent with the release-tracking pipeline, and the person who suggests an entry gets credited in the commit that lands it.',
+                    'Thanks for the pull request! Catalogue entries in this repository are curated by the owner, so repository suggestions are handled through issues instead — that keeps every entry consistent with the release-tracking pipeline.',
                     '',
-                    'Please open an issue with the **Add a repository** template (or **Fix a catalogue entry** if something already listed is wrong).',
+                    'Please open an issue with the **Suggest a repository** template (or **Fix a catalogue entry** if something already listed is wrong).',
                     '',
                     'Thanks again for taking the time to help!',
                   ].join('\n');

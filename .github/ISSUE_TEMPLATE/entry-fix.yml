@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: >-
-        Thanks for helping keep the catalogue accurate! Corrections are applied by the owner; your name is credited in the commit that lands the fix. Pull requests that change catalogue entries are closed with thanks — this form is the way in.
+        Spotted something wrong with an entry in the catalogue? Tell us with this form — every report is reviewed before the entry is updated. Please report corrections here instead of opening a pull request: pull requests that change catalogue entries are closed with thanks.
   - type: input
     id: entry
     attributes:

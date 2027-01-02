@@ -1,0 +1,71 @@
+name: Suggest a repository
+description: Suggest a PS5 payload repository for the catalogue
+labels: [repo-suggestion]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Found a PS5 payload repository that isn't in the catalogue yet? You're in the right place. Tell us as much as you can below — only the first two fields are required; the rest help us list it accurately. Every suggestion is reviewed before anything is added, and please use this form rather than opening a pull request: pull requests that add repositories are closed with thanks.
+  - type: input
+    id: repo-url
+    attributes:
+      label: Repository URL
+      description: >-
+        A link to the repository that publishes the payload (GitHub or Forgejo). Please check it isn't already listed — you can search the catalogue at https://lucaszhongsj.github.io/ps5-payloads-atlas/.
+      placeholder: https://github.com/author/repo
+    validations:
+      required: true
+  - type: textarea
+    id: what-it-does
+    attributes:
+      label: What does the payload do?
+      description: >-
+        A sentence or two in your own words — what it does and who it's for.
+      placeholder: An FTP server for the PS5 — copy files between your console and your computer.
+    validations:
+      required: true
+  - type: dropdown
+    id: payload-categories
+    attributes:
+      label: Category (optional)
+      description: >-
+        Pick the closest fit for what the payload is mainly for. Not sure? Leave it empty and we'll choose for you.
+      options:
+        - System & Jailbreak — the jailbreak core itself (HENs, kstuff, kernel/FPKG patches)
+        - Loaders — starts payload chains or boots another OS
+        - Games — installs, mounts, dumps, patches or mods games
+        - Files & Saves — file, save-data and storage tools
+        - Networking & Servers — transfers data or runs a network service
+        - Monitoring & Debugging — debuggers, logs, telemetry, overlays, hardware diagnostics
+        - Utilities & Tools — everything else, including account and system tweaks
+    validations:
+      required: false
+  - type: input
+    id: asset-name
+    attributes:
+      label: Payload file (optional)
+      description: >-
+        If a release ships more than one file, tell us which .elf is the payload — for example ftpsrv-v1.0.0.elf. If there is only one .elf, leave this empty and we'll pick it automatically.
+      placeholder: ftpsrv-v1.0.0.elf
+    validations:
+      required: false
+  - type: dropdown
+    id: release-kind
+    attributes:
+      label: Release type (optional)
+      description: >-
+        Which releases should the catalogue list? Pick "Stable releases" for a repository that publishes normal releases, or "Pre-releases only" if every release of this repository is marked as a pre-release and there is no stable release yet.
+      options:
+        - Stable releases
+        - Pre-releases only
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else we should know? (optional)
+      description: >-
+        For example the firmware versions it supports, whether the repository is a fork of one already in the catalogue, or anything else that helps us list it correctly.
+      placeholder: Runs on firmware 4.03–9.00. Fork of an existing entry; the original repo was archived.
+    validations:
+      required: false

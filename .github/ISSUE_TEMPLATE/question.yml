@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: >-
-        For suggesting a repository use "Add a repository"; for problems with an existing entry use "Fix a catalogue entry"; for improvements to the project itself use "Improve the project". Everything else goes here.
+        For suggesting a repository use "Suggest a repository"; for problems with an existing entry use "Fix a catalogue entry"; for improvements to the project itself use "Improve the project". Everything else goes here.
   - type: textarea
     id: question
     attributes:

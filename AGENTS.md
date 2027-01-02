@@ -2,7 +2,7 @@
 
 ## Contributing
 
-Suggesting a repository, or reporting an entry that is wrong or outdated: open an issue with the **Add a repository** or **Fix a catalogue entry** template — the owner lands accepted changes by hand and credits the suggester in the commit message.
+Suggesting a repository, or reporting an entry that is wrong or outdated: open an issue with the **Suggest a repository** or **Fix a catalogue entry** template — the owner reviews suggestions and lands accepted changes by hand.
 
 First, check that the repository is not already listed: https://lucaszhongsj.github.io/ps5-payloads-atlas/payloads.json
 
