@@ -14,6 +14,10 @@ Never edit generated files (`payloads.json`, `payloads-cn.json`, `sources/mirror
 
 CI and humans both write main, so a rejected push is normal. Run the fixed loop instead of improvising — the only correct resolution for generated-file conflicts is to take CI's version. Discard local changes to the generated files freely — CI owns them and regenerates them.
 
+## Commit messages
+
+Write every commit message in English, never in Chinese — the title and the body alike. Use the `type(scope): summary` form with `type` limited to `feat`, `fix`, `refactor`, `docs`, `test`, `build` or `chore`. Keep the message readable and free of any AI-assistance or co-author trailers.
+
 ## Local check
 
 Before opening an improvement pull request, run this on the branch:
